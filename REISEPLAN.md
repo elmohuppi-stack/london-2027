@@ -7,7 +7,7 @@ Familienreise nach London vom **So 21.03. bis Fr 26.03.2027**, 5 Nächte. Es rei
 - **Hinflug:** Landung in Gatwick am 21.03. um 07:00. **Rückflug:** Abflug ab Gatwick am 26.03. um 18:00.
 - **Interessen:** Technik, Naturwissenschaft, Geschichte und Militär, Unterhaltung ist weniger gefragt.
 
-Grundlage sind zwei KI-Entwürfe ([plan1.md](plan1.md) und [plan2.md](plan2.md)). Sie werden zusammengeführt, korrigiert und konkretisiert. Daraus entsteht eine **eigene Handy-Website (PWA)**. Sie soll offline funktionieren, mit Passwort geschützt sein und persönliche Buchungsdaten enthalten. Sie bietet pro Tag eine einfache Übersicht und zusätzlich tiefe Details, vor allem zu den Museen.
+Grundlage waren zwei KI-Entwürfe (plan1.md und plan2.md, gelöscht am 29.11.2026, in der Git-Historie unter Commit `ee9c21a`). Sie werden zusammengeführt, korrigiert und konkretisiert. Daraus entsteht eine **eigene Handy-Website (PWA)**. Sie soll offline funktionieren, mit Passwort geschützt sein und persönliche Buchungsdaten enthalten. Sie bietet pro Tag eine einfache Übersicht und zusätzlich tiefe Details, vor allem zu den Museen.
 
 **Bereits entschieden:**
 - Die App wird eine eigene PWA.
@@ -271,14 +271,13 @@ Diese Optionen stehen in der App als **Tausch- oder Regen-Optionen** bei den pas
 - **Karten:** Leaflet mit OpenStreetMap, solange Netz da ist. **Vorgerenderte statische Tageskarten** als Offline-Fallback, dazu Deep-Links zu Google Maps und Citymapper.
 - **Bilder:** Wikimedia Commons, verkleinert und als WebP gespeichert, mit einer Credits-Seite.
 - **Zwei Versionen** (Entscheidung vom 29.11.2026):
-  1. **Server-Version:** PWA auf dem eigenen Webserver (HTTPS nötig). Läuft nach dem ersten Öffnen offline, Updates kommen automatisch. Deployment per rsync (`scripts/deploy.sh`).
+  1. **Server-Version:** PWA auf dem eigenen Webserver (HTTPS nötig). Läuft nach dem ersten Öffnen offline, Updates kommen automatisch. Läuft als nginx-Container auf nuernberg-16gb unter **london.elmarhepp.de**, gebaut aus Git auf dem Server (Regeln aus dem Repo `platform`, siehe README).
   2. **Offline-Version:** eine einzige HTML-Datei mit allen Bildern (`releases/london-2027-offline.html`, vite-plugin-singlefile). Läuft ohne Server, zum Weitergeben per Messenger oder USB.
 - **Schutz:** Private Daten (Buchungen, Telefonnummern) werden beim Build verschlüsselt (AES-GCM, PBKDF2) und in der App mit dem Familien-Passwort entsperrt. Der Reiseführer selbst ist offen, aber mit `noindex` und robots.txt vor Suchmaschinen geschützt.
 
 ### Struktur
 ```
 london-2027/
-  plan1.md, plan2.md
   app/
     index.html, vite.config.ts, package.json
     src/ main.ts, router.ts, styles.css, views/{today,day,museum,map,food,transport,info,bookings,budget}.ts
@@ -304,7 +303,7 @@ london-2027/
 2. **Inhalte**: Die Abschnitte 3–9 werden in strukturierte Daten übertragen und die Museumsführer geschrieben.
 3. **App-Gerüst**: Vite, Routing, Views, PWA.
 4. **Karten und Bilder**: Koordinaten erfassen, statische Karten rendern, Bilder laden.
-5. **Deployment**: auf den eigenen Server (rsync) und die Offline-Datei bauen.
+5. **Deployment**: Docker-Container auf nuernberg-16gb (git pull + docker compose), dazu die Offline-Datei bauen.
 6. **Test mit euch** auf den Handys, Buchungsdaten eintragen, im Februar 2027 die Fakten aktualisieren.
 
 ## 12. Was wir von euch brauchen
@@ -313,7 +312,7 @@ london-2027/
 - Tag 1: Churchill War Rooms oder London Transport Museum statt Covent Garden?
 - Handyanbieter jedes Familienmitglieds (Roaming)
 - Ob der 18-Jährige eine eigene Kontaktlos-Karte hat
-- Ein Familien-Passwort und den Zugang zum eigenen Server (SSH/rsync, HTTPS)
+- Ein Familien-Passwort und die privaten Daten auf dem Server (`app/private/`, Mode 600)
 
 ## 13. Verifizierung
 - `npm run build` und `npm run preview`, dann im Chrome DevTools-Gerätemodus alle Ansichten prüfen.

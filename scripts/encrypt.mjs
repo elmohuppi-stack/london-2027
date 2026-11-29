@@ -12,7 +12,7 @@ const out = join(root, 'public', 'private.enc.json');
 
 if (!existsSync(src)) {
   if (existsSync(out)) { console.log('[encrypt] keine private.json – vorhandene private.enc.json bleibt'); process.exit(0); }
-  console.error('[encrypt] app/private/private.json fehlt'); process.exit(1);
+  console.warn('[encrypt] WARNUNG: app/private/private.json fehlt – App wird ohne Buchungsdaten gebaut'); process.exit(0);
 }
 let password = process.env.FAMILY_PASSWORD || (existsSync(pwFile) ? readFileSync(pwFile, 'utf8').trim() : '');
 if (!password) { password = 'london2027'; console.warn('[encrypt] WARNUNG: kein Passwort gesetzt – Entwicklungs-Passwort "london2027" wird verwendet'); }

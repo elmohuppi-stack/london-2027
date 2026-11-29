@@ -6,8 +6,6 @@ dist/
 app/private/
 app/dist-offline/
 releases/
-scripts/deploy.env
-app/images-small/
 app/public/private.enc.json
 app/public/images/bm.jpg
 app/public/images/sm.jpg

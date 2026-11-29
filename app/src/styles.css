@@ -346,3 +346,7 @@ tr:last-child td { border-bottom: 0; }
   .print-sheet:last-child { page-break-after: auto; }
   @page { size: A5; margin: 12mm; }
 }
+
+/* ---------- Fußzeile (Impressum/Datenschutz auf jeder Seite) ---------- */
+.site-footer { padding: 18px 16px 24px; text-align: center; font-size: 13px; }
+.site-footer a { color: var(--muted); margin: 0 10px; }

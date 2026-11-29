@@ -7,7 +7,7 @@ import type { View } from '../main';
 
 const TABS: [string, string][] = [
   ['verkehr', 'Verkehr'], ['buchungen', 'Buchungen'], ['checkliste', 'Checkliste'], ['einreise', 'Einreise'],
-  ['handy', 'Handy & Geld'], ['notfall', 'Notfall'], ['essen', 'Essen'], ['budget', 'Budget'], ['packliste', 'Packliste'], ['app', 'Über die App']
+  ['handy', 'Handy & Geld'], ['notfall', 'Notfall'], ['essen', 'Essen'], ['budget', 'Budget'], ['packliste', 'Packliste'], ['app', 'Über die App'], ['datenschutz', 'Datenschutz']
 ];
 
 function tabs(active: string): string {
@@ -136,9 +136,12 @@ function mountInfos(root: HTMLElement, tab: string) {
         try {
           const data = await unlock(pw, remember);
           box.innerHTML = bookingsHtml(data); wire();
-        } catch {
+        } catch (err) {
           btn.disabled = false; btn.textContent = 'Entsperren';
-          (box.querySelector('#pw-error') as HTMLElement).hidden = false;
+          const el = box.querySelector('#pw-error') as HTMLElement;
+          const msg = err instanceof Error ? err.message : '';
+          el.textContent = /nicht gefunden|Keine Daten/.test(msg) ? 'In dieser Version sind noch keine Buchungsdaten enthalten.' : 'Falsches Passwort.';
+          el.hidden = false;
         }
       });
       const lk = box.querySelector('#pw-lock');

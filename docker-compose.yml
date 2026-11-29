@@ -1,0 +1,10 @@
+# London 2027 – statisches Frontend, keine Datenbank, kein apps-net.
+# Servicename trägt den Slug (siehe platform/ARCHITEKTUR.md 6.1).
+services:
+  london-web:
+    container_name: london-web
+    build: .
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3131}:80"
+    mem_limit: 128m
+    restart: unless-stopped

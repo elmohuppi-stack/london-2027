@@ -61,8 +61,9 @@ function render() {
   }
   const nav = result.bare ? '' : `<nav class="bottom-nav" aria-label="Hauptnavigation">${NAV.map(([id, href, ic, label]) =>
     `<a href="${href}" class="${route.nav === id ? 'active' : ''}"${route.nav === id ? ' aria-current="page"' : ''}>${icon(ic, 24)}<span>${label}</span></a>`).join('')}</nav>`;
+  const footer = `<footer class="site-footer no-print"><a href="https://elmarhepp.de/impressum" target="_blank" rel="noopener">Impressum</a><a href="#/infos/datenschutz">Datenschutz</a></footer>`;
   app.className = result.bare ? 'bare' : 'with-nav';
-  app.innerHTML = `<div class="view">${result.html}</div>${nav}`;
+  app.innerHTML = `<div class="view">${result.html}${footer}</div>${nav}`;
   document.title = (result.title ? result.title + ' · ' : '') + 'London 2027';
   window.scrollTo(0, 0);
   if (result.mount) result.mount(app);
