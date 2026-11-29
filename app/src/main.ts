@@ -107,6 +107,15 @@ tryAutoUnlock();
 // Service Worker nur in der Server-Version (HTTPS oder localhost)
 if (!OFFLINE_BUILD && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && import.meta.env.PROD) {
   window.addEventListener('load', () => {
+    // Neue Version installiert → einmal neu laden, damit sie sofort sichtbar ist
+    // (nicht beim allerersten Besuch, da gibt es noch keinen alten Service Worker)
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || reloaded) return;
+      reloaded = true;
+      location.reload();
+    });
     navigator.serviceWorker.register('./sw.js').catch(() => undefined);
   });
 }
