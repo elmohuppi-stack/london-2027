@@ -1,105 +1,191 @@
-// Karten: schematische Offline-SVG-Karte + interaktive Leaflet-Karte (nur online)
+// Karten: vorgerenderte Offline-Kartenbilder (app/maps/, siehe scripts/maps/build-maps.mjs)
+// + interaktive MapLibre-Karte (nur online, braucht WebGL2). Beide nur mit Nummern, ohne Beschriftung.
 import { esc } from './util';
+import { mapSrc, OFFLINE_BUILD } from './assets';
+import { fitPoints, worldX, worldY, distKm, StaticView, STYLE_URL, ATTRIBUTION } from './mapfit';
 
 export interface MapPoint { lat: number; lng: number; label: string; color: string; badge?: string; href?: string }
 
-// Grober Verlauf der Themse durch das Zentrum (lng, lat) – nur zur Orientierung
-const THAMES: [number, number][] = [
-  [-0.2300, 51.4880], [-0.2050, 51.4850], [-0.1850, 51.4790], [-0.1690, 51.4810], [-0.1530, 51.4845], [-0.1390, 51.4865],
-  [-0.1290, 51.4890], [-0.1238, 51.4950], [-0.1222, 51.5010], [-0.1195, 51.5072], [-0.1120, 51.5096], [-0.1030, 51.5096],
-  [-0.0950, 51.5086], [-0.0860, 51.5076], [-0.0760, 51.5054], [-0.0690, 51.5038], [-0.0560, 51.5043], [-0.0440, 51.5018],
-  [-0.0350, 51.4950], [-0.0250, 51.4880], [-0.0100, 51.4860], [0.0000, 51.4950], [0.0100, 51.5050]
-];
-const PARKS: { name: string; box: [number, number, number, number] }[] = [
-  { name: 'Hyde Park', box: [-0.1880, 51.5025, -0.1530, 51.5115] },
-  { name: 'Regent’s Park', box: [-0.1640, 51.5230, -0.1450, 51.5355] }
-];
+const manifestFile = import.meta.glob('../maps/manifest.json', { eager: true, import: 'default' }) as Record<string, Record<string, StaticView>>;
+const MANIFEST: Record<string, StaticView> = manifestFile['../maps/manifest.json'] || {};
 
-export function schematicMap(points: MapPoint[], opts: { width?: number; height?: number; pad?: number; minSpan?: number } = {}): string {
-  const W = opts.width || 360;
-  const H = opts.height || 240;
-  const pad = opts.pad == null ? 28 : opts.pad;
-  if (!points.length) return '';
-  let minLat = Math.min(...points.map((p) => p.lat));
-  let maxLat = Math.max(...points.map((p) => p.lat));
-  let minLng = Math.min(...points.map((p) => p.lng));
-  let maxLng = Math.max(...points.map((p) => p.lng));
-  const minSpan = opts.minSpan || 0.012;
-  const k = Math.cos((51.5 * Math.PI) / 180);
-  // Mindestgröße + Seitenverhältnis
-  let spanX = Math.max((maxLng - minLng) * k, minSpan);
-  let spanY = Math.max(maxLat - minLat, minSpan * 0.6);
-  const aspect = (W - 2 * pad) / (H - 2 * pad);
-  if (spanX / spanY > aspect) spanY = spanX / aspect; else spanX = spanY * aspect;
-  const cx = (minLng + maxLng) / 2;
-  const cy = (minLat + maxLat) / 2;
-  minLng = cx - spanX / k / 2; maxLng = cx + spanX / k / 2;
-  minLat = cy - spanY / 2; maxLat = cy + spanY / 2;
-  const x = (lng: number) => pad + ((lng - minLng) / (maxLng - minLng)) * (W - 2 * pad);
-  const y = (lat: number) => pad + ((maxLat - lat) / (maxLat - minLat)) * (H - 2 * pad);
-
-  const river = THAMES.map(([lng, lat], i) => `${i ? 'L' : 'M'}${x(lng).toFixed(1)} ${y(lat).toFixed(1)}`).join(' ');
-  const parks = PARKS.map((p) => {
-    const [a, b, c, d] = p.box;
-    const px = x(a), py = y(d), pw = x(c) - x(a), ph = y(b) - y(d);
-    if (px > W || py > H || px + pw < 0 || py + ph < 0) return '';
-    return `<rect x="${px.toFixed(1)}" y="${py.toFixed(1)}" width="${pw.toFixed(1)}" height="${ph.toFixed(1)}" rx="8" class="m-park"/>` +
-      (pw > 50 ? `<text x="${(px + pw / 2).toFixed(1)}" y="${(py + ph / 2 + 4).toFixed(1)}" text-anchor="middle" class="m-park-label">${esc(p.name)}</text>` : '');
-  }).join('');
-
-  const pins = points.map((p) => {
-    const px = x(p.lng), py = y(p.lat);
-    const out = px < 0 || px > W || py < 0 || py > H;
-    if (out) return '';
-    const r = p.badge && p.badge.length > 1 ? 12 : 10;
-    const anchor = px > W - 70 ? 'end' : px < 70 ? 'start' : 'middle';
-    const pin = `<g class="m-pin"><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${r}" fill="${p.color}" stroke="#fff" stroke-width="2"/>` +
-      (p.badge ? `<text x="${px.toFixed(1)}" y="${(py + 4).toFixed(1)}" text-anchor="middle" class="m-badge">${esc(p.badge)}</text>` : '') +
-      `<text x="${px.toFixed(1)}" y="${(py + r + 13).toFixed(1)}" text-anchor="${anchor}" class="m-label">${esc(p.label)}</text></g>`;
-    return p.href ? `<a href="${p.href}">${pin}</a>` : pin;
-  }).join('');
-
-  return `<svg class="schematic" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Schematische Karte">
-    <rect width="${W}" height="${H}" class="m-bg"/>${parks}
-    <path d="${river}" class="m-river"/>
-    ${pins}
-  </svg>`;
+export function isDark(): boolean {
+  const t = document.documentElement.getAttribute('data-theme');
+  if (t) return t === 'dark';
+  return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
 }
 
-// ---------- Leaflet (wird nur geladen, wenn online) ----------
-let leafletMod: any = null;
+function arrowSvg(deg: number): string {
+  return `<svg class="edge-arrow" viewBox="0 0 12 12" width="12" height="12" style="transform:rotate(${deg.toFixed(0)}deg)" aria-hidden="true"><path d="M6 1l4 6H7v4H5V7H2z" fill="currentColor"/></svg>`;
+}
 
-export async function interactiveMap(el: HTMLElement, points: MapPoint[], onReady?: () => void): Promise<boolean> {
-  if (!navigator.onLine) return false;
-  try {
-    if (!leafletMod) {
-      leafletMod = await import('leaflet');
-      await import('leaflet/dist/leaflet.css');
+/** Pfeil-Pille für einen Punkt außerhalb des Ausschnitts (Winkel 0° = nach oben). */
+function edgePill(p: MapPoint, deg: number, km: number): string {
+  const name = p.badge === 'H' ? 'Hotel' : p.label.length > 16 ? p.label.slice(0, 15) + '…' : p.label;
+  return `${arrowSvg(deg)}<span class="edge-dot" style="background:${p.color}">${esc(p.badge || '')}</span><span class="edge-txt">${esc(name)} · ${km < 10 ? km.toFixed(1).replace('.', ',') : Math.round(km)} km</span>`;
+}
+
+/**
+ * Offline-Karte aus vorgerendertem Bild. key = Datum oder "alle" / "essen" / "optionen".
+ * route: Tagesziele (ohne Hotel) in Reihenfolge mit Linie verbinden.
+ * interactive: Pins als Links (nicht in der Vorschau, die selbst ein Link ist).
+ */
+export function staticMap(key: string, points: MapPoint[], opts: { route?: boolean; interactive?: boolean } = {}): string {
+  const v = MANIFEST[key];
+  const light = mapSrc(`${key}-light.jpg`), dark = mapSrc(`${key}-dark.jpg`);
+  if (!v || !light || !points.length) return '';
+  const size = v.tile * Math.pow(2, v.z);
+  const px = (p: MapPoint) => ({ x: worldX(p.lng, size) - v.left, y: worldY(p.lat, size) - v.top });
+  const center = { x: v.w / 2, y: v.h / 2 };
+  const mid = { lat: points[0].lat, lng: points[0].lng };
+  // Kartenmitte in Grad (für Entfernungsangaben am Rand)
+  const fit = fitPoints(points, !!opts.route);
+  if (fit.length) { mid.lat = fit.reduce((a, p) => a + p.lat, 0) / fit.length; mid.lng = fit.reduce((a, p) => a + p.lng, 0) / fit.length; }
+
+  const routePts = opts.route ? points.filter((p) => p.badge !== 'H').map(px) : [];
+  const line = routePts.length > 1
+    ? `<svg class="sm-route" viewBox="0 0 ${v.w} ${v.h}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${routePts.map((q) => q.x.toFixed(0) + ',' + q.y.toFixed(0)).join(' ')}" style="stroke:${points.filter((p) => p.badge !== 'H')[0].color}"/></svg>`
+    : '';
+
+  const m = 14; // Rand in Bildpunkten für "innerhalb"
+  const pins = points.map((p) => {
+    const q = px(p);
+    const inside = q.x >= m && q.x <= v.w - m && q.y >= m && q.y <= v.h - m;
+    const tag = opts.interactive && p.href ? 'a' : 'span';
+    const href = tag === 'a' ? ` href="${p.href}"` : '';
+    if (inside) {
+      return `<${tag} class="sm-pin" style="left:${(q.x / v.w * 100).toFixed(2)}%;top:${(q.y / v.h * 100).toFixed(2)}%;background:${p.color}" title="${esc(p.label)}"${href}>${esc(p.badge || '')}</${tag}>`;
     }
-    const L = leafletMod.default || leafletMod;
+    const deg = Math.atan2(q.x - center.x, center.y - q.y) * 180 / Math.PI;
+    const cx = Math.min(Math.max(q.x, 0), v.w), cy = Math.min(Math.max(q.y, 0), v.h);
+    const side = cy <= 0 ? 'top' : cy >= v.h ? 'bottom' : cx <= 0 ? 'left' : 'right';
+    // oben/unten: vom näheren Rand aus verankern, damit die Pille nicht hinausragt
+    const xp = cx / v.w * 100;
+    const pos = side === 'top' || side === 'bottom'
+      ? (xp < 50 ? `left:${Math.max(xp - 4, 1.5).toFixed(1)}%` : `right:${Math.max(96 - xp, 1.5).toFixed(1)}%`) + `;${side}:6px`
+      : `top:${Math.min(Math.max(cy / v.h * 100, 12), 88).toFixed(1)}%;${side}:6px`;
+    return `<${tag} class="sm-edge sm-edge-${side}" style="${pos}" title="${esc(p.label)} (außerhalb der Karte)"${href}>${edgePill(p, deg, distKm(p, mid))}</${tag}>`;
+  }).join('');
+
+  return `<div class="static-map-img" role="img" aria-label="Karte">
+    <img class="sm-light" src="${light}" alt="" width="${v.w / 2}" height="${v.h / 2}">
+    <img class="sm-dark" src="${dark}" alt="" width="${v.w / 2}" height="${v.h / 2}">
+    ${line}${pins}
+    <span class="sm-attr">${ATTRIBUTION.replace(/<[^>]+>/g, '')}</span>
+  </div>`;
+}
+
+// ---------- MapLibre (wird nur geladen, wenn online und WebGL2 vorhanden) ----------
+let mlMod: any = null;
+
+function hasWebGL2(): boolean {
+  try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; }
+}
+
+export async function interactiveMap(el: HTMLElement, points: MapPoint[], opts: { route?: boolean } = {}): Promise<boolean> {
+  // Offline-Datei: nur die eingebauten Kartenbilder (hält die Datei klein)
+  if (OFFLINE_BUILD || !navigator.onLine || !hasWebGL2()) return false;
+  try {
+    if (!mlMod) {
+      mlMod = await import('maplibre-gl');
+      await import('maplibre-gl/dist/maplibre-gl.css');
+    }
+    const ml = mlMod.default || mlMod;
     el.innerHTML = '';
-    const map = L.map(el, { zoomControl: true, attributionControl: true });
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-    }).addTo(map);
-    const latlngs: [number, number][] = [];
-    points.forEach((p) => {
-      const html = `<span class="lf-pin" style="background:${p.color}">${esc(p.badge || '')}</span>`;
-      const m = L.marker([p.lat, p.lng], { icon: L.divIcon({ className: 'lf-icon', html, iconSize: [28, 28], iconAnchor: [14, 14] }) }).addTo(map);
-      m.bindPopup(`<b>${esc(p.label)}</b>${p.href ? `<br><a href="${p.href}">Details</a>` : ''}<br><a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}&travelmode=transit" target="_blank" rel="noopener">Route</a>`);
-      latlngs.push([p.lat, p.lng]);
+
+    // Ausschnitt: nur die Tagesziele, Hotel/Ausreißer bekommen Randpfeile
+    const fit = fitPoints(points, !!opts.route);
+    const boundsOf = (ps: MapPoint[]) => ps.reduce((b: any, p) => b.extend([p.lng, p.lat]), new ml.LngLatBounds([ps[0].lng, ps[0].lat], [ps[0].lng, ps[0].lat]));
+    const fitOpts = { padding: 44, maxZoom: 15.5, duration: 0 };
+    const map = new ml.Map({
+      container: el,
+      style: isDark() ? STYLE_URL.dark : STYLE_URL.light,
+      center: [-0.128, 51.507], zoom: 11,
+      attributionControl: { compact: true },
+      dragRotate: false, pitchWithRotate: false, touchPitch: false
     });
-    if (latlngs.length) map.fitBounds(latlngs, { padding: [30, 30], maxZoom: 15 });
-    else map.setView([51.507, -0.128], 12);
+    map.touchZoomRotate.disableRotation();
+    map.addControl(new ml.NavigationControl({ showCompass: false }), 'top-left');
+    if (fit.length > 1) map.fitBounds(boundsOf(fit), fitOpts);
+    else if (fit.length) map.jumpTo({ center: [fit[0].lng, fit[0].lat], zoom: 14 });
+
+    // Route der Tagesziele (ohne Hotel) – nach jedem Stilwechsel neu einfügen
+    const stops = points.filter((p) => p.badge !== 'H');
+    const addRoute = () => {
+      if (!opts.route || stops.length < 2 || map.getSource('route')) return;
+      map.addSource('route', { type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: stops.map((p) => [p.lng, p.lat]) } } });
+      map.addLayer({ id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': stops[0].color, 'line-width': 3, 'line-opacity': 0.8, 'line-dasharray': [2, 2] } });
+    };
+    map.on('style.load', addRoute);
+
+    // Hell/Dunkel live umschalten
+    const mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    let dark = isDark();
+    const onTheme = () => {
+      if (!document.body.contains(el)) {
+        window.removeEventListener('themechange', onTheme);
+        if (mq && mq.removeListener) mq.removeListener(onTheme);
+        map.remove();
+        return;
+      }
+      if (isDark() === dark) return;
+      dark = isDark();
+      map.setStyle(dark ? STYLE_URL.dark : STYLE_URL.light);
+    };
+    window.addEventListener('themechange', onTheme);
+    if (mq && mq.addListener) mq.addListener(onTheme);
+
+    // Nummern-Pins mit Popup (Name, Details, Route)
+    points.forEach((p) => {
+      const pin = document.createElement('div');
+      pin.className = 'lf-pin';
+      pin.style.background = p.color;
+      pin.textContent = p.badge || '';
+      pin.title = p.label;
+      const popup = new ml.Popup({ offset: 16, closeButton: false, maxWidth: '240px' })
+        .setHTML(`<b>${esc(p.label)}</b>${p.href ? `<br><a href="${p.href}">Details</a>` : ''}<br><a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}&travelmode=transit" target="_blank" rel="noopener">Route</a>`);
+      new ml.Marker({ element: pin }).setLngLat([p.lng, p.lat]).setPopup(popup).addTo(map);
+    });
+
+    // Randpfeile für Punkte außerhalb des sichtbaren Bereichs
+    const edges = points.map((p) => {
+      const d = document.createElement('button');
+      d.type = 'button';
+      d.className = 'sm-edge lf-edge';
+      d.hidden = true;
+      d.title = p.label + ' (außerhalb, antippen zum Zeigen)';
+      d.addEventListener('click', (ev) => { ev.stopPropagation(); map.fitBounds(boundsOf(points), { padding: 44, maxZoom: 15.5 }); });
+      el.appendChild(d);
+      return { p, d };
+    });
+    const updateEdges = () => {
+      const w = el.clientWidth, h = el.clientHeight;
+      const c = map.getCenter();
+      edges.forEach(({ p, d }) => {
+        const q = map.project([p.lng, p.lat]);
+        const inside = q.x >= 0 && q.x <= w && q.y >= 0 && q.y <= h;
+        d.hidden = inside;
+        if (inside) return;
+        const dx = q.x - w / 2, dy = q.y - h / 2;
+        const deg = Math.atan2(dx, -dy) * 180 / Math.PI;
+        const k = Math.min((w / 2 - 80) / Math.abs(dx || 1e-6), (h / 2 - 22) / Math.abs(dy || 1e-6));
+        d.style.left = (w / 2 + dx * k) + 'px';
+        d.style.top = (h / 2 + dy * k) + 'px';
+        d.innerHTML = edgePill(p, deg, distKm(p, { lat: c.lat, lng: c.lng }));
+      });
+    };
+    map.on('move', updateEdges);
+    map.on('load', updateEdges);
+
+    // Eigener Standort (nur lokal angezeigt)
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition((pos) => {
-        L.circleMarker([pos.coords.latitude, pos.coords.longitude], { radius: 8, color: '#fff', weight: 3, fillColor: '#0098D4', fillOpacity: 1 })
-          .addTo(map).bindPopup('Du bist hier');
+        const me = document.createElement('div');
+        me.className = 'me-dot';
+        me.title = 'Du bist hier';
+        new ml.Marker({ element: me }).setLngLat([pos.coords.longitude, pos.coords.latitude]).addTo(map);
       }, () => undefined, { timeout: 8000, maximumAge: 60000 });
     }
-    setTimeout(() => map.invalidateSize(), 50);
-    if (onReady) onReady();
     return true;
   } catch {
     return false;

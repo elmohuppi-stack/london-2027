@@ -1,7 +1,7 @@
 import { esc, inline } from '../util';
 import { days, dayByDate, DayItem, Day, restaurants, placeById, museumById, optionById, DAY_COLORS, places } from '../data';
 import { icon, routeSteps, navButtons, img, lineChip } from '../ui';
-import { schematicMap, MapPoint } from '../map';
+import { staticMap, MapPoint } from '../map';
 import type { View } from '../main';
 
 const TYPE_ICON: Record<string, string> = { transport: 'train', museum: 'museum', sight: 'star', food: 'food', rest: 'bed' };
@@ -31,14 +31,17 @@ export function itemSummaryLine(it: DayItem): string {
   return '';
 }
 
-export function renderItem(day: Day, it: DayItem, open = false): string {
+export function renderItem(day: Day, it: DayItem, open = false, pts?: MapPoint[]): string {
   const m = it.museum ? museumById(it.museum) : undefined;
   const p = it.place ? placeById(it.place) : undefined;
+  // Nummer wie auf der Tageskarte (nicht bei Fahrten, die nur zum Ort hinführen)
+  const pin = pts && p && it.type !== 'transport' ? pts.filter((q) => q.lat === p.lat && q.lng === p.lng)[0] : undefined;
+  const num = pin && pin.badge ? `<span class="t-num" style="background:${pin.color}">${esc(pin.badge)}</span>` : '';
   const hasDetails = !!(it.text || it.route || it.tips || it.option || m || it.meal || p);
   const head = `
     <span class="t-time">${esc(it.time)}</span>
     <span class="t-icon">${icon(TYPE_ICON[it.type] || 'star', 18)}</span>
-    <span class="t-main"><span class="t-title">${esc(it.title)}</span><span class="t-sub">${itemSummaryLine(it)}</span></span>`;
+    <span class="t-main"><span class="t-title">${num}${esc(it.title)}</span><span class="t-sub">${itemSummaryLine(it)}</span></span>`;
   if (!hasDetails) return `<li class="t-item t-${it.type}"><div class="t-row">${head}</div></li>`;
   return `<li class="t-item t-${it.type}">
     <details${open ? ' open' : ''}>
@@ -126,8 +129,8 @@ export const dayView: View = (params) => {
         ${day.walkKm ? `<span class="chip">${icon('walk', 16)} ${esc(day.walkKm)}</span>` : ''}
         ${day.zones ? `<span class="chip">${icon('train', 16)} ${esc(day.zones)}</span>` : ''}
       </div>
-      ${pts.length > 1 ? `<a class="map-thumb" href="#/karte/${day.date}" aria-label="Karte des Tages öffnen">${schematicMap(pts, { width: 360, height: 210 })}<span class="map-thumb-label">Tageskarte · antippen</span></a>` : ''}
-      <ol class="timeline">${day.items.map((it) => renderItem(day, it)).join('')}</ol>
+      ${pts.length > 1 ? (() => { const sm = staticMap(day.date, pts, { route: true }); return sm ? `<a class="map-thumb" href="#/karte/${day.date}" aria-label="Karte des Tages öffnen">${sm}<span class="map-thumb-label"><span>Tageskarte · große Karte öffnen</span>${icon('chevron', 18)}</span></a>` : ''; })() : ''}
+      <ol class="timeline">${day.items.map((it) => renderItem(day, it, false, pts)).join('')}</ol>
       ${evening}
       <section class="card card-soft">
         <h3>${icon('people', 18)} Was die Kinder erwartet</h3>

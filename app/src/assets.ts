@@ -8,3 +8,7 @@ export async function loadEncrypted(): Promise<string> {
   if (!r.ok) throw new Error('Datei nicht gefunden');
   return r.text();
 }
+const maps = import.meta.glob('../maps/*.jpg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>;
+export function mapSrc(file: string): string {
+  return maps['../maps/' + file] || '';
+}

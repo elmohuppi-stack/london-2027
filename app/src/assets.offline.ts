@@ -10,3 +10,7 @@ export async function loadEncrypted(): Promise<string> {
   if (!v) throw new Error('Keine Daten eingebettet');
   return v;
 }
+const maps = import.meta.glob('../maps/*.jpg', { eager: true, query: '?inline', import: 'default' }) as Record<string, string>;
+export function mapSrc(file: string): string {
+  return maps['../maps/' + file] || '';
+}

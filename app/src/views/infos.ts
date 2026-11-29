@@ -93,7 +93,7 @@ function appHtml(): string {
     <h3>Ausdrucken</h3><p>Für die Nokia-Handys: <a href="#/druck/alle">alle Tagesblätter drucken</a>.</p>
     <h3>Bildnachweise</h3>
     ${credits.length ? `<ul class="credits">${credits.map((c) => `<li>${esc(c.alt || c.title || c.file)} – ${esc(c.author || 'unbekannt')}, ${esc(c.license || '')}${c.source ? ` (<a href="${esc(c.source)}" target="_blank" rel="noopener">Wikimedia Commons</a>)` : ''}</li>`).join('')}</ul>` : '<p class="muted">Bilder folgen.</p>'}
-    <p class="muted small">Karten: © OpenStreetMap-Mitwirkende. Alle Angaben ohne Gewähr – Öffnungszeiten und Preise vor der Reise prüfen.</p>`;
+    <p class="muted small">Karten: OpenFreeMap, © OpenMapTiles, Daten © OpenStreetMap-Mitwirkende. Alle Angaben ohne Gewähr – Öffnungszeiten und Preise vor der Reise prüfen.</p>`;
 }
 
 export const infosView: View = (params) => {

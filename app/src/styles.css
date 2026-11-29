@@ -175,6 +175,7 @@ figure { margin: 0; position: relative; }
 .t-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .t-title { font-weight: 600; font-size: 15px; }
 .t-sub { font-size: 13px; color: var(--muted); }
+.t-num { display: inline-block; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 99px; color: #fff; font: 700 11px/20px var(--font); text-align: center; margin-right: 6px; vertical-align: 1px; }
 .t-chev { color: var(--muted); transition: transform .15s; }
 details[open] > summary .t-chev { transform: rotate(90deg); }
 .t-museum .t-icon, .t-sight .t-icon { color: var(--accent); }
@@ -189,14 +190,30 @@ details[open] > summary .t-chev { transform: rotate(90deg); }
 .route-dir, .route-note { font-size: 13px; color: var(--muted); }
 
 .map-thumb { display: block; position: relative; border-radius: 14px; overflow: hidden; }
-.map-thumb-label { position: absolute; left: 10px; bottom: 10px; font-size: 12px; background: var(--surface); color: var(--ink); padding: 4px 8px; border-radius: 6px; }
-.schematic { display: block; border-radius: 14px; }
-.m-bg { fill: var(--map-bg); }
-.m-river { fill: none; stroke: var(--map-river); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
-.m-park { fill: var(--map-park); }
-.m-park-label { font: italic 10px var(--font); fill: var(--muted); }
-.m-badge { font: 700 10px var(--font); fill: #fff; }
-.m-label { font: 600 10px var(--font); fill: var(--ink); paint-order: stroke; stroke: var(--map-bg); stroke-width: 3px; }
+.map-thumb { text-decoration: none; background: var(--surface); box-shadow: var(--shadow); }
+.map-thumb .static-map-img { border-radius: 0; }
+.map-thumb-label { display: flex; align-items: center; justify-content: space-between; padding: 9px 12px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.map-thumb-label .ico { color: var(--muted); }
+
+/* Vorgerenderte Karte (Offline) mit Nummern-Pins, Tagesroute und Randpfeilen */
+.static-map-img { position: relative; overflow: hidden; border-radius: 14px; background: var(--map-bg); line-height: 0; }
+.static-map-img img { width: 100%; height: auto; }
+.static-map-img .sm-dark { display: none; }
+:root[data-theme='dark'] .static-map-img .sm-light { display: none; }
+:root[data-theme='dark'] .static-map-img .sm-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .static-map-img .sm-light { display: none; }
+  :root:not([data-theme='light']) .static-map-img .sm-dark { display: block; }
+}
+.sm-route { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.sm-route polyline { fill: none; stroke-width: 3; stroke-dasharray: 6 7; stroke-linecap: round; stroke-linejoin: round; opacity: .8; vector-effect: non-scaling-stroke; }
+.sm-pin { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 99px; border: 2px solid #fff; color: #fff; font: 700 11px/22px var(--font); text-align: center; text-decoration: none; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+.sm-edge { position: absolute; display: inline-flex; align-items: center; white-space: nowrap; background: var(--surface); color: var(--ink); border: 0; border-radius: 99px; padding: 3px 9px 3px 6px; font: 600 12px/1.2 var(--font); text-decoration: none; box-shadow: 0 1px 4px rgba(0,0,0,.3); }
+.sm-edge-left, .sm-edge-right { transform: translateY(-50%); }
+.lf-edge { z-index: 800; transform: translate(-50%, -50%); cursor: pointer; }
+.edge-arrow { margin-right: 4px; color: var(--accent); }
+.edge-dot { display: inline-block; width: 18px; height: 18px; border-radius: 99px; color: #fff; font: 700 9px/18px var(--font); text-align: center; margin-right: 5px; box-shadow: 0 0 0 1.5px #fff; }
+.sm-attr { position: absolute; right: 0; bottom: 0; font: 9px/1.4 var(--font); padding: 1px 5px; background: var(--surface); color: var(--muted); opacity: .85; border-top-left-radius: 6px; }
 
 .variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); grid-gap: 8px; gap: 8px; }
 .variant { border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
@@ -268,14 +285,15 @@ details[open] > summary .t-chev { transform: rotate(90deg); }
 .sources summary { cursor: pointer; padding: 6px 0; }
 
 /* ---------- Karte ---------- */
-.live-map { height: 62vh; min-height: 320px; border-radius: 14px; overflow: hidden; z-index: 0; }
+.live-map { position: relative; height: 62vh; min-height: 320px; border-radius: 14px; overflow: hidden; z-index: 0; }
 .place-list { list-style: none; padding: 0; margin: 0; }
 .place-list li { display: flex; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .dotc { width: 26px; height: 26px; border-radius: 99px; color: #fff; font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-right: 10px; }
 .pl-name { flex: 1; }
 .pl-route { padding: 8px; color: var(--muted); }
-.lf-icon { background: none; border: 0; }
-.lf-pin { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 99px; border: 2px solid #fff; color: #fff; font: 700 10px var(--font); box-shadow: 0 1px 4px rgba(0,0,0,.4); }
+.me-dot { width: 18px; height: 18px; border-radius: 99px; background: #0098D4; border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
+.live-map .maplibregl-popup-content { font: 14px/1.4 var(--font); color: #15202B; border-radius: 10px; padding: 10px 12px; }
+.lf-pin { cursor: pointer; display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 99px; border: 2px solid #fff; color: #fff; font: 700 10px var(--font); box-shadow: 0 1px 4px rgba(0,0,0,.4); }
 
 /* ---------- Infos ---------- */
 .md h2 { font-family: var(--display); font-size: 24px; margin: 0 0 12px; }
@@ -352,6 +370,3 @@ tr:last-child td { border-bottom: 0; }
 .site-footer a { color: var(--muted); margin: 0 10px; }
 .theme-btn { display: inline-flex; align-items: center; font: inherit; font-size: 13px; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; margin: 0 10px 10px; cursor: pointer; vertical-align: middle; }
 .theme-btn .ico { margin-right: 6px; vertical-align: 0; }
-/* OSM-Kacheln im Dunkelmodus abdunkeln */
-:root[data-theme='dark'] .leaflet-tile-pane { filter: brightness(.75) invert(1) contrast(.9) hue-rotate(200deg) saturate(.5) brightness(.9); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .leaflet-tile-pane { filter: brightness(.75) invert(1) contrast(.9) hue-rotate(200deg) saturate(.5) brightness(.9); } }

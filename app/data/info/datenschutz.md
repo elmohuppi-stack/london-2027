@@ -16,13 +16,16 @@ Die App legt im Browser (localStorage) nur ab, was für ihre Funktion nötig ist
 | Schlüssel | Inhalt | Zweck |
 |---|---|---|
 | `ldn27:checklist` | welche Punkte der Checkliste abgehakt sind | Fortschritt der Reisevorbereitung |
+| `theme` | gewähltes Farbschema (Hell oder Dunkel); fehlt bei „Auto“ | Farbschema beim nächsten Öffnen beibehalten |
 | `ldn27:key` | ein aus dem Familien-Passwort abgeleiteter Schlüssel, **nicht** das Passwort selbst – nur wenn „Auf diesem Gerät merken“ gewählt ist | Buchungsdaten ohne erneute Passworteingabe öffnen |
 
 Dazu speichert der Browser die App-Dateien in einem Offline-Speicher (Service Worker), damit sie ohne Internet funktioniert. Alles bleibt auf deinem Gerät. Löschen kannst du es über **Infos → Buchungen → Sperren** oder indem du die Websitedaten im Browser löschst.
 
-## Karte (OpenStreetMap)
+## Karte (OpenFreeMap)
 
-Öffnest du die Karte mit Internetverbindung, lädt dein Browser die Kartenkacheln direkt von **tile.openstreetmap.org**. Betreiber ist die OpenStreetMap Foundation mit Sitz im Vereinigten Königreich. Dabei werden technisch bedingt deine **IP-Adresse**, Datum und Uhrzeit sowie Browserangaben übertragen. Für das Vereinigte Königreich gibt es einen Angemessenheitsbeschluss der EU-Kommission. Rechtsgrundlage ist unser berechtigtes Interesse an einer brauchbaren Kartendarstellung (Art. 6 Abs. 1 lit. f DSGVO). Siehe die [Datenschutzerklärung der OSM Foundation](https://osmfoundation.org/wiki/Privacy_Policy). Ohne Internet zeigt die App eine vereinfachte Karte und lädt nichts nach.
+Ohne Internet zeigt die App fertige Kartenbilder, die mit der App ausgeliefert werden. Dabei wird nichts nachgeladen.
+
+Öffnest du die Karte mit Internetverbindung, lädt dein Browser Kartenstil, Kartenkacheln und Schriften direkt von **tiles.openfreemap.org**. Betreiber ist die Hyperknot Software Kft. in Ungarn (EU). Dabei werden technisch bedingt deine **IP-Adresse**, Datum und Uhrzeit sowie Browserangaben übertragen. Nach eigenen Angaben setzt OpenFreeMap keine Cookies, speichert in den Zugriffsprotokollen keine IP-Adressen und löscht Fehlerprotokolle, die IP-Adressen enthalten können, nach 7 Tagen. Rechtsgrundlage ist unser berechtigtes Interesse an einer brauchbaren Kartendarstellung (Art. 6 Abs. 1 lit. f DSGVO). Siehe die [Datenschutzerklärung von OpenFreeMap](https://openfreemap.org/privacy). Die Kartendaten stammen von OpenStreetMap.
 
 ## Standort
 

@@ -72,6 +72,7 @@ document.addEventListener('click', (e) => {
   const order: Theme[] = ['auto', 'light', 'dark'];
   const next = order[(order.indexOf(getTheme()) + 1) % order.length];
   applyTheme(next);
+  window.dispatchEvent(new Event('themechange'));
   btn.outerHTML = themeButton();
 });
 

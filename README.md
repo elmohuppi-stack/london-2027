@@ -31,6 +31,15 @@ Alle Inhalte liegen als Daten unter `app/data/`. Für Änderungen musst du keine
 - `checklist.json`, `budget.json`
 - `images.json` + `public/images/`: Bilder (Wikimedia Commons) mit Bildnachweis
 
+**Karten:** Ändern sich Orte (Koordinaten in `places.json`, `restaurants.json`, `options.json` oder die Orte eines Tages in `days.json`), die Offline-Kartenbilder neu erzeugen und mit committen:
+
+```sh
+cd scripts/maps && npm install   # einmalig (sharp, MapLibre Native)
+cd ../../app && npm run maps     # schreibt app/maps/*.jpg und app/maps/manifest.json
+```
+
+Die Bilder kommen von OpenFreeMap (Stile „positron“ und „dark“) und werden lokal gerendert. Online zeigt die App dieselben Stile interaktiv mit MapLibre GL. Geräte ohne WebGL2 (z. B. altes iPad) und die Offline-Datei zeigen immer die Bilder.
+
 **Private Daten** (Flüge, Hotel, Buchungscodes, Telefonnummern) stehen in `app/private/private.json`. Diese Datei kommt nicht ins Git und wird beim Build verschlüsselt (AES-256-GCM, PBKDF2) nach `public/private.enc.json` geschrieben. In der App entsperrst du sie unter **Infos → Buchungen** mit dem Familien-Passwort.
 
 ## Deployment auf nuernberg-16gb (london.elmarhepp.de)

@@ -1,7 +1,7 @@
 import { esc } from '../util';
 import { days, dayByDate, places, restaurants, options, DAY_COLORS, museumById } from '../data';
 import { icon, pageHeader } from '../ui';
-import { schematicMap, interactiveMap, MapPoint } from '../map';
+import { staticMap, interactiveMap, MapPoint } from '../map';
 import { dayPoints } from './day';
 import type { View } from '../main';
 
@@ -37,18 +37,17 @@ function allPoints(filter: string): MapPoint[] {
 export const mapView: View = (params) => {
   const filter = params[0] || 'alle';
   const pts = allPoints(filter);
-  const raf = pts.filter((p) => p.lat > 51.58);
-  const central = pts.filter((p) => p.lat <= 51.58);
+  const isDay = !!dayByDate(filter);
+  const sm = staticMap(filter, pts, { route: isDay, interactive: true });
   const chips = [['alle', 'Alle']].concat(days.map((d) => [d.date, d.short])).concat([['essen', 'Essen'], ['optionen', 'Optionen']]);
   const html = `
     ${pageHeader('Karte', { extra: `<nav class="tabs" aria-label="Filter">${chips.map(([id, l]) => `<a class="tab${id === filter ? ' active' : ''}" href="#/karte/${id}">${esc(l)}</a>`).join('')}</nav>` })}
     <main class="content">
       <div id="live-map" class="live-map" hidden></div>
       <div id="static-map" class="static-map">
-        ${schematicMap(central.length ? central : pts, { width: 380, height: 440 })}
-        ${raf.length ? `<p class="small muted">${icon('pin', 14)} Außerhalb der Karte: ${raf.map((p) => esc(p.label)).join(', ')} (Hendon, ca. 12 km nördlich)</p>` : ''}
+        ${sm}
       </div>
-      <p class="small muted" id="map-note">${navigator.onLine ? 'Interaktive Karte wird geladen …' : 'Offline: vereinfachte Karte. Mit Internet erscheint die interaktive Karte.'}</p>
+      <p class="small muted" id="map-note">${navigator.onLine ? 'Interaktive Karte wird geladen …' : 'Offline: feste Karte. Mit Internet lässt sie sich verschieben und zoomen.'}</p>
       <ul class="place-list">${pts.map((p) => `
         <li><span class="dotc" style="background:${p.color}">${esc(p.badge || '')}</span>
           <span class="pl-name">${p.href ? `<a href="${p.href}">${esc(p.label)}</a>` : esc(p.label)}</span>
@@ -62,13 +61,13 @@ export const mapView: View = (params) => {
       const note = root.querySelector('#map-note') as HTMLElement;
       if (!navigator.onLine || !pts.length) return;
       live.hidden = false;
-      interactiveMap(live, pts).then((ok) => {
+      interactiveMap(live, pts, { route: isDay }).then((ok) => {
         if (ok) {
           (root.querySelector('#static-map') as HTMLElement).hidden = true;
           note.textContent = 'Tippe auf einen Punkt für Details und Route. Blauer Punkt = dein Standort (falls erlaubt).';
         } else {
           live.hidden = true;
-          note.textContent = 'Interaktive Karte nicht verfügbar – vereinfachte Karte.';
+          note.textContent = 'Interaktive Karte nicht verfügbar – feste Karte.';
         }
       });
     }

@@ -268,7 +268,7 @@ Diese Optionen stehen in der App als **Tausch- oder Regen-Optionen** bei den pas
 - **Vite + Vanilla TypeScript**, Single-Page-App mit Hash-Routing, mobile-first CSS mit Dark Mode. Keine schwere Framework-Abhängigkeit.
 - **Inhalte als Daten** unter `app/data/` (`days.json`, `places.json`, `restaurants.json`, `transport.json`, `info.json`, `bookings.json`, `museums/*.md`). Änderungen gehen so ohne Code.
 - **Offline:** `vite-plugin-pwa` (Workbox) lädt alle Seiten, Daten, Bilder und statischen Karten vorab. Ein Manifest ermöglicht „Zum Home-Bildschirm“ auf iOS und Android.
-- **Karten:** Leaflet mit OpenStreetMap, solange Netz da ist. **Vorgerenderte statische Tageskarten** als Offline-Fallback, dazu Deep-Links zu Google Maps und Citymapper.
+- **Karten:** MapLibre GL mit OpenFreeMap (OpenStreetMap-Daten), solange Netz da ist. **Vorgerenderte statische Tageskarten** als Offline-Fallback, dazu Deep-Links zu Google Maps und Citymapper.
 - **Bilder:** Wikimedia Commons, verkleinert und als WebP gespeichert, mit einer Credits-Seite.
 - **Zwei Versionen** (Entscheidung vom 29.11.2026):
   1. **Server-Version:** PWA auf dem eigenen Webserver (HTTPS nötig). Läuft nach dem ersten Öffnen offline, Updates kommen automatisch. Läuft als nginx-Container auf nuernberg-16gb unter **london.elmarhepp.de**, gebaut aus Git auf dem Server (Regeln aus dem Repo `platform`, siehe README).

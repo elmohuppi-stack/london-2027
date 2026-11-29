@@ -63,9 +63,10 @@ export default defineConfig(({ mode }) => {
           navigateFallback: 'index.html',
           runtimeCaching: [
             {
-              urlPattern: /^https:\/\/tile\.openstreetmap\.org\//,
+              // OpenFreeMap: Stile, Kacheln, Schriften – für unterwegs zwischenspeichern
+              urlPattern: /^https:\/\/tiles\.openfreemap\.org\//,
               handler: 'CacheFirst',
-              options: { cacheName: 'osm-tiles', expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 60 } }
+              options: { cacheName: 'openfreemap', expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 30 } }
             }
           ]
         }

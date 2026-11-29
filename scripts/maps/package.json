@@ -1,0 +1,10 @@
+{
+  "name": "london-2027-maps",
+  "private": true,
+  "type": "module",
+  "description": "Erzeugt die Offline-Kartenbilder (nur lokal nötig, nicht im Docker-Build)",
+  "dependencies": {
+    "@maplibre/maplibre-gl-native": "^6.4.1",
+    "sharp": "^0.34.0"
+  }
+}

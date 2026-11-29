@@ -1,7 +1,7 @@
 import { esc, inline, londonNow, germanTime, toMin, daysBetween, TRIP_START, TRIP_END, load } from '../util';
 import { days, dayByDate, checklist, Day, DayItem } from '../data';
 import { icon, routeSteps, navButtons, img } from '../ui';
-import { renderItem } from './day';
+import { renderItem, dayPoints } from './day';
 import type { View } from '../main';
 
 function nextItem(day: Day, minutes: number): { item: DayItem; idx: number; current?: DayItem } | null {
@@ -92,7 +92,7 @@ export const todayView: View = (_params, query) => {
       ${nextBlock}
       <section class="card">
         <div class="card-head"><h3>Heute</h3><a href="#/tag/${day.date}">Ganzer Tag</a></div>
-        <ol class="timeline compact">${day.items.map((it) => renderItem(day, it)).join('')}</ol>
+        <ol class="timeline compact">${day.items.map((it) => renderItem(day, it, false, dayPoints(day))).join('')}</ol>
       </section>
       <section class="card card-soft">
         <h3>${icon('bulb', 18)} Tipp für heute</h3>
