@@ -44,31 +44,33 @@ Das Deployment folgt den Regeln aus dem Repo `platform` (NEUE-APP.md, ARCHITEKTU
 - Impressum per absolutem Link auf elmarhepp.de, eigene kurze Datenschutzseite (`#/infos/datenschutz`)
 - **Ablaufdatum:** Nach der Reise (ca. Mai 2027) abschalten oder als statisches Archiv behalten. Das ist die Antwort auf die Abschaltfrage.
 
-### Erstes Deployment
+### Erstes Deployment (Ablauf nach platform/NEUE-APP.md 4)
 
 ```sh
-# 0. Port prüfen
+# 0. Portblock gegen sites-available prüfen (3131 muss fehlen)
 ssh elmarhepp 'grep -rh proxy_pass /etc/nginx/sites-available/ | sort -u'
 
-# 1. Code
-ssh elmarhepp 'git clone git@github.com:elmohuppi-stack/london-2027.git /var/www/london'
+# 1. Verzeichnis und Code – öffentliches Repo per HTTPS, wie alle Apps
+ssh elmarhepp 'git clone https://github.com/elmohuppi-stack/london-2027.git /var/www/london'
 
-# 2. Private Daten (untrackt, Mode 600)
+# 2. Private Daten, untrackt, Mode 600 (entspricht der .env anderer Apps)
 ssh elmarhepp 'mkdir -p /var/www/london/app/private && chmod 700 /var/www/london/app/private'
 scp app/private/private.json elmarhepp:/var/www/london/app/private/private.json
-ssh elmarhepp 'cat > /var/www/london/app/private/.password' <<< 'FAMILIEN-PASSWORT'
+ssh elmarhepp 'umask 077 && cat > /var/www/london/app/private/.password'   # Passwort eintippen, Strg-D
 ssh elmarhepp 'chmod 600 /var/www/london/app/private/*'
 
-# 3. Container bauen und starten
-ssh elmarhepp 'cd /var/www/london && docker compose up -d --build'
+# 3. Stack bauen und starten
+./deploy.sh main elmarhepp
 ssh elmarhepp 'docker ps --filter name=london --format "{{.Names}}\t{{.Status}}"'
 
-# 4. Host-nginx und Zertifikat
+# 4. nginx-Vhost, Symlink, testen
 scp deploy/nginx-host-london.conf elmarhepp:/etc/nginx/sites-available/london.conf
 ssh elmarhepp 'ln -s /etc/nginx/sites-available/london.conf /etc/nginx/sites-enabled/ && nginx -t && systemctl reload nginx'
+
+# 5. Zertifikat
 ssh elmarhepp 'certbot --nginx -d london.elmarhepp.de'
 
-# 5. Prüfen
+# 6. Verifikation
 curl -I https://london.elmarhepp.de/
 ssh elmarhepp 'free -h; docker ps --format "{{.Names}}\t{{.Status}}" | sort'
 ```
@@ -78,10 +80,10 @@ Ein DNS-Eintrag ist nicht nötig, weil die Wildcard `*.elmarhepp.de` schon auf d
 ### Updates
 
 ```sh
-ssh elmarhepp 'cd /var/www/london && git pull origin main && docker compose up -d --build'
+./deploy.sh main elmarhepp
 ```
 
-Geänderte Buchungsdaten: `private.json` per `scp` neu hochladen, dann wie oben neu bauen.
+Das Skript prüft vorher, dass `/var/www/london` ein Git-Checkout ist und dass `origin` auf `london-2027` zeigt. Dann macht es auf dem Server `git fetch` → `checkout` → `pull` → `docker compose up -d --build`. Geänderte Buchungsdaten: `private.json` per `scp` neu hochladen und `./deploy.sh` erneut ausführen.
 
 ### Nach dem Livegang im Repo `platform` nachtragen
 
