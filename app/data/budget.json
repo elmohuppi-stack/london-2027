@@ -1,0 +1,62 @@
+{
+  "rate": 1.17,
+  "rateNote": "Kurs £1 ≈ €1,17 (Annahme, vor der Reise aktualisieren)",
+  "items": [
+    {
+      "cat": "Einreise",
+      "text": "UK ETA, 5 × £20",
+      "min": 100,
+      "max": 100
+    },
+    {
+      "cat": "Verkehr",
+      "text": "Gatwick ↔ London, hin und zurück, Familie",
+      "min": 85,
+      "max": 100
+    },
+    {
+      "cat": "Verkehr",
+      "text": "U-Bahn/Bus in London, 6 Tage",
+      "min": 170,
+      "max": 200
+    },
+    {
+      "cat": "Verkehr",
+      "text": "Visitor Oyster Kartengebühr",
+      "min": 7,
+      "max": 7
+    },
+    {
+      "cat": "Eintritt",
+      "text": "Tower of London (3 Erw. inkl. 18 J. + 2 Kinder, online)",
+      "min": 148,
+      "max": 152,
+      "todo": false
+    },
+    {
+      "cat": "Eintritt",
+      "text": "HMS Belfast (3 Erw. + 2 Kinder)",
+      "min": 107,
+      "max": 107,
+      "todo": false
+    },
+    {
+      "cat": "Eintritt",
+      "text": "Kostenlose Museen: NHM, Science, RAF, IWM, British Museum",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "cat": "Essen",
+      "text": "Mittag + Abend + Snacks, 6 Tage à £90–150",
+      "min": 540,
+      "max": 900
+    },
+    {
+      "cat": "Optional",
+      "text": "Optional: Tower Bridge Exhibition £65, Churchill War Rooms £136, Ceremony of the Keys £50, Themse-Boot, Wonderlab",
+      "min": 0,
+      "max": 320
+    }
+  ]
+}

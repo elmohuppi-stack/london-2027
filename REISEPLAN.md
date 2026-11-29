@@ -60,7 +60,7 @@ Grundlage sind zwei KI-Entwürfe ([plan1.md](plan1.md) und [plan2.md](plan2.md))
 | Feb | Roaming-Konditionen der Handyverträge prüfen (siehe Abschnitt 6) |
 | 2–3 Wochen vorher | Kostenlose Zeitfenster buchen: Natural History Museum, Science Museum, British Museum, ggf. Sky Garden |
 | 1–2 Wochen vorher | **Bauarbeiten an Ostern** auf der Gatwick-Strecke prüfen (National Rail „Engineering works“) |
-| Vor Abflug | Google-Maps-Offlinekarte „London“ laden, Citymapper und die App installieren, Apple/Google Pay einrichten |
+| Vor Abflug | Google-Maps-Offlinekarte „London“ laden, Citymapper und die App auf den Android-Handys installieren, Google Pay (Google Wallet) einrichten, Infoblatt für Nokia-Nutzer ausdrucken |
 
 ---
 
@@ -105,7 +105,7 @@ Grundsatz: Es gibt **keine Papier-Tickets**. Jede Person hält beim Ein- und Aus
 
 | Person | Zahlungsmittel | Tageslimit Zone 1–2 (2026) |
 |---|---|---|
-| Elternteil 1 | eigene Kreditkarte oder Apple/Google Pay | £8.90 |
+| Elternteil 1 | eigene Kreditkarte oder Google Pay (Android) | £8.90 |
 | Elternteil 2 | **eigene**, andere Karte bzw. anderes Handy | £8.90 |
 | 18-Jähriger | eigene Karte/Handy (z. B. Debit-Visa oder Mastercard). **Falls er keine hat: Visitor Oyster Card** | £8.90 |
 | 15-Jähriger | **Visitor Oyster Card mit „Young Visitor“-Rabatt**: am Schalter einer besetzten U-Bahn-Station (z. B. Paddington) freischalten lassen, das Kind muss dabei sein und den Pass mitbringen. Gilt 14 Tage und gibt 50 % auf alle Fahrten und Caps. Mit Kontaktlos-Zahlung gibt es diesen Rabatt **nicht** | ca. £4.45 |
@@ -113,11 +113,12 @@ Grundsatz: Es gibt **keine Papier-Tickets**. Jede Person hält beim Ein- und Aus
 
 **Wichtig:**
 - **Kartenkonflikt (card clash):** Nicht den ganzen Geldbeutel an den Leser halten, immer nur eine Karte.
-- Bei **Apple Pay** am iPhone den Express-Modus aktivieren. Dann funktioniert es ohne Entsperren, auch wenn der Akku fast leer ist.
+- **Google Pay:** NFC einschalten. Kleinbeträge gehen meist ohne Entsperren, den Akku trotzdem nie ganz leer werden lassen, denn auch beim Aussteigen muss man scannen.
+- **Mit einem alten Nokia-Handy** zahlt man nicht über das Handy, sondern mit einer eigenen kontaktlosen Bankkarte oder einer Visitor Oyster Card.
 - Jede Fahrt **ein- und aus-checken**, sonst wird der Höchstpreis berechnet.
 - Die Visitor Oyster kostet **ca. £7 einmalig**. Guthaben lädt man am Automaten auf.
-- Mittwoch (RAF Museum in Colindale, Zone 4) ist teurer: Zonen 1–4, ca. £13 für Erwachsene.
-- Busse kosten pro Fahrt £1.75 und zählen zum Tageslimit. Tipp: Oben vorne im Doppeldeckerbus sitzen ist die günstigste Stadtrundfahrt.
+- Mittwoch (RAF Museum in Colindale, Zone 4) ist teurer: Zonen 1–4, £12.80 für Erwachsene (Young Visitor £6.40).
+- Busse kosten pro Fahrt £1.85 (seit 01.11.2026) und zählen zum Tageslimit. Tipp: Oben vorne im Doppeldeckerbus sitzen ist die günstigste Stadtrundfahrt.
 
 **Nahverkehrsbudget für die Familie (ohne Gatwick):** etwa £30–40 pro Tag, für die ganze Reise **ca. £170–200**. Optional kommt das Uber Boat dazu (ca. £8–11 pro Erwachsenem pro Fahrt).
 
@@ -181,7 +182,7 @@ Die Öffnungszeiten werden in der Recherche-Phase für März 2027 verifiziert. D
 | 13:00–14:00 | Mittag: Museumscafé oder Pret, Chopstix bzw. ein Meal Deal an der Thurloe Street / Exhibition Road | |
 | 14:00–17:30 | **Science Museum**: Exploring Space (Apollo-10-Kapsel), Making the Modern World (Dampfmaschinen, Lokomotiven), Flight-Galerie, Information Age. Optional **Wonderlab** (kostenpflichtig, interaktiv; eher für den 10-Jährigen) | Letzter Einlass ca. 17:15 |
 | 17:30–18:00 | Zurück nach Paddington | Circle/District Line |
-| 18:30 | Abendessen: It's All Greek To Me (101 Praed St) oder Hayat (6 Spring St) | jeweils ca. 5 Min. vom Hotel |
+| 18:30 | Abendessen: It's All Greek To Me (101 Praed St), Satay House oder wagamama Paddington (Hayat gestrichen: Hygienebewertung 1/5) | jeweils ca. 5 Min. vom Hotel |
 
 ### Di 23.03.: Tower of London, Tower Bridge und HMS Belfast
 | Zeit | Programm | Weg / Hinweis |
@@ -238,8 +239,8 @@ Die Öffnungszeiten werden in der Recherche-Phase für März 2027 verifiziert. D
 Diese Optionen stehen in der App als **Tausch- oder Regen-Optionen** bei den passenden Tagen:
 - **Tag 1:** Churchill War Rooms (originaler Kriegsbunker), London Transport Museum, Household Cavalry Museum
 - **Dienstag:** Tower Bridge Exhibition (Dampfmaschinen), Ceremony of the Keys
-- **Abende:** Themse-Boot in der Dämmerung, Sky Garden, Spaziergang am Abend über Westminster und South Bank
-- **Ganzer Tausch-Tag:** **Greenwich**: Royal Observatory (Nullmeridian, Planetarium), Cutty Sark, National Maritime Museum. Hinweg per Uber Boat, zurück mit der DLR.
+- **Abende:** Themse-Boot in der Dämmerung, Sky Garden (kostenlos nur werktags bis 18 Uhr, unter 16 J. danach kein Einlass), Spaziergang am Abend über Westminster und South Bank
+- **Ganzer Tausch-Tag:** **Greenwich**: Cutty Sark und National Maritime Museum. ⚠️ Das Royal Observatory ist seit 02.11.2026 bis voraussichtlich Sommer 2027 geschlossen. Hinweg per Uber Boat, zurück mit der DLR.
 - **Weitere:** Postal Museum mit **Mail Rail** (unterirdische Postbahn), **National Army Museum** (kostenlos), Battersea Power Station mit Lift 109, Brunel Museum (Thames Tunnel)
 
 ---
@@ -269,7 +270,10 @@ Diese Optionen stehen in der App als **Tausch- oder Regen-Optionen** bei den pas
 - **Offline:** `vite-plugin-pwa` (Workbox) lädt alle Seiten, Daten, Bilder und statischen Karten vorab. Ein Manifest ermöglicht „Zum Home-Bildschirm“ auf iOS und Android.
 - **Karten:** Leaflet mit OpenStreetMap, solange Netz da ist. **Vorgerenderte statische Tageskarten** als Offline-Fallback, dazu Deep-Links zu Google Maps und Citymapper.
 - **Bilder:** Wikimedia Commons, verkleinert und als WebP gespeichert, mit einer Credits-Seite.
-- **Schutz:** Privates GitHub-Repo mit Deployment über **Cloudflare Pages** (kostenlos). Die ganze Seite wird mit **StatiCrypt** per Familien-Passwort verschlüsselt (funktioniert auch offline). Dazu `noindex`.
+- **Zwei Versionen** (Entscheidung vom 29.11.2026):
+  1. **Server-Version:** PWA auf dem eigenen Webserver (HTTPS nötig). Läuft nach dem ersten Öffnen offline, Updates kommen automatisch. Deployment per rsync (`scripts/deploy.sh`).
+  2. **Offline-Version:** eine einzige HTML-Datei mit allen Bildern (`releases/london-2027-offline.html`, vite-plugin-singlefile). Läuft ohne Server, zum Weitergeben per Messenger oder USB.
+- **Schutz:** Private Daten (Buchungen, Telefonnummern) werden beim Build verschlüsselt (AES-GCM, PBKDF2) und in der App mit dem Familien-Passwort entsperrt. Der Reiseführer selbst ist offen, aber mit `noindex` und robots.txt vor Suchmaschinen geschützt.
 
 ### Struktur
 ```
@@ -285,6 +289,12 @@ london-2027/
 
 ---
 
+### Geräte der Familie
+- **Android-Handys:** die Hauptgeräte. Hier wird die App installiert (Chrome → „Zum Startbildschirm hinzufügen“). Dafür wird optimiert und getestet.
+- **Alte Nokia-Handys** (Tastenhandys): Darauf läuft keine App. Für sie gibt es einen **druckbaren Tagesplan** (A6-Faltblatt bzw. PDF mit Tagesübersicht, Hoteladresse, Notfallnummern und Treffpunkt bei Verlust). Dazu kommt eine **Notfall-SMS-Vorlage**.
+- **Altes iPad im Hotel:** Darauf läuft der ältere Safari. Deshalb wird konservatives JavaScript und CSS verwendet (Build-Ziel ältere Browser, @vitejs/plugin-legacy), und die App wird im Tablet-Querformat getestet. Am Abend lässt sich der nächste Tag dort gemeinsam auf dem großen Bildschirm planen.
+- **Druckansicht:** Jede Tagesseite hat eine Druckansicht (`@media print`).
+
 ## 11. Umsetzung in Phasen
 
 1. **Recherche und Verifizierung** mit parallelen Agents:
@@ -294,7 +304,7 @@ london-2027/
 2. **Inhalte**: Die Abschnitte 3–9 werden in strukturierte Daten übertragen und die Museumsführer geschrieben.
 3. **App-Gerüst**: Vite, Routing, Views, PWA.
 4. **Karten und Bilder**: Koordinaten erfassen, statische Karten rendern, Bilder laden.
-5. **Schutz und Deployment**: Git-Repo, Cloudflare Pages, StatiCrypt.
+5. **Deployment**: auf den eigenen Server (rsync) und die Offline-Datei bauen.
 6. **Test mit euch** auf den Handys, Buchungsdaten eintragen, im Februar 2027 die Fakten aktualisieren.
 
 ## 12. Was wir von euch brauchen
@@ -303,7 +313,7 @@ london-2027/
 - Tag 1: Churchill War Rooms oder London Transport Museum statt Covent Garden?
 - Handyanbieter jedes Familienmitglieds (Roaming)
 - Ob der 18-Jährige eine eigene Kontaktlos-Karte hat
-- Ein Familien-Passwort und einen Cloudflare-Account
+- Ein Familien-Passwort und den Zugang zum eigenen Server (SSH/rsync, HTTPS)
 
 ## 13. Verifizierung
 - `npm run build` und `npm run preview`, dann im Chrome DevTools-Gerätemodus alle Ansichten prüfen.

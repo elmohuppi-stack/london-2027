@@ -1,0 +1,184 @@
+{
+  "id": "towerbridge",
+  "name": "Tower Bridge Exhibition",
+  "tagline": "42 Meter über der Themse auf Glas – und die Dampfmaschinen, die die Brücke hoben",
+  "day": "2027-03-23",
+  "plannedTime": "ca. 13:30–14:15 (optional; realistisch 60–75 Min. einplanen)",
+  "address": "Tower Bridge Road, London SE1 2UP (Ticket Office an der Westseite des Nordturms)",
+  "lat": 51.5055,
+  "lng": -0.0754,
+  "station": "Tower Hill (Circle, District) – ca. 7 Min. zu Fuß; vom Tower aus direkt rüberlaufen",
+  "hours": "täglich 09:30–18:00, letzter Einlass 17:00",
+  "price": "Erwachsene (18+) £18, Kinder 5–15 £9, Jugendliche 16–17 / Studierende / 60+ £13,50, unter 5 frei; online vorab 10 % günstiger",
+  "priceFamily": "£64,80 online (3 × £16,20 Erwachsene inkl. 18-Jährigem + 2 × £8,10 Kinder 15 und 10); an der Kasse £72. Kein Familienticket gelistet",
+  "booking": {
+    "text": "Online mit Zeitfenster buchen (spart 10 %, frühestens 6 Wochen vorher, also ab ca. 9. Februar 2027). Kein Fast Track – Anstehen draußen auf der Brücke.",
+    "url": "https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge"
+  },
+  "website": "https://www.towerbridge.org.uk/",
+  "floorplanUrl": "https://www.towerbridge.org.uk/explore-inside",
+  "duration": "ca. 1–1,5 Std. (Nordturm, Gehwege, Südturm, Maschinenräume)",
+  "intro": "Tower Bridge wurde 1886–1894 gebaut und ist eine Klappbrücke (Bascule = französisch für Wippe): Die zwei Fahrbahnhälften kippen um einen Drehpunkt hoch, damit Schiffe in den Hafen Pool of London fahren konnten. Oben gehen wir über Glasböden 42 m über der Themse, unten stehen die originalen viktorianischen Dampfmaschinen, die die Brücke bis 1976 hoben. Ideal für Technik-Fans – und relativ kurz.",
+  "mustSee": [
+    {
+      "title": "Nordturm: Wie baut man eine Brücke in einen Fluss?",
+      "where": "North Tower, Treppe nach oben (Lift vorhanden)",
+      "minutes": 10,
+      "interest": "technik",
+      "text": "Filme und Objekte zu Architekten, Ingenieuren, Tauchern und Nietern, die die Fundamente in die Themse setzten. Ursprünglich wollte Architekt Horace Jones eine Zugbrücke wie bei einer Burg – die Fahrbahnen wären aber zu schwer für die Türme gewesen. Daher die Wippen-Lösung."
+    },
+    {
+      "title": "Hochgehwege mit Glasboden",
+      "where": "East und West Walkway, 33,5 m über der Straße",
+      "minutes": 20,
+      "interest": "technik",
+      "text": "Die Glasböden (seit 2014) sind 11,5 m lang, bestehen aus fünf Schichten mit zusammen 70 mm Dicke, jede Platte wiegt ca. 530 kg und trägt laut Brücke einen Elefanten oder zwei Black Cabs. Unter euch fahren Doppeldeckerbusse. Beide Gehwege ablaufen: Richtung Westen Tower of London, St Paul’s, Shard und HMS Belfast, Richtung Osten Canary Wharf. Die Gehwege waren 1910–1982 geschlossen, weil kaum jemand die Treppen hochsteigen wollte."
+    },
+    {
+      "title": "Südturm & Blue Line",
+      "where": "South Tower, dann blaue Linie auf dem Gehweg zu den Maschinenräumen (draußen)",
+      "minutes": 10,
+      "interest": "geschichte",
+      "text": "Originalpläne, Werkzeuge und Uniformen der Brückenmannschaft; im Dachgebälk verstecken sich sieben Arbeiterstatuen. Auf dem Weg zu den Maschinenräumen sind 80 Bronzeplaketten im Boden eingelassen – mit Namen wie John Chalk, der als 14-jähriger Nietjunge an der Brücke arbeitete."
+    },
+    {
+      "title": "Viktorianische Maschinenräume",
+      "where": "Engine Rooms am Südufer (Südostseite der Brücke)",
+      "minutes": 20,
+      "interest": "technik",
+      "text": "Kohlekessel erzeugten Dampf, Dampfmaschinen mit grünen Schwungrädern pumpten Wasser unter hohen Druck in Akkumulatoren – riesige Wasser-Batterien. Bei Bedarf trieb das Druckwasser Zahnräder an, die die Klappen in 60 Sekunden hoben. Heizer schaufelten über 20 Tonnen Kohle pro Woche. Seit 1976 arbeitet die Brücke elektrohydraulisch; die alten Maschinen sind original erhalten."
+    }
+  ],
+  "moreTime": [
+    {
+      "title": "Brückenhebung live",
+      "where": "Gehweg mit Glasboden oder Ufer (Potters Fields)",
+      "interest": "technik",
+      "text": "Die Hebungszeiten stehen auf towerbridge.org.uk/bridge-lifts (meist erst kurzfristig). Eine Hebung von oben durch den Glasboden zu sehen ist der Jackpot – am Morgen des 23.03. checken."
+    },
+    {
+      "title": "Bascule Chambers",
+      "where": "nur mit Sonderführung",
+      "interest": "technik",
+      "text": "Die riesigen Kammern im Brückenpfeiler, in die die Gegengewichte schwingen – nur bei Guided Tours zugänglich (Preis und Termine prüfen)."
+    },
+    {
+      "title": "Fotostopp Potters Fields",
+      "where": "Park am Südufer westlich der Brücke",
+      "interest": "geschichte",
+      "text": "Bester Blick auf die ganze Brücke und den Tower; guter Ort für eine Pause, da es in der Ausstellung kein Café gibt."
+    },
+    {
+      "title": "Tower Bridge Cat Trail & Audio-Tour",
+      "where": "ganze Ausstellung (Infos am Eingang)",
+      "interest": "geschichte",
+      "text": "Im Ticket enthalten: eine interaktive Rätselspur zu den Brückenkatzen (gut für den 10-Jährigen) und Audio-Tour-Optionen (Sprachen prüfen)."
+    }
+  ],
+  "ages": {
+    "10": "Auf dem Glasboden liegen und Busse von oben sehen, Cat Trail (Rätselspur zu den Brückenkatzen) und die Bus-Sprung-Geschichte von 1952.",
+    "15": "Die Hydraulik als Energiespeicher verstehen: Wasser unter Druck wie eine Batterie – und warum man 1976 auf Elektro umstieg.",
+    "18": "Ingenieurskunst und Stadtgeschichte: Warum brauchte London 1886 eine Brücke, die Schiffe durchlässt? Und wie sich der Hafen danach flussabwärts verlagerte."
+  },
+  "practical": [
+    {
+      "label": "Eingänge",
+      "text": "Ticket Office und Eingang an der Westseite des Nordturms (Tower-Seite). Taschenkontrolle bei allen; auch an den Maschinenräumen wird nochmals kontrolliert."
+    },
+    {
+      "label": "Garderobe",
+      "text": "Keine. Erlaubt sind Rucksäcke bis 45 × 35 × 20 cm; keine Koffer. Keine Glasflaschen in der Nähe der Glasböden."
+    },
+    {
+      "label": "Essen",
+      "text": "Kein Café, keine Wasserspender. Essen mitbringen erlaubt (keine Nüsse, kein Alkohol); Picknick in Potters Fields Park."
+    },
+    {
+      "label": "Toiletten",
+      "text": "In der Ausstellung vorhanden (auch barrierefrei)."
+    },
+    {
+      "label": "Schlangen/Tipp",
+      "text": "Die Schlange ist draußen auf der Brücke – Regenjacke. Treppen statt Lift nehmen lohnt sich. Für unseren Tag: Ausstellung endet am Südufer – von dort sind es ca. 10 Min. zur HMS Belfast."
+    },
+    {
+      "label": "Fotos",
+      "text": "Erlaubt; in den Gehwegen gibt es kleine Kamerafenster, und die Spiegeldecke über dem Glasboden ist der Selfie-Spot."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Was bedeutet das Wort „Bascule“?",
+      "options": [
+        "Wippe",
+        "Zugbrücke",
+        "Turm"
+      ],
+      "answer": 0,
+      "explain": "Französisch für Wippe – die Fahrbahnhälften kippen um einen Drehpunkt und sind ausbalanciert."
+    },
+    {
+      "q": "Womit wurde die Brücke bis 1976 gehoben?",
+      "options": [
+        "Mit Pferden",
+        "Mit Dampf und Wasserdruck",
+        "Mit Elektromotoren"
+      ],
+      "answer": 1,
+      "explain": "Dampfmaschinen pumpten Wasser unter Druck in Akkumulatoren, das dann die Antriebsmaschinen bewegte."
+    },
+    {
+      "q": "Was trägt laut Brücke eine Glasbodenplatte?",
+      "options": [
+        "Ein Pferd",
+        "Einen Elefanten",
+        "Einen Doppeldeckerbus"
+      ],
+      "answer": 1,
+      "explain": "Einen Elefanten oder zwei Black Cabs."
+    },
+    {
+      "q": "Welche Buslinie sprang 1952 über die sich öffnende Brücke?",
+      "options": [
+        "Linie 15",
+        "Linie 78",
+        "Linie 100"
+      ],
+      "answer": 1,
+      "explain": "Fahrer Albert Gunter gab mit seinem Bus Nr. 78 Gas und rettete seine Fahrgäste; er bekam £10 Belohnung und einen Tag frei."
+    }
+  ],
+  "funFacts": [
+    "Am 30. Dezember 1952 begann sich die Brücke zu öffnen, während Bus Nr. 78 darauf fuhr – Fahrer Albert Gunter beschleunigte und sprang über die Lücke. Belohnung: £10 und ein freier Tag.",
+    "Im ersten Jahr öffnete die Brücke über 6.000-mal, heute im Schnitt nur noch 2–3-mal am Tag.",
+    "Bis in die frühen 1980er lebten Katzen in den Maschinenräumen – daher heute der Cat Trail.",
+    "Über 80 Menschen waren früher nötig, um die Maschinen zu warten und die Brücke zu heben."
+  ],
+  "sources": [
+    {
+      "title": "Tower Bridge – Entry tickets (Preise, Buchung)",
+      "url": "https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge"
+    },
+    {
+      "title": "Tower Bridge – Plan your visit",
+      "url": "https://www.towerbridge.org.uk/plan-your-visit"
+    },
+    {
+      "title": "Tower Bridge – Explore inside",
+      "url": "https://www.towerbridge.org.uk/explore-inside"
+    },
+    {
+      "title": "Tower Bridge – How did the Engine Rooms work?",
+      "url": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work"
+    },
+    {
+      "title": "Tower Bridge – How does Tower Bridge work?",
+      "url": "https://www.towerbridge.org.uk/stories/how-does-tower-bridge-work"
+    },
+    {
+      "title": "Tower Bridge – The day a bus jumped over Tower Bridge",
+      "url": "https://www.towerbridge.org.uk/stories/bus-jump"
+    }
+  ],
+  "checked": "2026-11-29"
+}

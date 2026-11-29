@@ -1,0 +1,204 @@
+{
+  "id": "tower",
+  "name": "Tower of London",
+  "tagline": "Kronjuwelen, Kerker und Kriegsrüstungen – 950 Jahre Festung an der Themse",
+  "day": "2027-03-23",
+  "plannedTime": "09:00–12:30",
+  "address": "Tower of London, London EC3N 4AB",
+  "lat": 51.5081,
+  "lng": -0.0759,
+  "station": "Tower Hill (Circle, District) – ca. 5 Min. zu Fuß; ab Paddington Circle Line direkt (ca. 35 Min.)",
+  "hours": "Sommerzeiten (ab 1. März): Di–Sa 09:00–17:30, So–Mo 10:00–17:30; letzter Einlass 16:30 (Dienstag 23.03. also ab 09:00 – vor Reise prüfen)",
+  "price": "Erwachsene ca. £37–38, Kinder 5–15 ca. £18,50–19, unter 5 frei (Online-Standardpreis inkl. freiwilliger Spende; Preise schwanken je nach Datum – auf hrp.org.uk prüfen)",
+  "priceFamily": "ca. £148 (3 × Erwachsene à £37 inkl. 18-Jährigem + 2 × Kind à £18,50); bei £38/£19 ca. £152. Ein Familienticket ist auf der offiziellen Seite aktuell nicht sicher belegt (Drittseiten nennen 2 Erw. + bis zu 3 Kinder 5–15) – für uns ohnehin unpassend, da drei Personen Erwachsenenpreis zahlen (prüfen)",
+  "booking": {
+    "text": "Online vorab mit Datum buchen (Zeitfenster), Ticket aufs Handy. Für 09:00 buchen, um vor den Massen bei den Kronjuwelen zu sein.",
+    "url": "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/"
+  },
+  "website": "https://www.hrp.org.uk/tower-of-london/",
+  "floorplanUrl": "https://www.hrp.org.uk/tower-of-london/visit/ (Lageplan als Teil der Besucherinfo bzw. am Eingang – prüfen)",
+  "duration": "3,5 Std. eingeplant (HRP empfiehlt einen halben Tag; allein für die Kronjuwelen ca. 1 Std.)",
+  "intro": "Wilhelm der Eroberer ließ den White Tower ab den 1070er-Jahren bauen, um das gerade eroberte London einzuschüchtern – seitdem war der Tower Königspalast, Waffenlager, Münzprägestätte, Zoo und berüchtigtes Gefängnis. Heute liegen hier die Kronjuwelen, die 2023 noch bei der Krönung von Charles III. im Einsatz waren. Für uns perfekt: Militärgeschichte (Rüstungen, Waffen, Festungsbau), echte Kriminalfälle (die Prinzen im Tower) und Yeoman Warders, die alle mindestens 22 Jahre beim Militär gedient haben.",
+  "mustSee": [
+    {
+      "title": "Kronjuwelen im Jewel House",
+      "where": "Waterloo Block (Waterloo Barracks), Innenhof – direkt nach dem Einlass ansteuern",
+      "minutes": 20,
+      "interest": "geschichte",
+      "text": "Über 100 Objekte mit mehr als 23.000 Edelsteinen. Im Zepter mit Kreuz steckt Cullinan I mit 530 Karat, einer der größten geschliffenen farblosen Diamanten der Welt – geschnitten aus einem 3.106-Karat-Rohstein, gefunden 1905 in Südafrika. Die St.-Edwards-Krone (1661, rund 2,2 kg) wird nur im Moment der Krönung getragen, zuletzt am 6. Mai 2023 bei Charles III.; die Imperial State Crown trägt 2.868 Diamanten. Ein Laufband schiebt euch an den Kronen vorbei – einfach nochmal anstellen, wenn's zu schnell ging."
+    },
+    {
+      "title": "Yeoman-Warder-Führung („Beefeater“)",
+      "where": "Start nahe dem Eingang (Middle Tower/Byward Tower); Treffpunkt ist ausgeschildert",
+      "minutes": 45,
+      "interest": "militaer",
+      "text": "Im Ticket enthalten, laut HRP etwa alle 45 Min. ab ca. 10:00 (letzte Führung nachmittags, Zeiten am Tag prüfen; bei schlechtem Wetter evtl. ausgefallen). Die Warders sind Ex-Soldaten mit mindestens 22 Jahren Dienst und einem Orden für gute Führung – und erzählen Hinrichtungen, Fluchtversuche und Geistergeschichten mit schwarzem Humor. Die Tour führt u. a. am Traitors’ Gate vorbei zum Tower Green, wo Anne Boleyn 1536 enthauptet wurde, und endet an der Kapelle St Peter ad Vincula."
+    },
+    {
+      "title": "White Tower & Line of Kings",
+      "where": "White Tower, Zentrum der Festung (Eingang über Holztreppe, enge Wendeltreppen)",
+      "minutes": 20,
+      "interest": "militaer",
+      "text": "Der normannische Bergfried ist rund 27 m hoch, seine Mauern sind unten bis zu 4,5 m dick – fertig um 1100. Innen zeigen die Royal Armouries die Line of Kings: lebensgroße Holzpferde mit königlichen Rüstungen, laut HRP schon seit dem 17. Jahrhundert (erstmals 1652 erwähnt) ausgestellt – eine der ältesten Besucherattraktionen der Welt. Sucht die Rüstungen Heinrichs VIII.: die schlanke aus seiner Jugend und die massige von 1540, als er stark übergewichtig war. Oben: die normannische Kapelle St John."
+    },
+    {
+      "title": "Bloody Tower & die Raben",
+      "where": "Bloody Tower am Innenhof gegenüber Traitors’ Gate; Raben rund um Tower Green und White Tower",
+      "minutes": 10,
+      "interest": "geschichte",
+      "text": "1483 verschwanden hier die Prinzen Edward (12) und Richard (9) – ob ihr Onkel Richard III. sie ermorden ließ, ist bis heute einer der berühmtesten Krimis der Geschichte. 1674 fand man Kinderknochen unter einer Treppe am White Tower. Später saß Sir Walter Raleigh 13 Jahre hier und schrieb eine Weltgeschichte. Draußen: die Raben. Der Legende nach fallen Tower und Königreich, wenn sie gehen – deshalb leben immer mindestens sechs (plus Reserve) hier, betreut vom Ravenmaster."
+    }
+  ],
+  "moreTime": [
+    {
+      "title": "Wall Walk (Mauergang)",
+      "where": "Innere Ringmauer, Ostseite (Einstieg ausgeschildert, u. a. über Salt Tower)",
+      "interest": "militaer",
+      "text": "Auf der inneren Mauer von Turm zu Turm laufen – mit Blick auf Tower Bridge, die Themse und die Glastürme der City. Gut, um Festungsbau zu verstehen: konzentrische Mauerringe, Graben, Schießscharten. Treppen eng und steil; welche Abschnitte offen sind, vor Ort prüfen."
+    },
+    {
+      "title": "Medieval Palace & Traitors’ Gate",
+      "where": "St Thomas’s Tower und Wakefield Tower an der Themseseite",
+      "interest": "geschichte",
+      "text": "Rekonstruierte Räume König Edwards I. (13. Jh.) mit Thronsaal. Darunter das Wassertor Traitors’ Gate: Hier kamen Gefangene per Boot an, darunter Anne Boleyn und die spätere Elizabeth I."
+    },
+    {
+      "title": "Torture at the Tower",
+      "where": "Lower Wakefield Tower",
+      "interest": "geschichte",
+      "text": "Kleine Ausstellung zu Folterinstrumenten wie der Streckbank (Rack) und den Fesseln, mit denen 1605 auch Guy Fawkes nach dem Pulverkomplott verhört wurde. Ehrlich und nicht übertrieben blutig – aber nichts für sehr Empfindliche."
+    },
+    {
+      "title": "Beauchamp Tower: Graffiti der Gefangenen",
+      "where": "Westseite am Tower Green",
+      "interest": "geschichte",
+      "text": "Hunderte in den Stein geritzte Inschriften von Gefangenen aus dem 16. und 17. Jahrhundert – Namen, Wappen, Gebete. Gänsehaut: Das Leben dieser Menschen hing an einer Unterschrift des Königs."
+    },
+    {
+      "title": "Fusilier Museum",
+      "where": "Nordseite, neben dem Waterloo Block",
+      "interest": "militaer",
+      "text": "Museum des Royal Regiment of Fusiliers, im Tower-Ticket enthalten: Uniformen, Waffen, Orden (darunter Victoria Crosses) und Geschichten von den Napoleonischen Kriegen bis Afghanistan."
+    },
+    {
+      "title": "Royal Menagerie & Burggraben",
+      "where": "Rund um die Mauern und im Graben",
+      "interest": "natur",
+      "text": "Über 600 Jahre lebten im Tower exotische Tiere: 1252 schenkte der König von Norwegen Heinrich III. einen Eisbären, der an einer Kette in der Themse fischen durfte, 1255 kam ein Elefant aus Frankreich. In den 1830er-Jahren zogen die Tiere in den Londoner Zoo. Drahtskulpturen erinnern daran."
+    }
+  ],
+  "ages": {
+    "10": "Kronjuwelen mit Laufband, Raben suchen, Ritterrüstungen im White Tower und die Eisbär-Geschichte. Die Yeoman-Warder-Führung ist lustig, aber lang – bei Bedarf nach der Hälfte aussteigen.",
+    "15": "Der Prinzen-Krimi im Bloody Tower, die Folterausstellung und die Frage, wie man eine mittelalterliche Festung stürmen würde (Wall Walk). Tipp: die Yeoman Warders direkt nach ihrer Militärlaufbahn fragen.",
+    "18": "Machtpolitik pur: Heinrich VIII., Anne Boleyn, Lady Jane Grey – und Spionage im Zweiten Weltkrieg (1941 wurde hier der deutsche Spion Josef Jakobs erschossen). Dazu Militärarchitektur und die Royal Armouries im White Tower."
+  },
+  "practical": [
+    {
+      "label": "Eingänge",
+      "text": "Haupteingang West (über die Brücke am Middle Tower), ca. 5 Min. von Tower Hill. Online-Ticket am Handy vorzeigen; Sicherheits- und Taschenkontrolle. Ca. 08:45 da sein."
+    },
+    {
+      "label": "Garderobe",
+      "text": "Keine Garderobe bzw. Gepäckaufbewahrung bekannt – nur kleine Taschen/Rucksäcke mitnehmen (prüfen)."
+    },
+    {
+      "label": "Essen",
+      "text": "New Armouries Café im Tower (warme Gerichte, Sandwiches) und Kioske; günstiger: Picknick oder Mittag in St Katharine Docks gleich nebenan."
+    },
+    {
+      "label": "Toiletten",
+      "text": "Mehrere Toiletten im Gelände, u. a. beim Café und am Waterloo Block (Lageplan)."
+    },
+    {
+      "label": "Schlangen/Tipp",
+      "text": "Um 09:00 sofort zum Jewel House – ab ca. 11 Uhr wird die Schlange lang. Danach die nächste Yeoman-Warder-Führung erwischen (Zeiten am Eingang aushängen). White Tower hat enge Wendeltreppen mit Einbahn-Rundgang."
+    },
+    {
+      "label": "Fotos",
+      "text": "Im Gelände erlaubt; im Jewel House und in den Kapellen ist Fotografieren verboten."
+    },
+    {
+      "label": "Ceremony of the Keys",
+      "text": "Abendvariante B: Die nächtliche Schließzeremonie findet seit rund 700 Jahren jeden Abend statt (Einlass ca. 21:30, Ende ca. 22:05). Tickets £10 pro Person (Familie £50), nur online, personalisiert, max. 6 pro Buchung, nicht erstattbar. Neue Termine werden laut HRP meist am ersten Werktag des Monats ab 13:00 freigeschaltet und sind sehr schnell weg – für März 2027 voraussichtlich Anfang Februar 2027 oder früher (Freigabetermin genau prüfen und Wecker stellen!)."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Wie viele Raben müssen laut Legende mindestens im Tower leben, damit das Königreich nicht fällt?",
+      "options": [
+        "Drei",
+        "Sechs",
+        "Zwölf"
+      ],
+      "answer": 1,
+      "explain": "Mindestens sechs – deshalb hält der Ravenmaster immer noch Reservevögel."
+    },
+    {
+      "q": "Wie groß ist der Diamant Cullinan I im Zepter?",
+      "options": [
+        "Ca. 53 Karat",
+        "Ca. 530 Karat",
+        "Ca. 3.106 Karat"
+      ],
+      "answer": 1,
+      "explain": "530 Karat. 3.106 Karat hatte der ganze Rohstein, aus dem neun große Steine geschliffen wurden."
+    },
+    {
+      "q": "Wer ließ den White Tower bauen?",
+      "options": [
+        "Wilhelm der Eroberer",
+        "Heinrich VIII.",
+        "Königin Victoria"
+      ],
+      "answer": 0,
+      "explain": "Wilhelm der Eroberer nach 1066 – fertig wurde er um 1100."
+    },
+    {
+      "q": "Welches Tier fischte im 13. Jahrhundert angekettet in der Themse?",
+      "options": [
+        "Ein Löwe",
+        "Ein Eisbär",
+        "Ein Krokodil"
+      ],
+      "answer": 1,
+      "explain": "Ein Eisbär, Geschenk des norwegischen Königs an Heinrich III. (1252)."
+    },
+    {
+      "q": "Wie viele Jahre Militärdienst braucht man mindestens, um Yeoman Warder zu werden?",
+      "options": [
+        "10",
+        "15",
+        "22"
+      ],
+      "answer": 2,
+      "explain": "Mindestens 22 Jahre – plus eine Auszeichnung für lange und gute Dienstzeit."
+    }
+  ],
+  "funFacts": [
+    "Der letzte Mensch, der im Tower hingerichtet wurde, war der deutsche Spion Josef Jakobs: Er wurde am 15. August 1941 erschossen – auf einem Stuhl sitzend, weil er sich beim Fallschirmsprung den Knöchel gebrochen hatte.",
+    "Die Ceremony of the Keys soll in rund 700 Jahren nur einmal verspätet stattgefunden haben – 1941, als während der Zeremonie Bomben fielen.",
+    "Die Kronjuwelen sind nicht nur Ausstellungsstücke: St.-Edwards-Krone und Imperial State Crown wurden 2023 bei der Krönung von Charles III. getragen.",
+    "Die Line of Kings im White Tower wird seit dem 17. Jahrhundert gezeigt – damit gilt sie als eine der ältesten Museumsausstellungen der Welt.",
+    "Bis ins 19. Jahrhundert war im Tower auch die königliche Münzprägestätte – hier wurde Englands Geld geprägt."
+  ],
+  "sensitive": "Hinrichtungen und Folter werden thematisiert (Tower Green, Torture at the Tower) – sachlich, ohne drastische Bilder; für den 10-Jährigen in Ordnung, ggf. Folterausstellung auslassen.",
+  "sources": [
+    {
+      "title": "Historic Royal Palaces – Tower of London",
+      "url": "https://www.hrp.org.uk/tower-of-london/"
+    },
+    {
+      "title": "HRP – Tickets and prices (Cloudflare, nicht maschinell abrufbar)",
+      "url": "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/"
+    },
+    {
+      "title": "HRP – Ceremony of the Keys",
+      "url": "https://www.hrp.org.uk/tower-of-london/whats-on/ceremony-of-the-keys/"
+    },
+    {
+      "title": "IanVisits – Tower of London (Preise, Stand Juli 2026)",
+      "url": "https://www.ianvisits.co.uk/venues/tower-of-london/"
+    }
+  ],
+  "checked": "2026-11-29"
+}

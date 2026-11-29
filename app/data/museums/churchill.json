@@ -1,0 +1,187 @@
+{
+  "id": "churchill",
+  "name": "Churchill War Rooms",
+  "tagline": "Der geheime Bunker unter Whitehall, aus dem Churchill den Krieg führte",
+  "day": "2027-03-21",
+  "plannedTime": "Option: ca. 13:15–15:15 (statt Covent Garden)",
+  "address": "Clive Steps, King Charles Street, London SW1A 2AQ",
+  "lat": 51.5021,
+  "lng": -0.1291,
+  "station": "Westminster (Jubilee, District, Circle) oder St James’s Park – je ca. 5–10 Min. zu Fuß; direkt an unserer Route Horse Guards → Westminster",
+  "hours": "täglich 09:30–18:00, letzter Einlass 17:00 (an manchen Tagen ab 09:00; Ausnahmen im Buchungskalender prüfen)",
+  "price": "Gültig 02.09.2026–31.03.2027: Erwachsene £34, Kinder 5–15 £17, 65+/Studierende £30,60, unter 5 frei",
+  "priceFamily": "£136 (3 × £34 Erwachsene inkl. 18-Jährigem + 2 × £17 Kinder 15 und 10); Standardpreis, mit Spende ggf. höher. Kein Familienticket",
+  "booking": {
+    "text": "Unbedingt online mit Zeitfenster vorab buchen – am Wochenende oft ausverkauft.",
+    "url": "https://www.iwm.org.uk/visits/churchill-war-rooms/booking"
+  },
+  "website": "https://www.iwm.org.uk/visits/churchill-war-rooms",
+  "floorplanUrl": "https://www.iwm.org.uk/visits/churchill-war-rooms (Rundgang ist ein Einbahnweg; Plan im Audioguide – prüfen)",
+  "duration": "ca. 1,5–2 Std. (IWM empfiehlt mindestens 2 Std.)",
+  "intro": "Eine Woche vor Kriegsbeginn, am 27. August 1939, ging dieser Bunker im Keller eines Regierungsgebäudes in Betrieb – und blieb bis August 1945 rund um die Uhr besetzt. Danach wurde einfach das Licht ausgemacht: Karten, Stecknadeln und Telefone sind bis heute so, wie man sie zurückließ. Dazu kommt das Churchill Museum über das Leben des Premierministers. Perfekt für Militär- und Geschichtsfans, ideal als Regenoption am Ankunftstag.",
+  "mustSee": [
+    {
+      "title": "Cabinet Room",
+      "where": "erster Teil des Rundgangs",
+      "minutes": 10,
+      "interest": "geschichte",
+      "text": "Hier tagte das Kriegskabinett 115-mal, vor allem während des Blitz und der V-Waffen-Angriffe; die letzte Sitzung war im März 1945. Churchills Stuhl steht vor einer Weltkarte – angeblich mit Kratzspuren seiner Fingernägel an der Armlehne (prüfen)."
+    },
+    {
+      "title": "Map Room",
+      "where": "Mitte des Bunkers",
+      "minutes": 15,
+      "interest": "militaer",
+      "text": "Das Nervenzentrum: Rund um die Uhr wurden hier Fronten, Konvois und Schiffe auf riesigen Karten gesteckt. Auf der Atlantikkarte sieht man noch die Tausenden Nadellöcher der Geleitzüge. Am 16. August 1945, einen Tag nach der Kapitulation Japans, wurde das Licht zum ersten Mal seit sechs Jahren ausgeschaltet."
+    },
+    {
+      "title": "Transatlantic Telephone Room",
+      "where": "kleine Kammer im Flur, als Toilette getarnt",
+      "minutes": 5,
+      "interest": "technik",
+      "text": "Die Tür sieht aus wie eine Privattoilette – selbst viele Mitarbeiter glaubten das. Dahinter: die abhörsichere Telefonleitung zu Präsident Roosevelt in Washington. Die Verschlüsselungsmaschine war so groß, dass sie im Keller des Kaufhauses Selfridges stand."
+    },
+    {
+      "title": "Churchills Schlaf- und Arbeitszimmer, Küche und Büros",
+      "where": "entlang des Rundgangs",
+      "minutes": 15,
+      "interest": "geschichte",
+      "text": "Churchills Bett, Schreibtisch mit BBC-Mikrofon, Mrs Churchills Zimmer, die Küche und die engen Schlafkojen der Mitarbeiter. Churchill schlief hier nur selten – aber Hunderte Sekretärinnen, Offiziere und Schreibkräfte arbeiteten monatelang ohne Tageslicht."
+    },
+    {
+      "title": "Churchill Museum mit „Lifeline“",
+      "where": "großer Saal in der Mitte des Rundgangs",
+      "minutes": 45,
+      "interest": "geschichte",
+      "text": "Churchills ganzes Leben: Soldat im Burenkrieg (mit spektakulärer Flucht aus Gefangenschaft), Politiker, Premierminister, Literaturnobelpreis 1953. Herzstück ist der 15 m lange interaktive Tisch „Lifeline“, an dem man Tage seines Lebens antippen kann. Dazu persönliche Originalstücke (z. B. ein Siren Suit, sein typischer Overall – prüfen)."
+    }
+  ],
+  "moreTime": [
+    {
+      "title": "Chiefs of Staff Conference Room",
+      "where": "entlang des Rundgangs",
+      "interest": "militaer",
+      "text": "Wo die Stabschefs von Heer, Marine und Luftwaffe die Operationen planten (Raumbezeichnung im Audioguide prüfen)."
+    },
+    {
+      "title": "Typing Pool & Schlafräume",
+      "where": "untere Bereiche",
+      "interest": "geschichte",
+      "text": "Wie die Schreibkräfte Churchills nächtliche Diktate auf leisen Schreibmaschinen tippten – und in Kojen unter der Erde schliefen."
+    },
+    {
+      "title": "Die Zuckerwürfel",
+      "where": "Map-Room-Bereich (Vitrine)",
+      "interest": "geschichte",
+      "text": "In einer Schreibtischschublade fand man Jahrzehnte später versteckte, rationierte Zuckerwürfel eines Offiziers (laut IWM „9 secrets“; Ausstellungsort prüfen)."
+    },
+    {
+      "title": "Wechselausstellungen",
+      "where": "je nach Programm",
+      "interest": "geschichte",
+      "text": "Aktuelles Programm für März 2027 auf der IWM-Seite prüfen."
+    }
+  ],
+  "ages": {
+    "10": "Die Toiletten-Tarnung des Telefonraums, die Nadellöcher in den Karten und die Lifeline-Tischanwendung. Für ihn eher lang – Audioguide hilft (Kinderversion prüfen).",
+    "15": "Geheimhaltung und Verschlüsselung: Wie telefoniert man 1943 abhörsicher über den Atlantik? Und wie lief Kriegsplanung ohne Computer?",
+    "18": "Churchill differenziert: großer Kriegspremier, aber auch umstrittene Positionen (Empire, Indien, Bombenkrieg). Das Churchill Museum spart Kritik nicht ganz aus."
+  },
+  "practical": [
+    {
+      "label": "Eingänge",
+      "text": "Eingang an den Clive Steps (Treppe am Ende der King Charles Street, zum St James’s Park hin). Sicherheitskontrolle, Zeitfenster einhalten."
+    },
+    {
+      "label": "Garderobe",
+      "text": "Keine bzw. sehr begrenzte Aufbewahrung – kein großes Gepäck (am Ankunftstag Koffer im Hotel lassen; prüfen)."
+    },
+    {
+      "label": "Essen",
+      "text": "Kleines Café im Museum (prüfen); sonst Pret/Imbisse in Whitehall."
+    },
+    {
+      "label": "Toiletten",
+      "text": "Im Museum vorhanden."
+    },
+    {
+      "label": "Schlangen/Tipp",
+      "text": "Gänge sind eng, der Rundgang ist eine Einbahnstraße. Audioguide ist im Eintritt enthalten (Deutsch verfügbar – prüfen). Wenn wir die Option ziehen, entfällt Covent Garden."
+    },
+    {
+      "label": "Fotos",
+      "text": "Ohne Blitz erlaubt (prüfen)."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Als was war der Raum mit dem Telefon zu Roosevelt getarnt?",
+      "options": [
+        "Als Besenkammer",
+        "Als Privattoilette",
+        "Als Weinkeller"
+      ],
+      "answer": 1,
+      "explain": "Als Churchills Privattoilette – selbst viele Mitarbeiter glaubten das."
+    },
+    {
+      "q": "Wie oft tagte das Kriegskabinett im Bunker?",
+      "options": [
+        "15-mal",
+        "115-mal",
+        "1.115-mal"
+      ],
+      "answer": 1,
+      "explain": "115-mal, die letzte Sitzung war im März 1945."
+    },
+    {
+      "q": "Wofür bekam Churchill 1953 den Nobelpreis?",
+      "options": [
+        "Frieden",
+        "Literatur",
+        "Physik"
+      ],
+      "answer": 1,
+      "explain": "Literatur – u. a. für seine Geschichtswerke und Reden."
+    },
+    {
+      "q": "Wann ging im Map Room das Licht aus?",
+      "options": [
+        "Am 8. Mai 1945",
+        "Am 16. August 1945",
+        "Am 1. September 1939"
+      ],
+      "answer": 1,
+      "explain": "Am 16. August 1945, einen Tag nach der Kapitulation Japans."
+    }
+  ],
+  "funFacts": [
+    "Zu Weihnachten 1941 veranstalteten die Offiziere im Map Room ein Klopapierrollen-Wettrennen durch den Flur.",
+    "Die Verschlüsselungsanlage für die Roosevelt-Leitung war so groß, dass sie im Keller des Kaufhauses Selfridges stand.",
+    "Die Räume wurden 1945 einfach verlassen und blieben fast unverändert – das macht sie zur Zeitkapsel.",
+    "Der Bunker lag gar nicht besonders tief – im Oktober 1940 wurde er mit einer massiven Betonschicht verstärkt, genannt „the Slab“."
+  ],
+  "sources": [
+    {
+      "title": "IWM – Churchill War Rooms (Cloudflare, nicht maschinell abrufbar)",
+      "url": "https://www.iwm.org.uk/visits/churchill-war-rooms"
+    },
+    {
+      "title": "IWM – Buchung Churchill War Rooms",
+      "url": "https://www.iwm.org.uk/visits/churchill-war-rooms/booking"
+    },
+    {
+      "title": "IWM – A short history of the Cabinet War Rooms",
+      "url": "https://www.iwm.org.uk/history/a-short-history-of-the-cabinet-war-rooms"
+    },
+    {
+      "title": "IWM – 9 secrets from Churchill War Rooms",
+      "url": "https://www.iwm.org.uk/history/9-secrets-from-churchill-war-rooms"
+    },
+    {
+      "title": "Wikipedia – Churchill War Rooms",
+      "url": "https://en.wikipedia.org/wiki/Churchill_War_Rooms"
+    }
+  ],
+  "checked": "2026-11-29"
+}

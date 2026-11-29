@@ -1,0 +1,105 @@
+{
+  "id": "nhm",
+  "name": "Natural History Museum",
+  "tagline": "Dinosaurier, Blauwal und die Kräfte der Erde",
+  "day": "2027-03-22",
+  "plannedTime": "10:00–13:00",
+  "address": "Cromwell Road, London SW7 5BD",
+  "lat": 51.4967,
+  "lng": -0.1764,
+  "station": "South Kensington (Circle, District, Piccadilly) – ca. 5 Min. durch den Fußgängertunnel, Ausgang „Museums“",
+  "hours": "täglich 10:00–17:50, letzter Einlass 17:30 (geschlossen 24.–26.12.)",
+  "price": "Dauerausstellungen kostenlos; Sonderausstellungen (z. B. Wildlife Photographer of the Year) kostenpflichtig",
+  "priceFamily": "£0 für alle fünf (Spende willkommen)",
+  "booking": { "text": "Kostenloses Zeitfenster online reservieren empfohlen – an Wochenenden und in Ferien bilden sich sonst Schlangen. Ticket für 10:00 buchen.", "url": "https://www.nhm.ac.uk/visit.html" },
+  "website": "https://www.nhm.ac.uk/",
+  "floorplanUrl": "https://www.nhm.ac.uk/content/dam/nhm-www/visit/map/Museum-map.pdf",
+  "duration": "3 Std. eingeplant; Must-See-Route ca. 90 Min., Rest zum freien Stöbern",
+  "intro": "Das Museum selbst ist schon ein Highlight: ein „Kathedralenbau“ von 1881 mit Terrakotta-Tieren an jeder Säule. Drinnen warten ein 25 m langer Blauwal, ein brüllender animatronischer T. rex, ein Erdbebensimulator und Edelsteine, Gold und Meteoriten in der Vault. Die Sammlung umfasst rund 80 Millionen Objekte – ausgestellt ist nur ein winziger Bruchteil.",
+  "mustSee": [
+    {
+      "title": "Hintze Hall · Blauwal „Hope“",
+      "where": "Central Building, Erdgeschoss (direkt hinter dem Haupteingang Cromwell Road)",
+      "minutes": 10,
+      "interest": "natur",
+      "text": "Das 25,2 m lange Skelett aus 221 Knochen wiegt rund 4,5 Tonnen und hängt als weltweit einziges Blauwalskelett in der „Lunge-Feeding“-Pose – also so, wie der Wal ins Wasser stößt, um Krill zu fressen. Der Wal strandete im März 1891 in Wexford (Irland); das Museum kaufte ihn damals für £250. Erst 2017 kam er an die Decke der Halle."
+    },
+    {
+      "title": "Dinosaurs · animatronischer T. rex",
+      "where": "Central Building, Erdgeschoss, links von der Hintze Hall (Dinosaurs Gallery)",
+      "minutes": 25,
+      "interest": "natur",
+      "text": "Ein Laufsteg führt über die Skelette hinweg, am Ende brüllt und bewegt sich ein lebensgroßer T. rex. Unterwegs: der Schädel eines Triceratops, das erste Iguanodon-Skelett, das die Wissenschaft je kannte, und Teile des allerersten gefundenen Tyrannosaurus-Skeletts. Tipp: als Erstes hingehen – später am Vormittag staut es sich hier."
+    },
+    {
+      "title": "Earth Hall · Stegosaurus „Sophie“",
+      "where": "East Wing, Erdgeschoss (nahe Eingang Exhibition Road)",
+      "minutes": 10,
+      "interest": "natur",
+      "text": "Sophie ist das vollständigste je gefundene Stegosaurus-Skelett: rund 150 Mio. Jahre alt, ca. 5,6 m lang und 2,9 m hoch, zu Lebzeiten etwa 1,6 Tonnen schwer – so groß wie ein kleines Nashorn. Seit Dezember 2014 ausgestellt. Von hier geht es mit der Rolltreppe durch die riesige Erdkugel nach oben."
+    },
+    {
+      "title": "Volcanoes and Earthquakes · Erdbebensimulator",
+      "where": "East Wing, 2. Stock",
+      "minutes": 25,
+      "interest": "natur",
+      "text": "Im Simulator erlebt man das Erdbeben von Kobe (Japan, 1995) nach – der Boden wackelt wirklich. Dazu: Hitzeschutzanzüge von Vulkanologen, von Lava geschmolzene Gegenstände und Abgüsse von Opfern des Vesuv-Ausbruchs von 79 n. Chr. in Pompeji. Spannend für Technikfans: Bautechniken, mit denen Gebäude Erdbeben überstehen."
+    },
+    {
+      "title": "The Vault · Diamanten, Gold, Meteoriten",
+      "where": "Central Building, 1. Stock (Ende der Minerals Gallery)",
+      "minutes": 20,
+      "interest": "natur",
+      "text": "Hinter einer Tresortür liegen die „Aurora Pyramid of Hope“ mit 296 farbigen Diamanten, das Latrobe-Goldnugget (einer der größten Goldkristalle der Welt) und der Devonshire-Smaragd. Dazu Meteoriten, etwa ein Stück von Winchcombe – dem ersten in Großbritannien geborgenen Meteoritenfall seit 30 Jahren. Auf dem Weg durch die Minerals Gallery: die originalen Holzvitrinen aus der Eröffnungszeit des Museums (1881)."
+    }
+  ],
+  "moreTime": [
+    { "title": "Mammals Hall · lebensgroßes Blauwal-Modell", "where": "North Wing, Erdgeschoss", "interest": "natur", "text": "Klassiker des Museums: das lebensgroße Blauwalmodell inmitten von Elefanten, Giraffen und anderen Säugetieren – der direkte Vergleich zum Skelett in der Hintze Hall." },
+    { "title": "Human Evolution", "where": "East Wing, Erdgeschoss", "interest": "geschichte", "text": "Schädel und Werkzeuge erzählen 7 Mio. Jahre Menschheitsgeschichte – inklusive „Cheddar Man“-Rekonstruktion und Neandertaler-Funden (Exponate prüfen)." },
+    { "title": "Giant Sequoia", "where": "Central Building, 2. Stock (Ende der Hintze-Hall-Treppe)", "interest": "natur", "text": "Eine Scheibe eines Mammutbaums, der 1891 gefällt wurde und über 1.300 Jahre alt war. Von hier oben bester Fotoblick auf den Blauwal." },
+    { "title": "Nature and Us", "where": "Central Building, 2. Stock", "interest": "geschichte", "text": "Neu (Teil von NHM150): ein Saal, der seit 1943 nach Bombenschäden geschlossen war und erstmals nach über 80 Jahren wieder offen ist – mit einem Faustkeil, der unser Bild vom Alter der Menschheit veränderte, und einem Mini-Modell der Crystal-Palace-Dinos. Als temporäre Ausstellung deklariert (prüfen)." },
+    { "title": "Fossil Marine Reptiles", "where": "Central Building, Erdgeschoss (Galerie rechts der Hintze Hall)", "interest": "natur", "text": "Ichthyosaurier und Plesiosaurier – viele davon von Mary Anning an der Küste von Lyme Regis ausgegraben, einer der ersten Fossiliensammlerinnen der Geschichte." },
+    { "title": "Restless Surface und Earth's Treasury", "where": "East Wing, 2. bzw. 1. Stock", "interest": "natur", "text": "Liegen direkt auf dem Weg von den Vulkanen zurück nach unten: Erosion, Wetter und Gesteine sowie Edelsteine und Erze aus aller Welt." },
+    { "title": "Darwin Centre · The Cocoon", "where": "West Wing, Stockwerke 5–7", "interest": "natur", "text": "Ein achtstöckiger „Kokon“ aus Beton, in dem Millionen Insekten- und Pflanzenproben lagern; durch Fenster sieht man Forschenden bei der Arbeit zu. Kann laut Museum kurzfristig wegen Personalmangel schließen (prüfen)." },
+    { "title": "Gärten · Diplodocus „Fern“", "where": "Museumsgärten (Ostseite)", "interest": "natur", "text": "Bronzeabguss eines Diplodocus im neu gestalteten Garten mit Evolution-Zeitleiste – gut für einen kurzen Stopp an der frischen Luft." }
+  ],
+  "ages": {
+    "10": "Dinosaurs mit brüllendem T. rex und der Erdbebensimulator sind die Favoriten. Rätselfrage für unterwegs: Wie viele Tierfiguren entdeckst du an den Säulen der Hintze Hall?",
+    "15": "Die Vault (Diamanten, Gold, Meteoriten) und die Vulkan-Galerie mit Pompeji-Abgüssen. Spannend: Der Erdbebensimulator zeigt, wie Ingenieure Häuser erdbebensicher machen.",
+    "18": "Human Evolution und Nature and Us (Wissenschaftsgeschichte), dazu ein Blick in den Darwin Centre Cocoon, wo echte Forschung stattfindet."
+  },
+  "practical": [
+    { "label": "Eingänge", "text": "Central Entrance (Cromwell Road, stufenlos) führt direkt in die Hintze Hall. East Entrance (Exhibition Road) führt in die Earth Hall und ist oft weniger voll (prüfen). Es gibt außerdem einen West Entrance. Taschenkontrolle am Eingang." },
+    { "label": "Garderobe", "text": "Mäntel nur in der East Cloakroom (Eingang Exhibition Road); die Central Cloakroom nimmt nur große Taschen/Koffer. Preise pro Stück: Mantel £4, Schirm £3, Tasche bis 4 kg £5, über 4 kg £6. Platz begrenzt." },
+    { "label": "Essen", "text": "Central Cafe (hinter der Hintze Hall, ab 10:00), T. rex Restaurant (bei Fossil Marine Reptiles, ab 11:00), Earth Hall Cafe (East Wing, ab 10:00), Shake Bar (neben Dinosaurs), Garden Kitchen (im Garten). Eigenes Essen: Picnic Area im Untergeschoss – werktags in der Schulzeit 11:00–14:00 für Schulklassen reserviert; 22.03.2027 ist ein Schultag in England, also vor 11 oder nach 14 Uhr bzw. im Garten picknicken." },
+    { "label": "Toiletten", "text": "Zahlreich, auf dem Museumsplan markiert; u. a. im Erdgeschoss rund um die Hintze Hall und im East Wing." },
+    { "label": "Schlangen/Tipp", "text": "Schon um 9:45 anstellen. Route: erst Dinosaurs (bevor es voll wird), dann quer durchs Museum zur Earth Hall und per Rolltreppe hoch zu den Vulkanen, zum Schluss Vault. Mehrere Aufzüge (Hintze Hall, Mammals Hall, Darwin Centre) waren im Nov. 2026 außer Betrieb (prüfen)." },
+    { "label": "Fotos", "text": "Fotografieren für private Zwecke erlaubt; in Sonderausstellungen teils eingeschränkt. Bester Blick auf Hope: von der Treppe/Balkon im 1. und 2. Stock." }
+  ],
+  "quiz": [
+    { "q": "Wie lang ist das Blauwalskelett „Hope“ in der Hintze Hall?", "options": ["12,5 m", "25,2 m", "40 m"], "answer": 1, "explain": "25,2 m und 221 Knochen – und trotzdem wiegt das Skelett nur etwa 4,5 Tonnen." },
+    { "q": "Welches Erdbeben kann man im Simulator nacherleben?", "options": ["San Francisco 1906", "Kobe 1995", "Tōhoku 2011"], "answer": 1, "explain": "Der Simulator zeigt, wie sich das Erdbeben von Kobe (Japan) 1995 in einem Gebäude angefühlt hat." },
+    { "q": "Wie viele farbige Diamanten hat die „Aurora Pyramid of Hope“ in der Vault?", "options": ["96", "296", "1.296"], "answer": 1, "explain": "296 natürlich gefärbte Diamanten – die größte Sammlung farbiger Diamanten der Welt." },
+    { "q": "Wie viel wog der Stegosaurus „Sophie“ ungefähr zu Lebzeiten?", "options": ["160 kg", "1,6 Tonnen", "16 Tonnen"], "answer": 1, "explain": "Etwa 1,6 Tonnen – so viel wie ein kleines Nashorn. Sophie war ein junges erwachsenes Tier." }
+  ],
+  "funFacts": [
+    "Hope wurde 1891 für nur £250 gekauft – lag dann aber über 40 Jahre im Lager, bevor sie 1934 erstmals gezeigt wurde.",
+    "Das Gebäude ist mit Terrakotta-Tieren und -Pflanzen übersät: Der Architekt Alfred Waterhouse setzte lebende Arten in den Westflügel und ausgestorbene in den Ostflügel.",
+    "Der Raum von „Nature and Us“ war 83 Jahre lang verschlossen – seit Bomben im Zweiten Weltkrieg das Herbarium beschädigten.",
+    "Der Mammutbaum im 2. Stock war über 1.300 Jahre alt, als er 1891 gefällt wurde – er keimte also um das Jahr 550."
+  ],
+  "sources": [
+    { "title": "NHM – Visit (Öffnungszeiten, Tickets)", "url": "https://www.nhm.ac.uk/visit.html" },
+    { "title": "NHM – Galleries and museum map (inkl. Schließungen, Stand 25.11.2026)", "url": "https://www.nhm.ac.uk/visit/galleries-and-museum-map.html" },
+    { "title": "NHM – Facilities (Garderobe)", "url": "https://www.nhm.ac.uk/visit/facilities.html" },
+    { "title": "NHM – Eat, drink and shop", "url": "https://www.nhm.ac.uk/visit/eat-drink-and-shop.html" },
+    { "title": "NHM – Dinosaurs", "url": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/dinosaurs.html" },
+    { "title": "NHM – Volcanoes and Earthquakes", "url": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/volcanoes-and-earthquakes.html" },
+    { "title": "NHM – The Vault", "url": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/the-vault.html" },
+    { "title": "NHM – Nature and Us", "url": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/nature-and-us.html" },
+    { "title": "NHM – Hope the blue whale", "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-display.html" },
+    { "title": "NHM – Stegosaurus brought to life", "url": "https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html" },
+    { "title": "Wikipedia – Hope (whale)", "url": "https://en.wikipedia.org/wiki/Hope_(whale)" }
+  ],
+  "checked": "2026-11-29"
+}

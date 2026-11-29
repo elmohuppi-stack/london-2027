@@ -1,0 +1,102 @@
+{
+  "id": "iwm",
+  "name": "Imperial War Museum London",
+  "tagline": "Spitfire, V2 und die Geschichte der Weltkriege – hautnah und ehrlich",
+  "day": "2027-03-25",
+  "plannedTime": "10:00–13:30",
+  "address": "Lambeth Road, London SE1 6HZ",
+  "lat": 51.4958,
+  "lng": -0.1086,
+  "station": "Lambeth North (Bakerloo) – ca. 5 Min. zu Fuß; alternativ Elephant & Castle oder Waterloo (ca. 15 Min.)",
+  "hours": "täglich 10:00–18:00 (geschlossen 24.–26.12.); letzter Einlass ca. 30 Min. vor Schluss (prüfen)",
+  "price": "Eintritt frei; einzelne Sonderausstellungen und Führungen kostenpflichtig",
+  "priceFamily": "£0 für alle fünf (Spende willkommen)",
+  "booking": { "text": "Laut IWM ist für den allgemeinen Eintritt keine Buchung nötig. Kurz vor der Reise prüfen, ob es (wie in anderen Museen) inzwischen kostenlose Zeitfenster gibt.", "url": "https://www.iwm.org.uk/visits/iwm-london" },
+  "website": "https://www.iwm.org.uk/visits/iwm-london",
+  "floorplanUrl": "https://www.iwm.org.uk/sites/default/files/files/2024-04/iwm_london_visitor_map.pdf",
+  "duration": "3,5 Std. eingeplant; Must-See-Route ca. 90 Min., dazu Holocaust Galleries (ca. 60–90 Min., nur für die Älteren) bzw. Alternativprogramm",
+  "intro": "Das IWM erzählt Krieg aus Sicht der Menschen, die ihn erlebt haben – vom Ersten Weltkrieg bis heute. Schon das Atrium ist spektakulär: eine Spitfire und ein Harrier hängen unter dem Glasdach, darunter V2-Rakete und T-34-Panzer. Die 2021 eröffneten Galerien zum Zweiten Weltkrieg zeigen über 3.500 Objekte und Geschichten aus mehr als 80 Ländern. Das Gebäude war früher das berüchtigte Irrenhaus Bethlem („Bedlam“).",
+  "mustSee": [
+    {
+      "title": "Vor dem Eingang · 15-Zoll-Schiffsgeschütze",
+      "where": "Vorplatz, Lambeth Road",
+      "minutes": 5,
+      "interest": "militaer",
+      "text": "Zwei gewaltige 15-Zoll-Geschützrohre (38 cm Kaliber) der Schlachtschiffe HMS Ramillies und HMS Resolution begrüßen die Besucher. Kurz innehalten: Eine einzige Granate dieser Kanonen wog fast eine Tonne."
+    },
+    {
+      "title": "Atrium · Spitfire, Harrier, V2, T-34",
+      "where": "Level 0, Atrium (Objekte hängen bis in die oberen Ebenen)",
+      "minutes": 15,
+      "interest": "militaer",
+      "text": "Unter dem Glasdach „kämpfen“ eine Spitfire Mk I und ein Harrier GR9 – dieser Harrier flog 2009 in Afghanistan Einsätze zur Unterstützung von Bodentruppen. Darunter: eine deutsche V2, die erste ballistische Großrakete der Welt (über 1.000 davon wurden auf London und Südengland abgefeuert), ein sowjetischer T-34-Panzer, ein japanisches Ohka-Kamikazeflugzeug und ein von einer Rakete getroffener Reuters-Land-Rover aus Gaza. Von den Balkonen der oberen Ebenen sieht man die Flugzeuge auf Augenhöhe."
+    },
+    {
+      "title": "First World War Galleries · Schützengraben",
+      "where": "Level 0",
+      "minutes": 30,
+      "interest": "militaer",
+      "text": "Chronologisch durch 1914–1918: Uniformen, Gasmasken, Granaten, Soundscapes von Artilleriefeuer. Höhepunkt ist ein mit Sandsäcken ausgekleideter Graben: Durch ein Periskop blickt man ins Niemandsland, über einem ragt ein Mark-V-Panzer (seit Mitte 1918 im Einsatz) auf, und ein Sopwith-Camel-Jagdflugzeug fliegt über einen hinweg."
+    },
+    {
+      "title": "Second World War Galleries",
+      "where": "Level 1",
+      "minutes": 35,
+      "interest": "militaer",
+      "text": "Die 2021 eröffneten, preisgekrönten Galerien erzählen den Krieg weltweit: ein Sherman-Panzer, Montgomerys Stabswagen, das Cockpit eines Lancaster-Bombers, ein Wrack eines japanischen Jagdflugzeugs – und die Hülle einer „Little Boy“-Atombombe, des Typs, der am 6. August 1945 Hiroshima zerstörte. Zu den bewegendsten Stücken gehört das Hochzeitskleid der Bergen-Belsen-Überlebenden Gena Turgel."
+    },
+    {
+      "title": "Lord Ashcroft Gallery · Victoria Crosses",
+      "where": "Level 5",
+      "minutes": 10,
+      "interest": "militaer",
+      "text": "Die größte Sammlung von Victoria Crosses der Welt – der höchsten britischen Tapferkeitsauszeichnung – mit den Geschichten der Menschen dahinter. Auf dem Weg nach oben lohnt der Blick von den Balkonen ins Atrium auf Spitfire und Harrier."
+    }
+  ],
+  "moreTime": [
+    { "title": "The Holocaust Galleries", "where": "Level 2", "interest": "geschichte", "text": "Die 2021 neu eröffneten Galerien zeigen die Verfolgung und Ermordung der europäischen Jüdinnen und Juden mit Fotos, Filmen, Zeitzeugnissen und Objekten wie Schuhen aus den Lagern. Vom IWM ausdrücklich nicht für Kinder unter 14 Jahren empfohlen; einzelne Abschnitte sind sehr drastisch. Für die 15- und 18-Jährigen mit einem Elternteil geeignet – ca. 60–90 Min. einplanen und danach Zeit zum Reden." },
+    { "title": "Peace and Security 1945–2014", "where": "Etage im Museumsplan prüfen", "interest": "geschichte", "text": "Kalter Krieg bis Afghanistan: Spionageausrüstung, eine Enigma, ein Stück der Berliner Mauer und Stahl aus den Trümmern des World Trade Centers." },
+    { "title": "Blavatnik Art, Film and Photography Galleries", "where": "Level 3", "interest": "geschichte", "text": "Kriegskunst, Fotografie und Film aus über 100 Jahren – wechselnde Präsentationen (aktuelles Programm prüfen)." },
+    { "title": "Witness to War", "where": "Atrium und Terrassen", "interest": "militaer", "text": "Die großen Objekte im Atrium mit ihren Geschichten – gut zum Vertiefen, während andere in den Holocaust Galleries sind." },
+    { "title": "Sonderausstellungen", "where": "verschiedene Ebenen", "interest": "geschichte", "text": "Wechselnde Ausstellungen, teils kostenpflichtig – Programm für März 2027 vor der Reise prüfen." }
+  ],
+  "ages": {
+    "10": "Atrium (Flugzeuge, Rakete, Panzer) und der Schützengraben mit Panzer und Sopwith Camel in den First World War Galleries. Während die Älteren in den Holocaust Galleries sind: mit einem Elternteil Witness to War im Atrium, die Victoria Crosses auf Level 5 und Peace and Security (Berliner Mauer, Spionagetechnik), danach Café. Auch in den Second World War Galleries gibt es belastende Fotos – hier vorab überlegen, was man gemeinsam anschaut.",
+    "15": "Second World War Galleries (Lancaster-Cockpit, Little Boy) und – mit Begleitung – die Holocaust Galleries (ab 14 empfohlen). Gute Vorbereitung: vorher kurz über die Hintergründe sprechen.",
+    "18": "Holocaust Galleries, Peace and Security und die Art-, Film- und Photography-Galerien. Spannend: Wie verändert sich die Darstellung von Krieg zwischen 1918 und heute?"
+  },
+  "practical": [
+    { "label": "Eingänge", "text": "Haupteingang über den Vorplatz von der Lambeth Road (vorbei an den Schiffsgeschützen und durch den Geraldine Mary Harmsworth Park). Taschenkontrolle möglich." },
+    { "label": "Garderobe", "text": "Garderobe für Mäntel und Taschen vorhanden, keine Aufbewahrung für Koffer/große Gepäckstücke (prüfen)." },
+    { "label": "Essen", "text": "Café direkt am Atrium (Level 0), täglich ca. 10:00–17:30, nur Kartenzahlung (prüfen). Für das Mittagessen ist laut Plan ohnehin Lower Marsh bei Waterloo (ca. 10 Min.) vorgesehen; bei schönem Wetter Picknick im Park vor dem Museum." },
+    { "label": "Toiletten", "text": "Auf mehreren Ebenen, u. a. Level 0; Lage im Museumsplan." },
+    { "label": "Schlangen/Tipp", "text": "Gruppe aufteilen: Erwachsener A mit den 15- und 18-Jährigen in die Holocaust Galleries (Level 2), Erwachsener B mit dem 10-Jährigen ins Alternativprogramm; Treffpunkt im Café am Atrium. Reihenfolge: zuerst gemeinsam Atrium und First World War Galleries, dann Second World War Galleries, danach aufteilen." },
+    { "label": "Fotos", "text": "Private Fotos in den meisten Bereichen erlaubt; in den Holocaust Galleries bitte zurückhaltend sein und Hinweisschilder beachten." }
+  ],
+  "quiz": [
+    { "q": "Welches Flugzeug hängt neben der Spitfire im Atrium und kann senkrecht starten?", "options": ["Eurofighter Typhoon", "Harrier", "Tornado"], "answer": 1, "explain": "Der Harrier GR9 – ein Senkrechtstarter, der 2009 in Afghanistan im Einsatz war." },
+    { "q": "Was war das Gebäude des IWM ursprünglich?", "options": ["Eine Kaserne", "Das psychiatrische Krankenhaus Bethlem („Bedlam“)", "Ein Bahnhof"], "answer": 1, "explain": "Das Bethlem Royal Hospital – vom Spitznamen „Bedlam“ kommt das englische Wort für Chaos. Das IWM zog 1936 ein." },
+    { "q": "Welcher Panzer steht im Schützengraben der First World War Galleries?", "options": ["Tiger", "Mark V", "Sherman"], "answer": 1, "explain": "Ein britischer Mark V aus dem letzten Kriegsjahr 1918. Der Sherman steht in der Galerie zum Zweiten Weltkrieg." },
+    { "q": "Auf welche Stadt wurde am 6. August 1945 eine Bombe vom Typ „Little Boy“ abgeworfen?", "options": ["Nagasaki", "Hiroshima", "Tokio"], "answer": 1, "explain": "Hiroshima. Drei Tage später traf eine Bombe anderer Bauart („Fat Man“) Nagasaki." }
+  ],
+  "funFacts": [
+    "Das IWM wurde schon 1917 gegründet – noch während des Ersten Weltkriegs.",
+    "Ein V2-Treffer schlug im Januar 1945 ganz in der Nähe des heutigen Museums an der Kennington Road/Lambeth Road ein.",
+    "Die beiden Kanonenrohre vor dem Museum stammen von zwei verschiedenen Schlachtschiffen: HMS Ramillies und HMS Resolution.",
+    "Die Second World War Galleries wurden 2022 als „Permanent Exhibition of the Year“ ausgezeichnet."
+  ],
+  "sensitive": "Die Holocaust Galleries (Level 2) werden vom IWM nicht für Kinder unter 14 Jahren empfohlen; einige Abschnitte enthalten sehr drastisches Bild- und Filmmaterial. Für den 10-Jährigen: Alternativprogramm mit einem Elternteil (Atrium/Witness to War, Victoria Crosses auf Level 5, Peace and Security, Café). Auch die Kriegsgalerien zeigen Tod und Zerstörung – vorab besprechen, Pausen einplanen.",
+  "sources": [
+    { "title": "IWM London – Besucherseite", "url": "https://www.iwm.org.uk/visits/iwm-london" },
+    { "title": "IWM – The Holocaust Galleries (Altersempfehlung)", "url": "https://www.iwm.org.uk/visits/iwm-london/the-holocaust-galleries" },
+    { "title": "IWM – Second World War Galleries", "url": "https://www.iwm.org.uk/visits/iwm-london/second-world-war-galleries" },
+    { "title": "IWM – First World War Galleries", "url": "https://www.iwm.org.uk/visits/iwm-london/first-world-war" },
+    { "title": "IWM – Witness to War (Atrium)", "url": "https://www.iwm.org.uk/visits/iwm-london/witness-to-war" },
+    { "title": "IWM – Transforming IWM (Lage der Galerien)", "url": "https://www.iwm.org.uk/history/iwm/london/transforming-iwm" },
+    { "title": "IWM London – Visitor map (PDF)", "url": "https://www.iwm.org.uk/sites/default/files/files/2024-04/iwm_london_visitor_map.pdf" },
+    { "title": "Museums Association – Atrium-Neugestaltung 2014", "url": "https://www.museumsassociation.org/museums-journal/news/2014/07/18072014-iwm-unveils-london-redevelopment/" },
+    { "title": "London Drum – Besuchsbericht IWM", "url": "https://londondrum.com/md/a-imperialwarmuseum.md" },
+    { "title": "Explore London – IWM (Café, Buchung)", "url": "https://www.explorelondon.co.uk/attractions/imperial-war-museum.php" }
+  ],
+  "checked": "2026-11-29"
+}

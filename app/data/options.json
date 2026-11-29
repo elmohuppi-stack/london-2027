@@ -1,0 +1,377 @@
+[
+  {
+    "id": "ceremony-keys",
+    "name": "Ceremony of the Keys (Tower of London)",
+    "category": "abend",
+    "fitsDay": "2027-03-23",
+    "interest": "geschichte",
+    "lat": 51.50822,
+    "lng": -0.07619,
+    "address": "Tower of London, West Gate, London EC3N 4AB",
+    "station": "Tower Hill (ca. 5 Min.)",
+    "hours": "Jeden Abend; Einlass am West Gate pünktlich 21:30, Ende ca. 22:05. Zuspätkommende werden nicht eingelassen.",
+    "price": "£10 pro Ticket (Familie: £50); max. 6 Tickets pro Buchung",
+    "booking": {
+      "text": "Nur online bei Historic Royal Palaces. Tickets werden monatlich freigegeben: am ersten Werktag des Vormonats um 13:00 Uhr Londoner Zeit (14:00 deutsche Zeit); fällt dieser auf einen Freitag, am folgenden Montag. Für März 2027 also voraussichtlich Montag, 01.02.2027, 13:00 Uhr (eine Quelle nennt 16:00 – ab 13:00 prüfen). Meist binnen Stunden ausverkauft.",
+      "url": "https://www.hrp.org.uk/tower-of-london/whats-on/ceremony-of-the-keys/"
+    },
+    "duration": "ca. 35 Min. (plus Anfahrt; Rückkehr ins Hotel ca. 23:00)",
+    "text": "Seit rund 700 Jahren schließt der Chief Yeoman Warder jeden Abend mit einer Wache der Foot Guards die Tore des Towers ab – mit dem festen Wortwechsel „Halt! Who comes there?“ – „The keys.“ – „Whose keys?“ – „King Charles's keys.“. Man steht im fast leeren, dunklen Tower, während das Ritual abläuft; zum Abschluss spielt ein Hornist den Last Post. Für Geschichtsfans eines der eindrucksvollsten Erlebnisse in London, und es kostet nur £10.",
+    "tips": "Am Freigabetag 01.02.2027 bereitsitzen; als Ausweichtermin auch den 22. oder 24.03. wählen. Tickets sind personalisiert: der Buchende muss mit Lichtbildausweis kommen. Fotografieren ist während der Zeremonie verboten, keine Toiletten. Mindestalter für Kinder nicht gefunden (prüfen). Zwischen HMS Belfast und 21:30 liegt viel Zeit – Abendessen und evtl. Pause im Hotel einplanen.",
+    "sources": [
+      {
+        "title": "Historic Royal Palaces – Ceremony of the Keys",
+        "url": "https://www.hrp.org.uk/tower-of-london/whats-on/ceremony-of-the-keys/"
+      },
+      {
+        "title": "What2Book – Ceremony of the Keys (Nov. 2026)",
+        "url": "https://what2book.com/london/ceremony-of-the-keys"
+      },
+      {
+        "title": "IanVisits – Monatliche Ticketfreigabe",
+        "url": "https://www.ianvisits.co.uk/calendar/monthly-release-of-ticket-to-attend-the-ceremony-of-the-keys-421892/"
+      }
+    ],
+    "checked": "2026-11-29",
+    "image": "keys"
+  },
+  {
+    "id": "changing-guard",
+    "name": "Changing the Guard (Wachablösung)",
+    "category": "tag",
+    "fitsDay": "2027-03-21",
+    "interest": "militaer",
+    "lat": 51.50184,
+    "lng": -0.14059,
+    "address": "Buckingham Palace / Horse Guards Parade, London SW1A",
+    "station": "Green Park, St James's Park, Westminster",
+    "hours": "Buckingham Palace: Guard Change Mo, Mi, Fr 11:00; an den anderen Werktagen Captain's Inspection 15:00; sonntags „Sunday Parade“ 10:00 (Muster Okt./Nov. 2026). Horse Guards (King's Life Guard): Wachwechsel Mo, Mi, Fr 11:00; Di/Do Patrouille 10:30–11:15; Sa/So nur Inspektion durch den Offizier 11:00; täglich 16:00 Inspektion zu Fuß; berittene Posten 10–16 Uhr, stündlicher Wechsel.",
+    "price": "kostenlos",
+    "booking": {
+      "text": "Keine Buchung. Offizieller Kalender der Household Division (März 2027 erscheint erst kurz vorher; Absagen bei Unwetter/Staatsanlässen möglich).",
+      "url": "https://www.householddivision.org.uk/changing-the-guard-calendar"
+    },
+    "duration": "ca. 45 Min. (plus 30 Min. Platz sichern)",
+    "text": "Am Sonntag, 21.03., findet am Buckingham Palace voraussichtlich keine 11-Uhr-Wachablösung statt, sondern eine „Sunday Parade“ um 10:00 Uhr (so an allen regulären Sonntagen im Okt./Nov. 2026 – für März 2027 prüfen). Mit Landung um 07:00 ist 10:00 am Palast kaum zu schaffen. Realistischer: an der Horse Guards Parade sonntags um 11:00 die Inspektion der berittenen King's Life Guard, und jederzeit zwischen 10 und 16 Uhr die berittenen Posten am Whitehall-Tor. Täglich um 16:00 gibt es dort zusätzlich die Inspektion zu Fuß.",
+    "tips": "Wenn die volle Zeremonie wichtig ist: Mo 22.03. oder Mi 24.03. um 11:00 – kollidiert aber mit NHM bzw. RAF Museum. Wer zur Sunday Parade will: am 21.03. direkt vom Hotel zum Palast (Gepäck schnell abgeben) und spätestens 09:40 am Victoria Memorial sein. Bei starkem Regen fällt die Musik bzw. die Parade oft aus.",
+    "sources": [
+      {
+        "title": "Household Division – Changing the Guard Calendar",
+        "url": "https://www.householddivision.org.uk/changing-the-guard-calendar"
+      },
+      {
+        "title": "Household Division – The King's Life Guard",
+        "url": "https://www.householddivision.org.uk/king-life-guard"
+      }
+    ],
+    "checked": "2026-11-29",
+    "image": "buckingham"
+  },
+  {
+    "id": "uber-boat",
+    "name": "Uber Boat by Thames Clippers: Tower Pier → Westminster",
+    "category": "abend",
+    "fitsDay": "2027-03-23",
+    "interest": "technik",
+    "lat": 51.50752,
+    "lng": -0.07969,
+    "address": "Tower Millennium Pier, Lower Thames Street, London EC3N 4DT",
+    "station": "Tower Hill; Ziel Westminster Pier (Westminster, Embankment)",
+    "hours": "Linienboote (Route RB1) ca. alle 20–30 Min. bis in den späten Abend (Fahrplan prüfen); Fahrt Tower → Westminster ca. 20–25 Min. (prüfen). Sonnenuntergang 23.03.: 18:18, Dämmerung bis ca. 18:51.",
+    "price": "Kontaktlos/Oyster Erw. Zone Central: £9,90 Off-Peak / £10,80 Peak (Preise gültig bis 31.10.2026; ab 01.11.2026 Winterpreise teils gesenkt – prüfen). Kinder 5–15 J.: 50 % (nur mit Young-Visitor-Oyster bzw. Kinderticket in der App), unter 5 frei. Familie ca. £40–45.",
+    "booking": {
+      "text": "Keine Reservierung nötig: an der Schranke am Anleger mit eigener Kontaktloskarte/Handy ein- und am Ziel wieder auschecken. Kinderfahrkarten für den 10-Jährigen über die Uber-App oder am Schalter (prüfen). Mit Travelcard 1/3 Rabatt.",
+      "url": "https://www.thamesclippers.com/prices"
+    },
+    "duration": "ca. 25 Min.",
+    "text": "Die schnellen Katamarane sind normaler Nahverkehr auf der Themse und deutlich günstiger als Ausflugsboote. Vom Tower Pier geht es unter Tower Bridge-Blick flussaufwärts an HMS Belfast, St Paul's, Tate Modern und dem London Eye vorbei bis zum beleuchteten Parlament. In der Dämmerung nach Sonnenuntergang (ca. 18:20) ist die Fahrt besonders schön. Draußen am Heck stehen ist erlaubt – warm anziehen.",
+    "tips": "Kontaktloses Bezahlen auf dem Boot zählt nicht zum TfL-Tageslimit (separat berechnet, prüfen). Rückweg ab Westminster Pier: 5 Min. zu Fuß nach Embankment, dann Bakerloo direkt nach Paddington. Für die Dämmerung ca. 18:15–18:45 einsteigen.",
+    "sources": [
+      {
+        "title": "Uber Boat by Thames Clippers – Prices",
+        "url": "https://www.thamesclippers.com/prices"
+      },
+      {
+        "title": "TfL – River fares",
+        "url": "https://tfl.gov.uk/fares/find-fares/river-fares"
+      },
+      {
+        "title": "timeanddate – Sonnenzeiten London März 2027",
+        "url": "https://www.timeanddate.com/sun/uk/london?month=3&year=2027"
+      }
+    ],
+    "checked": "2026-11-29",
+    "image": "uberboat"
+  },
+  {
+    "id": "skygarden",
+    "name": "Sky Garden",
+    "category": "abend",
+    "fitsDay": "2027-03-25",
+    "interest": "technik",
+    "lat": 51.51127,
+    "lng": -0.08354,
+    "address": "20 Fenchurch Street, London EC3M 8AF",
+    "station": "Monument (ca. 3 Min.), Bank, Tower Hill",
+    "hours": "Kostenloser Besuch werktags 10:00–18:00, Wochenende 11:00–21:00; Aufenthalt max. 1 Std. Kinder unter 16 werktags nach 18:00 nicht zugelassen.",
+    "price": "kostenlos",
+    "booking": {
+      "text": "Kostenloses Zeitfenster auf der offiziellen Website, buchbar bis zu 3 Wochen im Voraus (laut Drittquellen neue Kontingente meist montags; für Do 25.03. also ab ca. Do 04.03. schauen). Lichtbildausweis wie bei der Buchung mitbringen. Restaurants/Bar ermöglichen ebenfalls Zugang (60 Tage Vorlauf).",
+      "url": "https://skygarden.london/booking"
+    },
+    "duration": "ca. 1 Std.",
+    "text": "Glaskuppel mit Garten im 35. bis 37. Stock des „Walkie-Talkie“-Hochhauses. Rundum-Blick auf Tower, Tower Bridge, The Shard und die City – eine kostenlose Alternative zum Shard. Die Architektur selbst (gekrümmte Fassade) ist ein gutes Technik-Thema.",
+    "tips": "Achtung Korrektur zum Plan: Mit dem 10- und 15-Jährigen ist werktags nur bis 18:00 Einlass möglich – die „beleuchtete City“ bei Dunkelheit geht also nicht. Spätestes Zeitfenster (ca. 17:00–17:45) buchen: Sonnenuntergang am 25.03. ist 18:21. Alternativ in den Di-Nachmittag nach HMS Belfast legen (ca. 15 Min. zu Fuß über Tower Bridge).",
+    "sources": [
+      {
+        "title": "Sky Garden – Booking",
+        "url": "https://skygarden.london/booking"
+      }
+    ],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "transportmuseum",
+    "name": "London Transport Museum",
+    "category": "tag",
+    "fitsDay": "2027-03-21",
+    "interest": "technik",
+    "lat": 51.51198,
+    "lng": -0.12123,
+    "address": "Covent Garden Piazza, London WC2E 7BB",
+    "station": "Covent Garden (ca. 2 Min.), Leicester Square",
+    "hours": "Täglich 10:00–18:00, letzter Einlass ca. 17:00 (prüfen).",
+    "price": "Erw. ca. £27 (Ticket gilt 12 Monate), Kinder/Jugendliche frei (Altersgrenze 17 oder 18 J. – prüfen). Familie ca. £54–81 je nach Status des 18-Jährigen.",
+    "booking": {
+      "text": "Online oder an der Kasse; Ticket gilt als Jahreskarte.",
+      "url": "https://www.ltmuseum.co.uk/"
+    },
+    "duration": "ca. 1,5 Std.",
+    "text": "Historische Pferdebusse, Straßenbahnen, Doppeldecker und U-Bahn-Wagen in der alten Blumenmarkthalle von Covent Garden. Man kann in viele Fahrzeuge einsteigen und im Simulator selbst einen U-Bahn-Zug fahren. Erklärt, wie Londons Verkehrsnetz – heute unser tägliches Verkehrsmittel – technisch gewachsen ist.",
+    "tips": "Passt in den Covent-Garden-Slot am So 21.03. (15:15–17:00); dann bleibt weniger Zeit für die Piazza.",
+    "sources": [
+      {
+        "title": "Visit London – London Transport Museum",
+        "url": "https://www.visitlondon.com/things-to-do/place/116011-london-transport-museum"
+      },
+      {
+        "title": "IanVisits – London Transport Museum",
+        "url": "https://www.ianvisits.co.uk/articles/tag/london-transport-museum/"
+      }
+    ],
+    "checked": "2026-11-29",
+    "image": "ltm"
+  },
+  {
+    "id": "householdcavalry",
+    "name": "Household Cavalry Museum",
+    "category": "tag",
+    "fitsDay": "2027-03-21",
+    "interest": "militaer",
+    "lat": 51.50501,
+    "lng": -0.12725,
+    "address": "Horse Guards, Whitehall, London SW1A 2AX",
+    "station": "Westminster, Charing Cross, Embankment",
+    "hours": "Winter (1.11.–31.3.): täglich 10:00–17:00, letzter Einlass 16:00. Kurzfristige Schließungen möglich.",
+    "price": "Erw. (ab 16) £11, Kinder 5–15 £8, Familie (2 Erw. + bis 3 Kinder) £29 – für uns: Familienticket + 1 Erw. = ca. £40 (prüfen).",
+    "booking": {
+      "text": "Online oder vor Ort.",
+      "url": "https://householdcavalrymuseum.co.uk/tickets/"
+    },
+    "duration": "ca. 1 Std.",
+    "text": "Kleines Museum direkt im Gebäude der Horse Guards: Uniformen, Kürasse, Säbel und die Geschichte der berittenen Leibgarde von Waterloo bis heute. Durch eine Glasscheibe sieht man in die echten Pferdeställe der Wache. Ideal mit der 16-Uhr-Inspektion auf dem Hof kombinierbar.",
+    "tips": "Liegt genau auf der Tag-1-Route (Horse Guards). Gut als Regen-Option.",
+    "sources": [
+      {
+        "title": "Household Cavalry Museum – Tickets",
+        "url": "https://householdcavalrymuseum.co.uk/tickets/"
+      },
+      {
+        "title": "Household Cavalry Museum – Plan a visit",
+        "url": "https://householdcavalrymuseum.co.uk/visit/"
+      }
+    ],
+    "checked": "2026-11-29",
+    "image": "horseguards"
+  },
+  {
+    "id": "churchill",
+    "name": "Churchill War Rooms",
+    "category": "tag",
+    "fitsDay": "2027-03-21",
+    "interest": "militaer",
+    "lat": 51.50221,
+    "lng": -0.12925,
+    "address": "Clive Steps, King Charles Street, London SW1A 2AQ",
+    "station": "Westminster (ca. 5 Min.), St James's Park",
+    "hours": "Täglich 09:30–18:00, letzter Einlass 17:00 (prüfen).",
+    "price": "Erw. (16–64) £34, Kinder 5–15 £17 (Preise 01.04.2026–31.03.2027). Familie: 3 × £34 + 2 × £17 = ca. £136.",
+    "booking": {
+      "text": "Zeitfenster online bei IWM buchen (oft ausgebucht).",
+      "url": "https://www.iwm.org.uk/visits/churchill-war-rooms"
+    },
+    "duration": "ca. 1,5 Std.",
+    "text": "Der original erhaltene unterirdische Regierungsbunker, aus dem Churchill den Zweiten Weltkrieg führte: Kabinettsraum, Kartenraum mit den Stecknadeln von 1945, Churchills Schlafzimmer und das transatlantische Telefon. Dazu ein großes Churchill-Museum. Für die Militär- und Geschichtsinteressen der wohl stärkste Ersatz für Covent Garden.",
+    "tips": "Teuerste Option von Tag 1. Wenn gebucht, entfällt Covent Garden (laut Plan).",
+    "sources": [
+      {
+        "title": "IWM – Churchill War Rooms",
+        "url": "https://www.iwm.org.uk/visits/churchill-war-rooms"
+      }
+    ],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "greenwich",
+    "name": "Greenwich: Cutty Sark, National Maritime Museum (Royal Observatory geschlossen!)",
+    "category": "tauschtag",
+    "fitsDay": "",
+    "interest": "technik",
+    "lat": 51.48293,
+    "lng": -0.00961,
+    "address": "King William Walk / Romney Road, London SE10 9HT",
+    "station": "Cutty Sark (DLR), Greenwich Pier (Uber Boat), Greenwich (National Rail)",
+    "hours": "Cutty Sark 10:00–17:00 (letzter Einlass 16:15); National Maritime Museum täglich 10:00–17:00. Royal Observatory: ab 02.11.2026 komplett geschlossen (Umbau „First Light“), Wiedereröffnung frühestens Sommer 2027.",
+    "price": "Cutty Sark Erw. £22, Kinder 4–15 £11 (Familie ca. £88); National Maritime Museum kostenlos (Planetarium-Shows dort kostenpflichtig). Uber Boat Tower → Greenwich kontaktlos ca. £11–12 pro Erw. (Zonen Central+East).",
+    "booking": {
+      "text": "Cutty Sark online bei Royal Museums Greenwich buchen; NMM ohne Buchung.",
+      "url": "https://www.rmg.co.uk/plan-your-visit"
+    },
+    "duration": "ganzer Tag",
+    "text": "Die Cutty Sark ist der letzte erhaltene Tee-Klipper (1869) – man läuft unter dem kupferbeschlagenen Rumpf hindurch. Das National Maritime Museum zeigt Seefahrt, Navigation und Nelsons Uniform von Trafalgar. Hinweg per Uber Boat ab Tower Pier, zurück mit der DLR. Wichtig: Das Royal Observatory mit Nullmeridian ist während unserer Reise wegen Umbaus geschlossen; das senkt den Wert des Tausch-Tags deutlich.",
+    "tips": "Nullmeridian-Linie und Hof: laut Visit Greenwich evtl. Tickets für den Meridian Courtyard ab Januar 2027 – prüfen. Planetarium-Shows laufen jetzt im National Maritime Museum.",
+    "sources": [
+      {
+        "title": "RMG – Royal Observatory Schließung",
+        "url": "https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures"
+      },
+      {
+        "title": "IanVisits – Royal Observatory schließt ab November 2026",
+        "url": "https://www.ianvisits.co.uk/articles/royal-observatory-greenwich-to-close-entire-site-from-this-november-92400/"
+      },
+      {
+        "title": "RMG – Cutty Sark",
+        "url": "https://www.rmg.co.uk/cutty-sark/plan-your-visit"
+      }
+    ],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "postalmuseum",
+    "name": "The Postal Museum & Mail Rail",
+    "category": "tag",
+    "fitsDay": "",
+    "interest": "technik",
+    "lat": 51.52472,
+    "lng": -0.114,
+    "address": "15–20 Phoenix Place, London WC1X 0DA",
+    "station": "Farringdon (ca. 12 Min.), King's Cross St Pancras, Russell Square",
+    "hours": "Di–So 10:00–17:00, letzte Mail-Rail-Fahrt ca. 16:00; montags geschlossen (außer Schulferien).",
+    "price": "Erw. ca. £18,50–20,50, 16–24 J. ca. £12,50, Kinder günstiger; inkl. einer Mail-Rail-Fahrt (prüfen). Familie ca. £70–80 (prüfen).",
+    "booking": {
+      "text": "Zeitfenster für Mail Rail online buchen.",
+      "url": "https://www.postalmuseum.org/visit/plan-your-visit/tickets/"
+    },
+    "duration": "ca. 2 Std.",
+    "text": "Mit Mail Rail fährt man in kleinen Zügen durch die Tunnel der ehemaligen fahrerlosen Post-U-Bahn, die von 1927 bis 2003 Briefe unter London transportierte. Das Museum zeigt 500 Jahre Postgeschichte, von Postkutschen bis zu Briefkästen. Echte Ingenieurstechnik zum Anfassen.",
+    "tips": "Enge Wagen – nichts für Klaustrophobische. Passt an Tag 6 nicht (Karfreitag-Zeiten, Zeitdruck); eher als Tausch für Camden am Mi oder für South Bank am Do.",
+    "sources": [
+      {
+        "title": "The Postal Museum – Tickets",
+        "url": "https://www.postalmuseum.org/visit/plan-your-visit/tickets/"
+      },
+      {
+        "title": "IanVisits – The Postal Museum",
+        "url": "https://www.ianvisits.co.uk/venues/postal-museum/"
+      }
+    ],
+    "checked": "2026-11-29",
+    "image": "mailrail"
+  },
+  {
+    "id": "armymuseum",
+    "name": "National Army Museum",
+    "category": "tag",
+    "fitsDay": "",
+    "interest": "militaer",
+    "lat": 51.48626,
+    "lng": -0.16029,
+    "address": "Royal Hospital Road, London SW3 4HT",
+    "station": "Sloane Square (ca. 15 Min.), Bus 170",
+    "hours": "Di–So 10:00–17:30, letzter Einlass 17:00; montags geschlossen.",
+    "price": "kostenlos (einzelne Sonderausstellungen/Events kostenpflichtig)",
+    "booking": {
+      "text": "Keine Buchung nötig.",
+      "url": "https://www.nam.ac.uk/visit"
+    },
+    "duration": "ca. 2 Std.",
+    "text": "Fünf Galerien zur Geschichte der britischen Armee vom Bürgerkrieg bis Afghanistan: Waffen, Uniformen, das Skelett von Napoleons Pferd Marengo und interaktive Stationen zu Ausrüstung und Taktik. Ergänzt das IWM gut, mit Schwerpunkt auf dem Soldatenalltag.",
+    "tips": "Montags zu – nicht als Tausch für Mo 22.03. geeignet. Ruhiger als die großen Museen.",
+    "sources": [
+      {
+        "title": "National Army Museum – Plan a visit",
+        "url": "https://www.nam.ac.uk/visit"
+      }
+    ],
+    "checked": "2026-11-29",
+    "image": "nam"
+  },
+  {
+    "id": "lift109",
+    "name": "Battersea Power Station · Lift 109",
+    "category": "tag",
+    "fitsDay": "",
+    "interest": "technik",
+    "lat": 51.48177,
+    "lng": -0.14458,
+    "address": "Circus Road South, London SW11 8DD",
+    "station": "Battersea Power Station (Northern, Abzweig ab Kennington)",
+    "hours": "Laut Drittanbietern Mo–Mi 10:00–18:00, Do–Sa (bzw. Do–So) 10:00–20:00 (prüfen).",
+    "price": "Erw. ca. £17, Kinder 3–15 ca. £12,60 (Stand 2025, prüfen). Familie ca. £76.",
+    "booking": {
+      "text": "Zeitfenster online buchen, ca. 5 Min. vorher da sein.",
+      "url": "https://lift109.co.uk/"
+    },
+    "duration": "ca. 1 Std. (plus Kraftwerk-Turbinenhalle)",
+    "text": "Ein gläserner Aufzug fährt im Inneren des Nordwest-Schornsteins 109 m hoch; oben 360°-Blick über London. Davor eine kleine Ausstellung zur Geschichte des Kohlekraftwerks (Pink-Floyd-Cover). In der Turbine Hall A sind die Art-déco-Schaltwarten zu sehen.",
+    "tips": "Abends nach dem IWM möglich (Northern Line). Kombination mit Uber Boat (Battersea Power Station Pier) denkbar.",
+    "sources": [
+      {
+        "title": "Day Out With The Kids – Lift 109",
+        "url": "https://www.dayoutwiththekids.co.uk/tickets/lift-109-at-battersea-power-station-gkeardgl"
+      }
+    ],
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "brunel",
+    "name": "Brunel Museum (Thames Tunnel)",
+    "category": "tag",
+    "fitsDay": "",
+    "interest": "technik",
+    "lat": 51.50164,
+    "lng": -0.05286,
+    "address": "Railway Avenue, London SE16 4LF",
+    "station": "Rotherhithe (London Overground, Windrush Line)",
+    "hours": "Winter (bis ca. 08.02.) nur Sa/So 10:30–15:30; sonst laut Website Fr–Mo 10:30–15:30 (prüfen). Unsere Tage Di–Do daher vermutlich geschlossen.",
+    "price": "Erw. £10, Kinder frei (Stand März 2026)",
+    "booking": {
+      "text": "Führung 12:30 vorab buchen.",
+      "url": "https://www.thebrunelmuseum.com/visiting-us"
+    },
+    "duration": "ca. 1 Std.",
+    "text": "Im Maschinenhaus und im Zugangsschacht des Thames Tunnel (1843) von Marc und Isambard Kingdom Brunel – dem ersten Tunnel der Welt unter einem schiffbaren Fluss. Mit dem Tunnelschild wurde eine Technik erfunden, nach der heute noch U-Bahnen gebaut werden.",
+    "tips": "Nur sinnvoll, wenn er an einem unserer Tage geöffnet ist – im Februar 2027 die Öffnungstage prüfen.",
+    "sources": [
+      {
+        "title": "IanVisits – Brunel Museum",
+        "url": "https://www.ianvisits.co.uk/venues/brunel-museum/"
+      },
+      {
+        "title": "Brunel Museum – Visiting us",
+        "url": "https://www.thebrunelmuseum.com/visiting-us"
+      }
+    ],
+    "checked": "2026-11-29"
+  }
+]

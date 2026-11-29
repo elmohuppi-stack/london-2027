@@ -1,0 +1,107 @@
+{
+  "id": "britishmuseum",
+  "name": "British Museum",
+  "tagline": "Stein von Rosette, Mumien und Sutton Hoo – 2 Mio. Jahre Menschheitsgeschichte",
+  "day": "2027-03-26",
+  "plannedTime": "10:00–12:30",
+  "address": "Great Russell Street, London WC1B 3DG",
+  "lat": 51.5194,
+  "lng": -0.127,
+  "station": "Tottenham Court Road (Elizabeth, Central, Northern) – ca. 8 Min. zu Fuß; alternativ Holborn oder Russell Square",
+  "hours": "täglich 10:00–17:00, letzter Einlass 16:45; freitags sonst bis 20:30 – aber laut Museum keine Spätöffnung am Karfreitag, 26.03.2027. Tagsüber geöffnet (Zeiten für Karfreitag kurz vorher prüfen).",
+  "price": "Eintritt frei; Sonderausstellungen (Room 30 und 35) kostenpflichtig",
+  "priceFamily": "£0 für alle fünf (Spende willkommen)",
+  "booking": { "text": "Kostenloses Zeitfenster (10:00) vorab buchen – ohne Ticket Einlass nur nach Kapazität und mit Warteschlange. Karfreitag ist Feiertag: mit viel Andrang rechnen.", "url": "https://www.britishmuseum.org/visit" },
+  "website": "https://www.britishmuseum.org/",
+  "floorplanUrl": "https://www.britishmuseum.org/sites/default/files/2026-05/British_Museum_map.pdf",
+  "duration": "2,5 Std. eingeplant; Must-See-Route ca. 95 Min.",
+  "intro": "Das älteste öffentliche Nationalmuseum der Welt (seit 1753) besitzt rund 8 Millionen Objekte aus allen Kontinenten. Für uns zählen die Superstars: der Stein, mit dem die Hieroglyphen entschlüsselt wurden, ägyptische Mumien, assyrische Löwenjagd-Reliefs, der Helm von Sutton Hoo und die Lewis-Schachfiguren. Wichtig für die Route: Die assyrischen Räume 7, 9 und 10 sowie die Griechenland-Räume 19 und 20 sind derzeit nur 11:00–15:00 geöffnet.",
+  "mustSee": [
+    {
+      "title": "Great Court",
+      "where": "Erdgeschoss, Mitte (direkt hinter dem Haupteingang)",
+      "minutes": 5,
+      "interest": "technik",
+      "text": "Der größte überdachte öffentliche Platz Europas: Das Glasdach von Norman Foster (eröffnet 2000) besteht aus 3.312 Glasscheiben, von denen keine zwei gleich sind. In der Mitte der runde Reading Room der früheren British Library, in dem einst Karl Marx am „Kapital“ schrieb."
+    },
+    {
+      "title": "Stein von Rosette und Ramses II.",
+      "where": "Erdgeschoss, Room 4 (Egyptian sculpture)",
+      "minutes": 20,
+      "interest": "geschichte",
+      "text": "Ein Dekret von 196 v. Chr. in drei Schriften – Hieroglyphen, Demotisch und Altgriechisch. Weil man Griechisch lesen konnte, gelang Jean-François Champollion 1822 die Entzifferung der Hieroglyphen. Französische Soldaten fanden den rund 760 kg schweren Stein 1799, seit 1802 ist er in London. Im selben Saal: die über 7 Tonnen schwere Büste von Ramses II. Tipp: Gleich um 10 Uhr hingehen, später ist der Stein dicht umlagert."
+    },
+    {
+      "title": "Parthenon-Skulpturen",
+      "where": "Erdgeschoss, Room 18 (am Ende des Westflügels)",
+      "minutes": 15,
+      "interest": "geschichte",
+      "text": "Fries, Giebelfiguren und Metopen vom Parthenon auf der Akropolis, geschaffen 447–432 v. Chr. Der Fries zeigt eine Prozession mit Reitern und Opfertieren. Anfang des 19. Jh. ließ Lord Elgin die Skulpturen nach London bringen – Griechenland fordert sie bis heute zurück: gute Diskussionsfrage für die Jugendlichen."
+    },
+    {
+      "title": "Assyrien · Löwenjagd und Lamassu",
+      "where": "Erdgeschoss, Rooms 6–10 (Rooms 7, 9, 10 erst ab 11:00 geöffnet)",
+      "minutes": 15,
+      "interest": "militaer",
+      "text": "Ab 11 Uhr zurück Richtung Room 4 durch die assyrischen Säle: In Room 10 zeigen die Löwenjagd-Reliefs König Assurbanipals (Ninive, um 645–635 v. Chr.) sterbende Löwen von verblüffender Realistik, daneben die Belagerung der Stadt Lachisch – Militärgeschichte in Stein, mit Belagerungsrampen, Rammböcken und Bogenschützen. Riesige Lamassu-Torwächter (geflügelte Stiere mit Menschenkopf) aus Khorsabad bewachen den Saal."
+    },
+    {
+      "title": "Mumien",
+      "where": "Obergeschoss, Rooms 62–63 (über die West Stairs)",
+      "minutes": 20,
+      "interest": "geschichte",
+      "text": "Mumien, bemalte Särge und Mumienporträts – inklusive mumifizierter Katzen und anderer Tiere. Hier erfährt man, wie Mumifizierung funktionierte und welche Grabbeigaben man ins Jenseits mitnahm. Achtung: meist der vollste Bereich des Museums."
+    },
+    {
+      "title": "Sutton Hoo und Lewis-Schachfiguren",
+      "where": "Obergeschoss, Room 41 (Sutton Hoo) und Room 40 (Lewis Chessmen)",
+      "minutes": 20,
+      "interest": "geschichte",
+      "text": "1939 kam in Suffolk ein 27 m langes angelsächsisches Schiffsgrab zum Vorschein, vermutlich von König Raedwald (um 625 n. Chr.) – mit dem berühmten Helm, Goldschnallen und Waffen. Nebenan die Lewis-Schachfiguren aus Walross-Elfenbein (12. Jh., 1831 auf der Insel Lewis gefunden): grimmige Krieger, die in ihre Schilde beißen – bekannt aus dem ersten Harry-Potter-Film."
+    }
+  ],
+  "moreTime": [
+    { "title": "Clocks and watches", "where": "Obergeschoss, Rooms 38–39", "interest": "technik", "text": "Uhren vom Mittelalter bis heute – Feinmechanik zum Staunen, perfekt für Technikfans, direkt neben Room 40/41." },
+    { "title": "Astrolabium", "where": "Obergeschoss, Room 42 (The Islamic world)", "interest": "technik", "text": "Ein prachtvolles wissenschaftliches Instrument aus der islamischen Welt, mit dem man Sternpositionen und Uhrzeit bestimmen konnte." },
+    { "title": "Hoa Hakananai'a", "where": "Erdgeschoss, Room 24", "interest": "geschichte", "text": "Eine riesige Ahnenfigur (Moai) von Rapa Nui/der Osterinsel – direkt am Nordeingang des Great Court." },
+    { "title": "Oxus-Schatz", "where": "Obergeschoss, Room 52", "interest": "geschichte", "text": "Gold- und Silberarbeiten aus dem alten Persien (Achämenidenreich), u. a. ein kleiner goldener Streitwagen." },
+    { "title": "Money", "where": "Obergeschoss, Room 68", "interest": "geschichte", "text": "4.000 Jahre Geldgeschichte von mesopotamischen Tontafeln bis zur Kreditkarte." },
+    { "title": "Benin-Bronzen", "where": "Untergeschoss, Room 25", "interest": "geschichte", "text": "Messingplatten aus dem Königreich Benin – Meisterwerke afrikanischer Kunst und aktuell Thema der Debatte um Rückgabe kolonialer Raubkunst." },
+    { "title": "Enlightenment Gallery", "where": "Erdgeschoss, Room 1", "interest": "geschichte", "text": "Der älteste Saal des Museums: Sammeln und Forschen im 18. Jahrhundert, Bücherregale, Fossilien und Kuriositäten wie in einem Wunderkabinett." }
+  ],
+  "ages": {
+    "10": "Mumien (auch Tiermumien), die Lewis-Schachfiguren mit den schildbeißenden Kriegern und die Löwenjagd-Reliefs. Mini-Aufgabe: Findest du auf dem Stein von Rosette den Namen „Ptolemäus“ in einer Kartusche?",
+    "15": "Sutton Hoo (echter angelsächsischer Königshelm, rund 1.400 Jahre alt) und Assyrien mit Belagerungsszenen; dazu die Debatte um die Parthenon-Skulpturen.",
+    "18": "Stein von Rosette als Code-Knacker-Geschichte, Clocks and watches, Benin-Bronzen und die Frage, wem Museumsobjekte eigentlich gehören."
+  },
+  "practical": [
+    { "label": "Eingänge", "text": "Haupteingang Great Russell Street (Südseite, mit Sicherheitskontrolle); Nordeingang Montague Place (Öffnung prüfen). Mit gebuchtem Zeitfenster pünktlich da sein – am Karfreitag ist mit Schlangen zu rechnen." },
+    { "label": "Garderobe", "text": "Garderobe nahe dem Haupteingang Great Russell Street, kostenpflichtig (Preise je nach Quelle £2–6, prüfen). Große Koffer werden nicht angenommen – passt, weil das Gepäck im Hotel bleibt." },
+    { "label": "Essen", "text": "Cafés im Great Court (Erdgeschoss) und das Great Court Restaurant im Obergeschoss (rund um den Reading Room). Günstiger: Pret und Ketten in Bloomsbury/Great Russell Street – laut Plan Mittagessen 12:30–13:15." },
+    { "label": "Toiletten", "text": "Im Great Court (Erdgeschoss), im Untergeschoss und im Obergeschoss; im Plan markiert." },
+    { "label": "Schlangen/Tipp", "text": "Route: 10:00 Room 4 (Rosette), dann durch den Westflügel zu Room 18 (Parthenon), ab 11:00 durch die assyrischen Säle 6–10 zurück, über die West Stairs hoch zu den Mumien (62–63) und weiter zu Room 40/41. Letzter Programmpunkt bis 12:30, damit der Zeitplan zum Flughafen hält." },
+    { "label": "Fotos", "text": "Fotografieren ohne Blitz in den Dauerausstellungen erlaubt; in Sonderausstellungen meist nicht." }
+  ],
+  "quiz": [
+    { "q": "In wie vielen Schriften ist der Text auf dem Stein von Rosette geschrieben?", "options": ["Zwei", "Drei", "Fünf"], "answer": 1, "explain": "Drei: Hieroglyphen, Demotisch und Altgriechisch – das Griechische war der Schlüssel zur Entzifferung." },
+    { "q": "Wer entzifferte 1822 die Hieroglyphen?", "options": ["Howard Carter", "Jean-François Champollion", "Napoleon Bonaparte"], "answer": 1, "explain": "Der Franzose Champollion. Carter entdeckte 1922 das Grab Tutanchamuns." },
+    { "q": "Woraus sind die Lewis-Schachfiguren hauptsächlich geschnitzt?", "options": ["Elfenbein vom Elefanten", "Walross-Elfenbein", "Marmor"], "answer": 1, "explain": "Aus Walross-Elfenbein (einige aus Walzähnen), im 12. Jahrhundert – vermutlich in Norwegen." },
+    { "q": "Wie viele Glasscheiben hat das Dach des Great Court?", "options": ["312", "3.312", "33.120"], "answer": 1, "explain": "3.312 – und jede ist anders geformt, weil das Dach den runden Reading Room mit dem rechteckigen Hof verbindet." }
+  ],
+  "funFacts": [
+    "Der Stein von Rosette ist das meistbesuchte Einzelobjekt des Museums – deshalb lohnt es sich, gleich um 10 Uhr dort zu sein.",
+    "Im Reading Room arbeiteten neben Karl Marx auch Mahatma Gandhi und Bram Stoker.",
+    "Das Schiff von Sutton Hoo selbst war längst vergangen – die Ausgräber fanden 1939 nur noch die Abdrücke der Planken und die eisernen Nieten im Sand.",
+    "Das Museum wurde 1753 gegründet und war von Anfang an für alle „studious and curious persons“ kostenlos – lange vor den meisten Museen Europas."
+  ],
+  "sources": [
+    { "title": "British Museum – Visit (Öffnungszeiten, Tickets)", "url": "https://www.britishmuseum.org/visit" },
+    { "title": "British Museum – Late opening on Fridays (keine Spätöffnung Karfreitag 26.03.2027)", "url": "https://www.britishmuseum.org/visit/late-opening-on-fridays" },
+    { "title": "British Museum – Museumsplan (PDF, Stand 03/2026, inkl. Raumöffnungszeiten 11–15 Uhr)", "url": "https://www.britishmuseum.org/sites/default/files/2026-05/British_Museum_map.pdf" },
+    { "title": "Wikipedia – Rosetta Stone", "url": "https://en.wikipedia.org/wiki/Rosetta_Stone" },
+    { "title": "Wikipedia – Sutton Hoo", "url": "https://en.wikipedia.org/wiki/Sutton_Hoo" },
+    { "title": "Wikipedia – Lewis chessmen", "url": "https://en.wikipedia.org/wiki/Lewis_chessmen" },
+    { "title": "Wikipedia – Great Court (British Museum)", "url": "https://en.wikipedia.org/wiki/Queen_Elizabeth_II_Great_Court" }
+  ],
+  "checked": "2026-11-29"
+}

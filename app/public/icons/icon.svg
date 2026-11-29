@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1D2B4F"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round">
+    <path d="M226 400V190l30-50 30 50v210"/>
+    <path d="M226 230h60M226 300h60"/>
+    <circle cx="256" cy="265" r="22"/>
+  </g>
+  <path d="M120 400h272" stroke="#B8322A" stroke-width="18" stroke-linecap="round"/>
+  <text x="256" y="462" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">2027</text>
+</svg>

@@ -1,0 +1,434 @@
+{
+  "southbank": {
+    "file": "southbank.jpg",
+    "title": "London - South Bank - Jubilee Walkway - View WSW along Royal Festival Hall towards Hungerford Bridge & Golden Jubilee Bridges.jpg",
+    "author": "Txllxt TxllxT",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_-_South_Bank_-_Jubilee_Walkway_-_View_WSW_along_Royal_Festival_Hall_towards_Hungerford_Bridge_%26_Golden_Jubilee_Bridges.jpg",
+    "alt": "Büchermarkt unter der Waterloo Bridge an der South Bank"
+  },
+  "belfast-guns": {
+    "file": "belfast-guns.jpg",
+    "title": "HMS Belfast Guns - geograph.org.uk - 2087301.jpg",
+    "author": "Colin Smith",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HMS_Belfast_Guns_-_geograph.org.uk_-_2087301.jpg",
+    "alt": "Geschütze der HMS Belfast"
+  },
+  "westminster": {
+    "file": "westminster.jpg",
+    "title": "Palace of Westminster, London - Feb 2007.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
+    "alt": "Houses of Parliament mit Big Ben (Elizabeth Tower) an der Themse"
+  },
+  "buckingham": {
+    "file": "buckingham.jpg",
+    "title": "Palacio de Buckingham, Londres, Inglaterra, 2014-08-11, DD 192.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_Buckingham,_Londres,_Inglaterra,_2014-08-11,_DD_192.JPG",
+    "alt": "Buckingham Palace mit dem Victoria Memorial davor"
+  },
+  "stjames": {
+    "file": "stjames.jpg",
+    "title": "St James's Park Lake – East from the Blue Bridge - 2012-10-06.jpg",
+    "author": "Colin",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_James%27s_Park_Lake_%E2%80%93_East_from_the_Blue_Bridge_-_2012-10-06.jpg",
+    "alt": "Blick über den See im St James's Park von der Blue Bridge"
+  },
+  "horseguards": {
+    "file": "horseguards.jpg",
+    "title": "Mounted Household Cavalry at the House Guards.jpg",
+    "author": "Ozeye",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mounted_Household_Cavalry_at_the_House_Guards.jpg",
+    "alt": "Berittene Wache der Household Cavalry an der Horse Guards"
+  },
+  "trafalgar": {
+    "file": "trafalgar.jpg",
+    "title": "Plaza de Trafalgar, Londres, Inglaterra, 2022-11-24, DD 04-06 HDR.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Trafalgar,_Londres,_Inglaterra,_2022-11-24,_DD_04-06_HDR.jpg",
+    "alt": "Trafalgar Square mit Nelson's Column"
+  },
+  "coventgarden": {
+    "file": "coventgarden.jpg",
+    "title": "London, Covent Garden -- 2016 -- 4879.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London,_Covent_Garden_--_2016_--_4879.jpg",
+    "alt": "Glasdach der Markthalle in Covent Garden"
+  },
+  "chinatown": {
+    "file": "chinatown.jpg",
+    "title": "London - Chinatown - Gerrard Street.jpg",
+    "author": "Txllxt TxllxT",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_-_Chinatown_-_Gerrard_Street.jpg",
+    "alt": "Gerrard Street in Chinatown mit roten Laternen"
+  },
+  "nhm": {
+    "file": "nhm.jpg",
+    "title": "Natural History Museum London South Facade 2020 01.jpg",
+    "author": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_South_Facade_2020_01.jpg",
+    "alt": "Fassade des Natural History Museum in South Kensington"
+  },
+  "science": {
+    "file": "science.jpg",
+    "title": "Science Museum, Exhibition Road (cropped).jpg",
+    "author": "Shadowssettle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Science_Museum,_Exhibition_Road_(cropped).jpg",
+    "alt": "Eingang des Science Museum an der Exhibition Road"
+  },
+  "tower": {
+    "file": "tower.jpg",
+    "title": "Tower of London viewed from the River Thames.jpg",
+    "author": "Bob Collowan",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg",
+    "alt": "Tower of London von der Themse aus gesehen"
+  },
+  "towerbridge": {
+    "file": "towerbridge.jpg",
+    "title": "Tower Bridge London Feb 2006.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Feb_2006.jpg",
+    "alt": "Tower Bridge über der Themse"
+  },
+  "belfast": {
+    "file": "belfast.jpg",
+    "title": "London, HMS Belfast -- 2016 -- 4797.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London,_HMS_Belfast_--_2016_--_4797.jpg",
+    "alt": "Kriegsschiff HMS Belfast auf der Themse"
+  },
+  "raf": {
+    "file": "raf.jpg",
+    "title": "General view, Hangar 2, RAF Museum, Hendon. (49360781238).jpg",
+    "author": "Roland Turner from Birmingham, Great Britain",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:General_view,_Hangar_2,_RAF_Museum,_Hendon._(49360781238).jpg",
+    "alt": "Ausstellungshalle mit frühen Flugzeugen im RAF Museum Hendon"
+  },
+  "camden": {
+    "file": "camden.jpg",
+    "title": "Camden Lock Market - geograph.org.uk - 8002346.jpg",
+    "author": "Mr Ignavy",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camden_Lock_Market_-_geograph.org.uk_-_8002346.jpg",
+    "alt": "Camden Lock Market"
+  },
+  "iwm": {
+    "file": "iwm.jpg",
+    "title": "Imperial War Museum, London - north view.jpg",
+    "author": "DeFacto",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Imperial_War_Museum,_London_-_north_view.jpg",
+    "alt": "Gebäude des Imperial War Museum mit den großen Schiffsgeschützen"
+  },
+  "londoneye": {
+    "file": "londoneye.jpg",
+    "title": "London Eye Twilight April 2006.jpg",
+    "author": "User:Diliff",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Eye_Twilight_April_2006.jpg",
+    "alt": "London Eye in der Abenddämmerung"
+  },
+  "millennium": {
+    "file": "millennium.jpg",
+    "title": "St Pauls Cathedral and Millennium Bridge.jpg",
+    "author": "Alexandre Buisse (Nattfodd)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Pauls_Cathedral_and_Millennium_Bridge.jpg",
+    "alt": "Millennium Bridge mit der St Paul's Cathedral im Hintergrund"
+  },
+  "britishmuseum": {
+    "file": "britishmuseum.jpg",
+    "title": "British Museum Great Court, London, UK - Diliff.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:British_Museum_Great_Court,_London,_UK_-_Diliff.jpg",
+    "alt": "Great Court des British Museum mit Glasdach"
+  },
+  "churchill": {
+    "file": "churchill.jpg",
+    "title": "Cabinet war rooms.jpg",
+    "author": "en:User:Jdhowens90",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cabinet_war_rooms.jpg",
+    "alt": "Eingang der Churchill War Rooms in Whitehall"
+  },
+  "ltm": {
+    "file": "ltm.jpg",
+    "title": "London Transport Museum (42206944281).jpg",
+    "author": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Transport_Museum_(42206944281).jpg",
+    "alt": "Eingangsgebäude des London Transport Museum in Covent Garden"
+  },
+  "greenwich": {
+    "file": "greenwich.jpg",
+    "title": "London, Greenwich, Royal Greenwich Observatory -- 2016 -- 4744.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London,_Greenwich,_Royal_Greenwich_Observatory_--_2016_--_4744.jpg",
+    "alt": "Royal Observatory in Greenwich"
+  },
+  "mailrail": {
+    "file": "mailrail.jpg",
+    "title": "Mail Rail at The Postal Museum 2023-05-14.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mail_Rail_at_The_Postal_Museum_2023-05-14.jpg",
+    "alt": "Kleiner Zug der Mail Rail im Postal Museum"
+  },
+  "nam": {
+    "file": "nam.jpg",
+    "title": "Entrance to the National Army Museum - geograph.org.uk - 4027760.jpg",
+    "author": "PAUL FARMER",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_National_Army_Museum_-_geograph.org.uk_-_4027760.jpg",
+    "alt": "Eingang des National Army Museum in Chelsea"
+  },
+  "skygarden": {
+    "file": "skygarden.jpg",
+    "title": "The Sky Garden.jpg",
+    "author": "Colin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Sky_Garden.jpg",
+    "alt": "Begrünte Aussichtsetage im Sky Garden"
+  },
+  "keys": {
+    "file": "keys.jpg",
+    "title": "Tower of London main entrance, 2009.jpg",
+    "author": "dynamosquito from France",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_of_London_main_entrance,_2009.jpg",
+    "alt": "Byward Tower, das Tor der Schlüsselzeremonie im Tower of London"
+  },
+  "paddington": {
+    "file": "paddington.jpg",
+    "title": "Paddington Station Roof over platforms 5 & 6 from bridge.jpg",
+    "author": "Shadowssettle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paddington_Station_Roof_over_platforms_5_%26_6_from_bridge.jpg",
+    "alt": "Historisches Gleisdach der Paddington Station"
+  },
+  "gatwick": {
+    "file": "gatwick.jpg",
+    "title": "Gatwick Airport stn platform 2 look south.jpg",
+    "author": "Sunil060902",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gatwick_Airport_stn_platform_2_look_south.jpg",
+    "alt": "Bahnsteig am Bahnhof Gatwick Airport"
+  },
+  "thames": {
+    "file": "thames.jpg",
+    "title": "London Thames Sunset panorama - Feb 2008.jpg",
+    "author": "Diliff",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Thames_Sunset_panorama_-_Feb_2008.jpg",
+    "alt": "Panorama der Themse in London bei Sonnenuntergang"
+  },
+  "uberboat": {
+    "file": "uberboat.jpg",
+    "title": "Uber Boat by Thames Clippers Earth Clipper at Greenwich, 27 August 2023.jpg",
+    "author": "Stanley Hapgood",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Uber_Boat_by_Thames_Clippers_Earth_Clipper_at_Greenwich,_27_August_2023.jpg",
+    "alt": "Uber Boat (Thames Clipper) in Greenwich"
+  },
+  "nhm-whale": {
+    "file": "nhm-whale.jpg",
+    "title": "Hope, Hintze Hall, Natural History Museum, London - 1.jpg",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hope,_Hintze_Hall,_Natural_History_Museum,_London_-_1.jpg",
+    "alt": "Blauwal-Skelett Hope in der Hintze Hall"
+  },
+  "nhm-dino": {
+    "file": "nhm-dino.jpg",
+    "title": "Natural History Museum, London, Dinosaur Gallery - closeup.jpg",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum,_London,_Dinosaur_Gallery_-_closeup.jpg",
+    "alt": "Raubsaurier-Kopf in der Dinosaurier-Galerie des Natural History Museum"
+  },
+  "nhm-earth": {
+    "file": "nhm-earth.jpg",
+    "title": "Natural History Museum Earth Hall.jpg",
+    "author": "Antti Yrjönen",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_Earth_Hall.jpg",
+    "alt": "Rolltreppe durch die Erdkugel in der Earth Hall"
+  },
+  "science-apollo": {
+    "file": "science-apollo.jpg",
+    "title": "Apollo 10 Command Module (Science Museum - London).jpg",
+    "author": "HalleyStarbun",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apollo_10_Command_Module_(Science_Museum_-_London).jpg",
+    "alt": "Kommandokapsel von Apollo 10 im Science Museum"
+  },
+  "science-steam": {
+    "file": "science-steam.jpg",
+    "title": "Stephenson's Rocket Science Museum 2017-02-27.jpg",
+    "author": "Les Chatfield",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stephenson%27s_Rocket_Science_Museum_2017-02-27.jpg",
+    "alt": "Stephensons Lokomotive Rocket im Science Museum"
+  },
+  "science-energy": {
+    "file": "science-energy.jpg",
+    "title": "London - Exhibition Road - The Science Museum 1919-28 by Sir Richard Allison - 'Energy Hall' I.jpg",
+    "author": "Txllxt TxllxT",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_-_Exhibition_Road_-_The_Science_Museum_1919-28_by_Sir_Richard_Allison_-_%27Energy_Hall%27_I.jpg",
+    "alt": "Energy Hall mit Dampfmaschinen im Science Museum"
+  },
+  "tower-crown": {
+    "file": "tower-crown.jpg",
+    "title": "Imperial State Crown (SO'24).jpg",
+    "author": "Roger Harris/House of Lords",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Imperial_State_Crown_(SO%2724).jpg",
+    "alt": "Die Imperial State Crown bei der Parlamentseröffnung 2024"
+  },
+  "tower-whitetower": {
+    "file": "tower-whitetower.jpg",
+    "title": "London, Tower of London, White Tower -- 2016 -- 4678.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_White_Tower_--_2016_--_4678.jpg",
+    "alt": "Der White Tower im Tower of London"
+  },
+  "tower-armour": {
+    "file": "tower-armour.jpg",
+    "title": "Maximilian Armour in the White Tower, Tower of London (02).jpg",
+    "author": "Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maximilian_Armour_in_the_White_Tower,_Tower_of_London_(02).jpg",
+    "alt": "Prunkrüstung im White Tower"
+  },
+  "tower-raven": {
+    "file": "tower-raven.jpg",
+    "title": "Jubilee and Munin, Ravens, Tower of London 2016-04-30.jpg",
+    "author": "Colin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jubilee_and_Munin,_Ravens,_Tower_of_London_2016-04-30.jpg",
+    "alt": "Die Raben Jubilee und Munin im Tower of London"
+  },
+  "tower-beefeater": {
+    "file": "tower-beefeater.jpg",
+    "title": "Yeoman Warder.jpg",
+    "author": "Can Pac Swire",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yeoman_Warder.jpg",
+    "alt": "Yeoman Warder (Beefeater) in Uniform"
+  },
+  "belfast-engine": {
+    "file": "belfast-engine.jpg",
+    "title": "HMS Belfast - Engine room - Starboard engine.jpg",
+    "author": "Rémi Kaupp",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HMS_Belfast_-_Engine_room_-_Starboard_engine.jpg",
+    "alt": "Maschinenraum der HMS Belfast"
+  },
+  "raf-spitfire": {
+    "file": "raf-spitfire.jpg",
+    "title": "London RAF Museum Hendon Supermarine Spitfire I 02.jpg",
+    "author": "Ad Meskens",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_RAF_Museum_Hendon_Supermarine_Spitfire_I_02.jpg",
+    "alt": "Supermarine Spitfire im RAF Museum"
+  },
+  "raf-lancaster": {
+    "file": "raf-lancaster.jpg",
+    "title": "London RAF Museum Hendon Avro Lancaster B 1 R5868 PO-S 01.jpg",
+    "author": "Ad Meskens",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_RAF_Museum_Hendon_Avro_Lancaster_B_1_R5868_PO-S_01.jpg",
+    "alt": "Bomber Avro Lancaster im RAF Museum"
+  },
+  "raf-vulcan": {
+    "file": "raf-vulcan.jpg",
+    "title": "London RAF Museum Hendon Avro Vulcan B2 01.jpg",
+    "author": "Ad Meskens",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_RAF_Museum_Hendon_Avro_Vulcan_B2_01.jpg",
+    "alt": "Avro Vulcan Bomber im RAF Museum"
+  },
+  "iwm-atrium": {
+    "file": "iwm-atrium.jpg",
+    "title": "Imperial War Museum 2014 New Atrium 01.jpg",
+    "author": "Zorbedit",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Imperial_War_Museum_2014_New_Atrium_01.jpg",
+    "alt": "Atrium des Imperial War Museum mit aufgehängten Flugzeugen"
+  },
+  "iwm-v2": {
+    "file": "iwm-v2.jpg",
+    "title": "V1 + V2 (Imperial War Museum).jpg",
+    "author": "TomboCZ",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:V1_%2B_V2_(Imperial_War_Museum).jpg",
+    "alt": "V-1 und V-2 Rakete im Atrium des Imperial War Museum"
+  },
+  "bm-rosetta": {
+    "file": "bm-rosetta.jpg",
+    "title": "Rosetta Stone - British Museum (2931856207).jpg",
+    "author": "Cristian Bortes from Cluj-Napoca, Romania",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone_-_British_Museum_(2931856207).jpg",
+    "alt": "Nahaufnahme der Inschrift auf dem Stein von Rosetta"
+  },
+  "bm-mummy": {
+    "file": "bm-mummy.jpg",
+    "title": "Mummy of an adolescent boy, British Museum.jpg",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mummy_of_an_adolescent_boy,_British_Museum.jpg",
+    "alt": "Ägyptische Mumie eines Jungen im British Museum"
+  },
+  "bm-lamassu": {
+    "file": "bm-lamassu.jpg",
+    "title": "Lamassu from the Throne Room, North-West Palace at Nimrud, British Museum.jpg",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamassu_from_the_Throne_Room,_North-West_Palace_at_Nimrud,_British_Museum.jpg",
+    "alt": "Assyrischer Lamassu (geflügelter Stier mit Menschenkopf) aus Nimrud"
+  },
+  "bm-parthenon": {
+    "file": "bm-parthenon.jpg",
+    "title": "The Parthenon Marbles - British Museum - Joy of Museums.jpg",
+    "author": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_Marbles_-_British_Museum_-_Joy_of_Museums.jpg",
+    "alt": "Parthenon-Skulpturen im British Museum"
+  },
+  "towerbridge-engine": {
+    "file": "towerbridge-engine.jpg",
+    "title": "Tower Bridge Engine Room - 53921217971.jpg",
+    "author": "www.mgaylard.co.uk and thanks for looking",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_Engine_Room_-_53921217971.jpg",
+    "alt": "Viktorianische Dampfmaschinen im Maschinenraum der Tower Bridge"
+  },
+  "camden-lock": {
+    "file": "camden-lock.jpg",
+    "title": "Camden Lock.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camden_Lock.jpg",
+    "alt": "Schleuse Camden Lock am Regent's Canal"
+  }
+}

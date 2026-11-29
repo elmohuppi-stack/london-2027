@@ -1,0 +1,28 @@
+{
+  "name": "london-2027",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "encrypt": "node ../scripts/encrypt.mjs",
+    "typecheck": "tsc --noEmit",
+    "build:server": "vite build",
+    "build:offline": "vite build --mode offline",
+    "build": "node ../scripts/encrypt.mjs && ../scripts/small-images.sh && tsc --noEmit && vite build --mode offline && vite build && node ../scripts/package.mjs",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@vitejs/plugin-legacy": "^6.1.1",
+    "terser": "^5.51.4",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vite-plugin-singlefile": "^2.3.4",
+    "workbox-window": "^7.4.1"
+  }
+}

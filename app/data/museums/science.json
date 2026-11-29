@@ -1,0 +1,104 @@
+{
+  "id": "science",
+  "name": "Science Museum",
+  "tagline": "Dampfmaschinen, Apollo-Kapsel und 21 Flugzeuge unter einem Dach",
+  "day": "2027-03-22",
+  "plannedTime": "14:00–17:30",
+  "address": "Exhibition Road, London SW7 2DD",
+  "lat": 51.4978,
+  "lng": -0.1745,
+  "station": "South Kensington (Circle, District, Piccadilly) – ca. 5 Min. durch den Fußgängertunnel; vom NHM nur über die Straße (Exhibition Road)",
+  "hours": "täglich 10:00–18:00, letzter Einlass 17:15; Galerien schließen ab 17:30 (geschlossen 24.–26.12.)",
+  "price": "Eintritt frei (kostenloses Ticket vorab buchen); kostenpflichtig: Wonderlab, Power Up, IMAX, Smithsonian Starstruck",
+  "priceFamily": "£0 für das Museum. Wonderlab: Tagesticket ab £13,50 pro Person (Preis variiert je Zeitfenster, online und frühzeitig günstiger). Alle fünf: ab ca. £67,50. Der Familienrabatt (£3 pro Ticket) gilt nur für 3–5 Personen mit höchstens 2 Erwachsenen – mit dem 18-Jährigen als Erwachsenem evtl. nicht (prüfen). Variante: nur der 10-Jährige mit einem Elternteil ab ca. £27.",
+  "booking": { "text": "Kostenloses Ticket mit Zeitfenster (z. B. 14:00) vorab buchen – ohne Ticket ist Einlass nicht garantiert. Wonderlab gleich mitbuchen, falls gewünscht.", "url": "https://tickets.sciencemuseum.org.uk/" },
+  "website": "https://www.sciencemuseum.org.uk/",
+  "floorplanUrl": "https://www.sciencemuseum.org.uk/map",
+  "duration": "3,5 Std. eingeplant; Must-See-Route ca. 90 Min., plus Wonderlab (ca. 1 Std.) oder weitere Galerien",
+  "intro": "Das Science Museum ist das Technikmuseum schlechthin: von James Watts Dampfmaschinen über die Apollo-10-Kapsel bis zum Jumbo-Jet-Querschnitt. Im Herbst 2025 ist die neue Galerie „Space“ eröffnet, die alte „Exploring Space“ gibt es nicht mehr. Die Flight-Galerie im 3. Stock ist geöffnet und hat 21 echte Flugzeuge. Achtung: Teile von „Making the Modern World“ sind seit 30.06.2026 wegen Umbau geschlossen.",
+  "mustSee": [
+    {
+      "title": "Energy Hall · Dampfmaschinen",
+      "where": "Level 0, direkt hinter dem Eingang Exhibition Road",
+      "minutes": 15,
+      "interest": "technik",
+      "text": "Die Halle der Industriellen Revolution: die älteste erhaltene, unveränderte atmosphärische Dampfmaschine, Rotationsmaschinen von James Watt, Hochdruckmaschinen nach Richard Trevithick, die riesige Burnley-Mühlenmaschine und eine Dampfturbine von Charles Parsons. Gleich daneben in „James Watt and Our World“: Watts Dachwerkstatt mit 8.430 Objekten, so belassen wie bei seinem Tod 1819."
+    },
+    {
+      "title": "Making the Modern World",
+      "where": "Level 0, Mitte des Gebäudes",
+      "minutes": 20,
+      "interest": "technik",
+      "text": "250 Jahre Technik in einer Halle: die Lokomotive „Puffing Billy“ (1813/14, eine der ältesten erhaltenen Dampfloks der Welt), ein Teil von Charles Babbages Difference Engine No. 1, das DNA-Modell von Crick und Watson, ein Apple-1-Computer und Penicillin aus Flemings Labor. Wegen Umbau (neue Galerie „Ages of Invention“, Eröffnung 2028) sind Teile geschlossen – welche Objekte im März 2027 zu sehen sind, prüfen."
+    },
+    {
+      "title": "Space · Apollo 10 und Soyuz",
+      "where": "Level 0, West Hall ganz hinten (Korridor bei Lifts/Stairs C, neben IMAX-Kasse und Space Café)",
+      "minutes": 20,
+      "interest": "technik",
+      "text": "Weltweit einmalig: die Kommandokapsel von Apollo 10, die im Mai 1969 als Generalprobe für die Mondlandung den Mond umkreiste, steht neben einer Soyuz-Landekapsel, die 2015 zur ISS flog. Außerdem Neil Armstrongs Apollo-11-Funk-Headset, Helen Sharmans Sokol-Raumanzug (erste Britin im All), Mondgestein von Apollo 15, ein Körnchen vom Asteroiden Ryugu und das RL10-Raketentriebwerk."
+    },
+    {
+      "title": "Information Age und Mathematics",
+      "where": "Level 2 (beide Galerien nebeneinander)",
+      "minutes": 15,
+      "interest": "technik",
+      "text": "Information Age zeigt Kommunikationstechnik von 1858 bis heute: Bairds Fernsehempfänger von 1926, ein Telstar-Nachbau, der Supercomputer CDC 6600, ein vergoldeter BBC Micro und der ARM1-Chip von 1985 – Urahn der Prozessoren in fast jedem Smartphone. Nebenan in der von Zaha Hadid gestalteten Mathematics Gallery hängt ein Handley-Page-Flugzeug von 1929 in einem Raum, der wie Luftströmungen geformt ist."
+    },
+    {
+      "title": "Flight",
+      "where": "Level 3",
+      "minutes": 20,
+      "interest": "technik",
+      "text": "21 Flugzeuge und 74 Flugmotoren, viele frei schwebend, mit Laufstegen auf Höhe der Maschinen. Stars: die Vickers Vimy, mit der Alcock und Brown 1919 erstmals nonstop den Atlantik überquerten, Amy Johnsons Gipsy Moth „Jason“ (1930 allein nach Australien), der Schneider-Trophy-Renner Supermarine S6B, die Hawker P1127 (Vorläufer des Harrier-Senkrechtstarters) und eine komplette Scheibe aus einem Boeing-747-Rumpf."
+    }
+  ],
+  "moreTime": [
+    { "title": "Wonderlab", "where": "Level 3, neben Flight", "interest": "technik", "text": "50 Mitmach-Stationen in sieben Zonen (Mathe, Elektrizität, Kräfte, Weltraum, Licht, Materie, Klang): Blitze an der Tesla-Spule, Riesenrutschen zum Thema Reibung, Live-Experimente an der Chemistry Bar und Shows im Showspace. Konzipiert für 7–14 Jahre, kostenpflichtig (ab £13,50 p. P.), täglich 10:00–17:40." },
+    { "title": "Medicine: The Wellcome Galleries", "where": "Level 1", "interest": "geschichte", "text": "Laut Museum die bedeutendste medizinhistorische Sammlung der Welt – von Amputationssägen bis zu Prothesen; manches ist drastisch, daher eher für die Älteren." },
+    { "title": "Engineers und Technicians", "where": "Lage siehe Museumsplan (prüfen)", "interest": "technik", "text": "Engineers stellt Ingenieurinnen und Ingenieure und ihre Erfindungen vor; Technicians ist interaktiv: Filmeffekte wie am Set erzeugen oder Blutproben wie im Labor analysieren." },
+    { "title": "Becoming America: How Science Shaped a Nation", "where": "Special Exhibition Gallery 2", "interest": "geschichte", "text": "Sonderausstellung (kostenlos, aber mit Ticket) über Wissenschaft und Technik in der Geschichte der USA – läuft bis 25.04.2027, also während unseres Besuchs." },
+    { "title": "Power Up", "where": "Level 0/-1", "interest": "technik", "text": "Über 50 Jahre Videospiele und Konsolen zum Selberspielen, von Mario bis Minecraft. Kostenpflichtig, mit Zeitfenster, online günstiger." },
+    { "title": "IMAX: The Ronson Theatre", "where": "Level 0/-1", "interest": "technik", "text": "Eine der größten Kinoleinwände Großbritanniens mit 3D-Dokus über Weltall und Natur; kostenpflichtig, Programm vorab prüfen." },
+    { "title": "Science City 1550–1800", "where": "Level 2", "interest": "geschichte", "text": "Wie London zur Wissenschaftsmetropole wurde: Instrumente aus der Zeit von Newton und der Royal Society; dazu das Clockmakers' Museum." }
+  ],
+  "ages": {
+    "10": "Wonderlab ist genau für sein Alter gemacht (Riesenrutsche, Tesla-Blitze, Shows). Im Museum selbst: die Apollo-Kapsel und die Flugzeuge in Flight. Lucky-Jim-Familienpfad in Flight: Alcocks Stoffkatze ist dort versteckt.",
+    "15": "Space (Apollo vs. Soyuz direkt vergleichen) und Flight. Power Up für Gamer – Retro-Konsolen ausprobieren.",
+    "18": "Energy Hall und Watts Werkstatt (Industrielle Revolution), Information Age (vom Telegrafen zum ARM-Chip) und die Mathematics Gallery von Zaha Hadid."
+  },
+  "practical": [
+    { "label": "Eingänge", "text": "Haupteingang Exhibition Road (SW7 2DD); Gruppen haben einen eigenen Eingang. Innerhalb des gebuchten Zeitfensters ankommen. Vom NHM-Ausgang East Entrance sind es nur ca. 2 Min." },
+    { "label": "Garderobe", "text": "Laut Museumsplan gibt es Schließfächer (Lockers); Lage und Preis vor Ort am Info Desk (Level 0) erfragen (prüfen). Keine großen Koffer mitbringen." },
+    { "label": "Essen", "text": "Energy Café (Level 0, neben Energy Hall), Space Café (Level 0, neben Space), Gallery Café (Level 2, bei Science City), Shake Bar (Level 3, gegenüber Wonderlab). Picknickplätze: Level -1 (Terrasse mit Automaten), Level 2 und Level 3 – werden mit Schulklassen geteilt." },
+    { "label": "Toiletten", "text": "Auf allen Ebenen, auch All-Gender- und barrierefreie Toiletten; Lage im Museumsplan." },
+    { "label": "Schlangen/Tipp", "text": "Letzter Einlass 17:15, ab 17:30 schließen die Galerien – deshalb oben (Flight/Wonderlab, Level 3) nicht zu spät anfangen. Wer Wonderlab macht: Zeitfenster 14:30 oder 15:00 buchen und die anderen Galerien danach bzw. parallel ansehen. Interaktive Guides gibt es an den Kassen in Energy Hall/IMAX (Level 0)." },
+    { "label": "Fotos", "text": "Fotografieren für private Zwecke erlaubt; kostenloses WLAN im ganzen Haus." }
+  ],
+  "quiz": [
+    { "q": "Wann flog Apollo 10 zum Mond?", "options": ["Dezember 1968", "Mai 1969", "Juli 1969"], "answer": 1, "explain": "Im Mai 1969 – zwei Monate vor Apollo 11 als komplette Generalprobe, nur ohne Landung." },
+    { "q": "Wie viele Objekte lagen in James Watts Werkstatt, als er 1819 starb?", "options": ["843", "8.430", "84.300"], "answer": 1, "explain": "8.430 Objekte – die Werkstatt wurde wie eine Zeitkapsel unverändert erhalten." },
+    { "q": "Wer flog 1919 als Erster nonstop über den Atlantik?", "options": ["Charles Lindbergh", "Alcock und Brown", "Amelia Earhart"], "answer": 1, "explain": "John Alcock und Arthur Brown in der Vickers Vimy – acht Jahre vor Lindbergh, der allerdings als Erster allein flog." },
+    { "q": "Welcher Chip aus der Information-Age-Galerie gilt als Urahn der meisten Smartphone-Prozessoren?", "options": ["Intel 4004", "ARM1", "Zilog Z80"], "answer": 1, "explain": "Der ARM1 wurde 1985 in Cambridge entwickelt; ARM-Architekturen stecken heute in fast jedem Handy." }
+  ],
+  "funFacts": [
+    "Laut Museum ist Space weltweit der erste Ort, an dem eine Apollo-Kapsel, die vom Mond zurückkam, neben einer Soyuz-Kapsel steht.",
+    "Die Apollo-10-Crew hält bis heute den Rekord für die höchste Geschwindigkeit, mit der je Menschen gereist sind: knapp 40.000 km/h beim Rückflug zur Erde.",
+    "Die alte Galerie „Exploring Space“ lief fast 40 Jahre (1986–2025), bevor sie durch „Space“ ersetzt wurde.",
+    "In der Flight-Galerie hängt ein Querschnitt eines echten Boeing-747-Jumbojets – man kann hineinschauen wie in eine aufgeschnittene Torte."
+  ],
+  "sources": [
+    { "title": "Science Museum – Visit us (Zeiten, letzter Einlass, Schließungen)", "url": "https://www.sciencemuseum.org.uk/visit-us" },
+    { "title": "Science Museum – Museum map (PDF, Sept. 2026)", "url": "https://www.sciencemuseum.org.uk/sites/default/files/2026-09/Museum-Map-September-2026_0.pdf" },
+    { "title": "Science Museum – Space", "url": "https://www.sciencemuseum.org.uk/see-and-do/space" },
+    { "title": "Science Museum – Flight", "url": "https://www.sciencemuseum.org.uk/see-and-do/flight" },
+    { "title": "Science Museum – Energy Hall", "url": "https://www.sciencemuseum.org.uk/see-and-do/energy-hall" },
+    { "title": "Science Museum – Making the Modern World", "url": "https://www.sciencemuseum.org.uk/see-and-do/making-modern-world" },
+    { "title": "Science Museum – Information Age", "url": "https://www.sciencemuseum.org.uk/see-and-do/information-age" },
+    { "title": "Science Museum – Wonderlab (Preise)", "url": "https://www.sciencemuseum.org.uk/see-and-do/wonderlab" },
+    { "title": "Science Museum – Food and drink", "url": "https://www.sciencemuseum.org.uk/visit/food-and-drink" },
+    { "title": "Time Out – Review der neuen Space-Galerie (Sept. 2025)", "url": "https://www.timeout.com/london/news/whats-the-science-museums-brand-new-space-gallery-like-i-went-to-find-out-092225" },
+    { "title": "Time Out – Neue Galerie „Ages of Invention“ ab 2028", "url": "https://www.timeout.com/london/news/the-science-museum-is-opening-a-new-gallery-in-2028-all-about-iconic-inventions-111425" }
+  ],
+  "checked": "2026-11-29"
+}

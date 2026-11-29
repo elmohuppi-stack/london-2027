@@ -1,0 +1,204 @@
+{
+  "id": "belfast",
+  "name": "HMS Belfast",
+  "tagline": "Ein echter Kreuzer aus dem Zweiten Weltkrieg – neun Decks vom Kesselraum bis zur Brücke",
+  "day": "2027-03-23",
+  "plannedTime": "14:15–16:45",
+  "address": "The Queen’s Walk, London SE1 2JH",
+  "lat": 51.5066,
+  "lng": -0.0813,
+  "station": "London Bridge (Jubilee, Northern) – ca. 5–10 Min.; von der Tower Bridge ca. 10 Min. am Südufer entlang",
+  "hours": "täglich 10:00–18:00, letzter Einlass 17:00 (laut mehreren Quellen; IWM-Seite nennt teils 10:00–17:00 mit letztem Einlass 16:00 – vor Reise prüfen)",
+  "price": "Gültig 02.09.2026–31.03.2027: Erwachsene £26,80, Kinder 5–15 £13,40, 65+/Studierende £24,10, unter 5 frei (Standardpreis ohne Spende; mit freiwilliger Spende £29,50 / £14,75)",
+  "priceFamily": "£107,20 (3 × £26,80 Erwachsene inkl. 18-Jährigem + 2 × £13,40 Kinder 15 und 10); mit Spende £118. Kein Familienticket",
+  "booking": {
+    "text": "Online vorab mit Zeitfenster buchen (beim Kauf den Standardpreis ohne Spende wählen).",
+    "url": "https://www.iwm.org.uk/visits/hms-belfast/booking"
+  },
+  "website": "https://www.iwm.org.uk/visits/hms-belfast",
+  "floorplanUrl": "https://www.iwm.org.uk/visits/hms-belfast (Deckplan gibt es beim Einlass bzw. auf der IWM-Seite – prüfen)",
+  "duration": "2,5 Std. eingeplant (IWM empfiehlt mindestens 3 Std.)",
+  "intro": "HMS Belfast ist ein Leichter Kreuzer der Royal Navy, vom Stapel gelaufen 1938, und das letzte erhaltene Schiff ihres Typs – eines der bedeutendsten erhaltenen Royal-Navy-Kriegsschiffe aus dem Zweiten Weltkrieg. Sie half 1943 die Scharnhorst zu versenken und beschoss am D-Day die Strände der Normandie. Heute kann man auf neun Decks herumklettern – vom Kesselraum bis zur Kommandobrücke – und sehen, wie rund 950 Mann auf engstem Raum lebten.",
+  "mustSee": [
+    {
+      "title": "Quarterdeck & Main Deck: Leben an Bord",
+      "where": "Einstieg über die Gangway aufs Quarterdeck, dann Main Deck",
+      "minutes": 15,
+      "interest": "militaer",
+      "text": "Mannschaftsmessen mit Hängematten, Bäckerei, Krankenstation mit OP, Kombüse. Für jede Mahlzeit von 950 Mann musste hier gebacken und gekocht werden – auch bei Sturm im Nordmeer."
+    },
+    {
+      "title": "Kessel- und Maschinenräume",
+      "where": "tief unten, über steile Leitern (Engine & Boiler Rooms)",
+      "minutes": 20,
+      "interest": "technik",
+      "text": "Vier Wellen, Dampfturbinen mit 80.000 PS (shp) – genug für 32 Knoten (ca. 59 km/h) bei über 11.000 Tonnen. Man steht zwischen Rohren, Ventilen und Turbinen. 1939 brach eine Magnetmine den Kiel, die Reparatur dauerte fast drei Jahre."
+    },
+    {
+      "title": "6-Zoll-Geschützturm: D-Day Experience",
+      "where": "einer der vier Drillingstürme (Beschilderung folgen)",
+      "minutes": 15,
+      "interest": "militaer",
+      "text": "Belfast hatte 12 Geschütze vom Kaliber 6 Zoll (152 mm) in vier Drillingstürmen. Im Turm erlebt ihr mit Sound und Licht, wie die Mannschaft am 6. Juni 1944 die Granaten lud – Belfast war Führungsschiff einer Beschießungsgruppe vor den Stränden Gold und Juno."
+    },
+    {
+      "title": "Operations Room",
+      "where": "Aufbauten, unterhalb der Brücke",
+      "minutes": 10,
+      "interest": "technik",
+      "text": "Hier liefen Radar- und Funkmeldungen zusammen. In der Schlacht am Nordkap am 26. Dezember 1943 verfolgte Belfast die Scharnhorst per Radar außerhalb der Sichtweite, bis das Schlachtschiff Duke of York angreifen konnte."
+    },
+    {
+      "title": "Kompassbrücke & Admiralsbrücke",
+      "where": "ganz oben (Compass Platform/Bridge)",
+      "minutes": 15,
+      "interest": "militaer",
+      "text": "Im Kapitänsstuhl sitzen und durch die Sehschlitze auf Tower Bridge blicken. Bei rauer See stand hier die Brückenmannschaft im Freien – im Nordmeer bei Minusgraden."
+    },
+    {
+      "title": "Fo’c’sle mit Turm A und B",
+      "where": "Vorschiff (Bug)",
+      "minutes": 10,
+      "interest": "militaer",
+      "text": "Die vorderen Geschütze von Turm A und B sind auf die Raststätte London Gateway an der Autobahn M1 gerichtet – ca. 12 Meilen (19 km) entfernt und damit in Reichweite. Bester Fotoblick auf Tower Bridge."
+    }
+  ],
+  "moreTime": [
+    {
+      "title": "Pressure: The D-Day Decision",
+      "where": "an Bord (Ort prüfen), im Ticket enthalten bis 11.04.2027",
+      "interest": "geschichte",
+      "text": "Sonderausstellung über die Wetterentscheidung vor dem D-Day: Eisenhowers Meteorologen mussten das Zeitfenster für die Invasion vorhersagen."
+    },
+    {
+      "title": "Arktische Konvois",
+      "where": "verschiedene Decks (prüfen)",
+      "interest": "militaer",
+      "text": "Belfast schützte Geleitzüge in die Sowjetunion – Eis musste vom Deck gehackt werden, damit das Schiff nicht kopflastig wurde."
+    },
+    {
+      "title": "Funk- und Signalräume",
+      "where": "Aufbauten (Lage prüfen)",
+      "interest": "technik",
+      "text": "Morse, Fernschreiber und Signalflaggen – wie ein Kriegsschiff 1944 kommunizierte."
+    },
+    {
+      "title": "Korea und Kalter Krieg",
+      "where": "verschiedene Decks",
+      "interest": "geschichte",
+      "text": "1950–1952 feuerte Belfast im Koreakrieg über 8.000 Granaten und wurde nur einmal getroffen (29. Juli 1952). 1963 außer Dienst, seit 21. Oktober 1971 Museum."
+    },
+    {
+      "title": "Flakgeschütze auf dem Bootsdeck",
+      "where": "Boat Deck",
+      "interest": "militaer",
+      "text": "4-Zoll-Flugabwehrkanonen und Bofors – hier sieht man, wie wichtig Luftabwehr für Schiffe im Zweiten Weltkrieg geworden war."
+    }
+  ],
+  "ages": {
+    "10": "Klettern über Leitern, Hängematten in der Messe, Kapitänsstuhl auf der Brücke und der laute Geschützturm. An der Hand bleiben auf den steilen Leitern.",
+    "15": "Maschinenraum und Operations Room: wie Radar die Seeschlacht am Nordkap entschied. Frage zum Mitnehmen: Wie navigiert man ohne GPS?",
+    "18": "Die Scharnhorst-Jagd und der D-Day aus Sicht einer Schiffsbesatzung, dazu die Wetterentscheidung vor der Invasion (Sonderausstellung)."
+  },
+  "practical": [
+    {
+      "label": "Eingänge",
+      "text": "Über die Gangway am Queen’s Walk (Südufer zwischen London Bridge und Tower Bridge). Ticketkontrolle am Eingang."
+    },
+    {
+      "label": "Garderobe",
+      "text": "Keine bekannt – möglichst wenig Gepäck, beide Hände für die Leitern frei (prüfen)."
+    },
+    {
+      "label": "Essen",
+      "text": "Stokers’ Café an Bord (Sandwiches, Suppen, Kuchen, Heißgetränke; nur bargeldlos). Wasserspender an Bord, eigenes Picknick erlaubt."
+    },
+    {
+      "label": "Toiletten",
+      "text": "An Bord vorhanden, u. a. am Main Deck (Plan beachten)."
+    },
+    {
+      "label": "Steile Leitern",
+      "text": "Die meisten Decks erreicht man nur über steile Schiffsleitern – rückwärts hinuntergehen. Hosen statt Rock, feste Schuhe. Main Deck, Quarterdeck, Boat Deck und Café sind per Lift (ab der Quarterdeck-Gangway) erreichbar; Maschinenraum nicht für eingeschränkt Bewegliche."
+    },
+    {
+      "label": "Schlangen/Tipp",
+      "text": "Mit 2,5 Std. Zeit lieber zuerst nach unten (Maschinenräume), dann nach oben zur Brücke – so habt ihr das Wichtigste, falls es knapp wird. Letzten Einlass prüfen."
+    },
+    {
+      "label": "Fotos",
+      "text": "Erlaubt (ohne Blitz in dunklen Bereichen rücksichtsvoll)."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "An welchem Tag lief HMS Belfast 1938 vom Stapel?",
+      "options": [
+        "Am St Patrick’s Day (17. März)",
+        "An Weihnachten",
+        "Am Trafalgar Day"
+      ],
+      "answer": 0,
+      "explain": "Am 17. März 1938 in Belfast – passend zum irischen Nationalfeiertag. Museum wurde sie dann am Trafalgar Day 1971."
+    },
+    {
+      "q": "Worauf sind die vorderen Geschütze heute gerichtet?",
+      "options": [
+        "Auf den Buckingham Palace",
+        "Auf eine Autobahnraststätte an der M1",
+        "Auf Paris"
+      ],
+      "answer": 1,
+      "explain": "Auf London Gateway Services, ca. 12 Meilen entfernt."
+    },
+    {
+      "q": "Welches deutsche Schlachtschiff half Belfast 1943 zu versenken?",
+      "options": [
+        "Bismarck",
+        "Tirpitz",
+        "Scharnhorst"
+      ],
+      "answer": 2,
+      "explain": "Die Scharnhorst, in der Schlacht am Nordkap am 26.12.1943."
+    },
+    {
+      "q": "Wie viele 6-Zoll-Geschütze hatte Belfast?",
+      "options": [
+        "6",
+        "12",
+        "24"
+      ],
+      "answer": 1,
+      "explain": "12 Geschütze in vier Drillingstürmen."
+    }
+  ],
+  "funFacts": [
+    "Die vorderen 6-Zoll-Geschütze zielen auf die Raststätte London Gateway an der M1 – rund 12 Meilen entfernt.",
+    "Nur zwei Monate nach Kriegsbeginn brach eine Magnetmine 1939 den Kiel – Belfast war fast drei Jahre in Reparatur.",
+    "Im Koreakrieg feuerte Belfast über 8.000 Granaten ab.",
+    "Sie ist das letzte erhaltene Schiff ihres Typs – 1971 vor der Verschrottung gerettet."
+  ],
+  "sources": [
+    {
+      "title": "IWM – HMS Belfast (Cloudflare, nicht maschinell abrufbar)",
+      "url": "https://www.iwm.org.uk/visits/hms-belfast"
+    },
+    {
+      "title": "IWM – Buchung HMS Belfast",
+      "url": "https://www.iwm.org.uk/visits/hms-belfast/booking"
+    },
+    {
+      "title": "wander.london – HMS Belfast Tickets, Decks (Preise 09/2026–03/2027)",
+      "url": "https://wander.london/things-to-do/hms-belfast/"
+    },
+    {
+      "title": "Wikipedia – HMS Belfast",
+      "url": "https://en.wikipedia.org/wiki/HMS_Belfast"
+    },
+    {
+      "title": "IWM – 8 things you didn’t know about HMS Belfast and D-Day",
+      "url": "https://www.iwm.org.uk/history/8-things-you-didnt-know-about-hms-belfast-and-d-day"
+    }
+  ],
+  "checked": "2026-11-29"
+}

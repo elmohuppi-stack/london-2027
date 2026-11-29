@@ -1,0 +1,81 @@
+import './styles.css';
+import { icon } from './ui';
+import { todayView } from './views/today';
+import { dayView } from './views/day';
+import { museumsView, museumView, optionView } from './views/museums';
+import { mapView } from './views/map';
+import { infosView } from './views/infos';
+import { printView } from './views/print';
+import { OFFLINE_BUILD } from './assets';
+import { tryAutoUnlock } from './crypto';
+
+export interface ViewResult { html: string; title?: string; mount?: (root: HTMLElement) => void; bare?: boolean }
+export type View = (params: string[], query: Record<string, string>) => ViewResult;
+
+const ROUTES: Record<string, { view: View; nav: string }> = {
+  heute: { view: todayView, nav: 'heute' },
+  tag: { view: dayView, nav: 'tage' },
+  tage: { view: dayView, nav: 'tage' },
+  museen: { view: museumsView, nav: 'museen' },
+  museum: { view: museumView, nav: 'museen' },
+  option: { view: optionView, nav: 'museen' },
+  karte: { view: mapView, nav: 'karte' },
+  infos: { view: infosView, nav: 'infos' },
+  druck: { view: printView, nav: '' }
+};
+
+const NAV: [string, string, string, string][] = [
+  ['heute', '#/heute', 'sun', 'Heute'],
+  ['tage', '#/tage', 'calendar', 'Tage'],
+  ['museen', '#/museen', 'museum', 'Museen'],
+  ['karte', '#/karte', 'map', 'Karte'],
+  ['infos', '#/infos', 'info', 'Infos']
+];
+
+function parseHash(): { name: string; params: string[]; query: Record<string, string> } {
+  const raw = (location.hash || '#/heute').replace(/^#\/?/, '');
+  const [path, qs = ''] = raw.split('?');
+  const parts = path.split('/').filter(Boolean).map((p) => decodeURIComponent(p));
+  const query: Record<string, string> = {};
+  qs.split('&').filter(Boolean).forEach((kv) => {
+    const [k, v = ''] = kv.split('=');
+    query[decodeURIComponent(k)] = decodeURIComponent(v);
+  });
+  return { name: parts[0] || 'heute', params: parts.slice(1), query };
+}
+
+let lastSim = '';
+
+function render() {
+  const app = document.getElementById('app') as HTMLElement;
+  const { name, params, query } = parseHash();
+  if (query.sim) lastSim = query.sim;
+  if (name === 'heute' && !query.sim && lastSim) query.sim = lastSim;
+  const route = ROUTES[name] || ROUTES.heute;
+  let result: ViewResult;
+  try {
+    result = route.view(params, query);
+  } catch (e) {
+    result = { html: `<main class="content"><h1>Fehler</h1><p>${String(e)}</p><p><a href="#/heute">Zur Startseite</a></p></main>` };
+    console.error(e);
+  }
+  const nav = result.bare ? '' : `<nav class="bottom-nav" aria-label="Hauptnavigation">${NAV.map(([id, href, ic, label]) =>
+    `<a href="${href}" class="${route.nav === id ? 'active' : ''}"${route.nav === id ? ' aria-current="page"' : ''}>${icon(ic, 24)}<span>${label}</span></a>`).join('')}</nav>`;
+  app.className = result.bare ? 'bare' : 'with-nav';
+  app.innerHTML = `<div class="view">${result.html}</div>${nav}`;
+  document.title = (result.title ? result.title + ' · ' : '') + 'London 2027';
+  window.scrollTo(0, 0);
+  if (result.mount) result.mount(app);
+}
+
+window.addEventListener('hashchange', render);
+window.addEventListener('online', () => { if (parseHash().name === 'karte') render(); });
+render();
+tryAutoUnlock();
+
+// Service Worker nur in der Server-Version (HTTPS oder localhost)
+if (!OFFLINE_BUILD && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && import.meta.env.PROD) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => undefined);
+  });
+}

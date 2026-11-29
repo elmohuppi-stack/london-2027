@@ -1,0 +1,100 @@
+[
+  {
+    "id": "keys",
+    "when": "Anfang Feb 2027",
+    "text": "Ceremony of the Keys: Tickets für März werden meist am 1. Werktag des Vormonats um 13:00 (UK) freigeschaltet und sind schnell weg – sofort buchen (£10 p. P.)",
+    "url": "https://www.hrp.org.uk/tower-of-london/whats-on/ceremony-of-the-keys/"
+  },
+  {
+    "id": "pass",
+    "when": "Dez–Jan",
+    "text": "Ablaufdatum aller 5 Reisepässe prüfen"
+  },
+  {
+    "id": "eta",
+    "when": "Jan–Feb",
+    "text": "UK ETA für alle 5 über die offizielle App beantragen (£20 p. P.)",
+    "url": "https://www.gov.uk/eta"
+  },
+  {
+    "id": "tower",
+    "when": "Jan–Feb",
+    "text": "Tower of London online buchen (Di 23.03., 09:00)",
+    "url": "https://www.hrp.org.uk/tower-of-london/"
+  },
+  {
+    "id": "belfast",
+    "when": "Jan–Feb",
+    "text": "HMS Belfast online buchen (Di 23.03., ca. 14:15)",
+    "url": "https://www.iwm.org.uk/visits/hms-belfast"
+  },
+  {
+    "id": "science",
+    "when": "2–3 Wochen vorher",
+    "text": "Science Museum: kostenloses Ticket für Mo 22.03. ab 14:00 buchen (Pflicht)",
+    "url": "https://www.sciencemuseum.org.uk/"
+  },
+  {
+    "id": "options",
+    "when": "Jan–Feb",
+    "text": "Optionen entscheiden: Churchill War Rooms, Tower Bridge Exhibition (buchbar ca. 6 Wochen vorher), London Eye, Themse-Boot"
+  },
+  {
+    "id": "oyster",
+    "when": "Feb",
+    "text": "Visitor Oyster Card für den 15-Jährigen bestellen",
+    "url": "https://visitorshop.tfl.gov.uk/"
+  },
+  {
+    "id": "hotel",
+    "when": "Feb",
+    "text": "Hotel: Gepäckaufbewahrung 21.03. ab 09:30 und 26.03. bis 14:00 bestätigen, Frühstückszeiten erfragen"
+  },
+  {
+    "id": "roaming",
+    "when": "Feb",
+    "text": "Roaming-Bedingungen für jedes Handy prüfen, ggf. eSIM"
+  },
+  {
+    "id": "card18",
+    "when": "Feb",
+    "text": "Klären: hat der 18-Jährige eine eigene kontaktlose Karte? Sonst Visitor Oyster"
+  },
+  {
+    "id": "googlepay",
+    "when": "Feb",
+    "text": "Google Pay auf den Android-Handys einrichten und testen"
+  },
+  {
+    "id": "slots",
+    "when": "2–3 Wochen vorher",
+    "text": "Kostenlose Zeitfenster buchen: Natural History Museum, Science Museum, British Museum (ggf. IWM, RAF)"
+  },
+  {
+    "id": "skygarden",
+    "when": "ca. 3 Wochen vorher",
+    "text": "Sky Garden Zeitfenster buchen (falls gewünscht)",
+    "url": "https://skygarden.london/"
+  },
+  {
+    "id": "works",
+    "when": "1 Woche vorher",
+    "text": "Bauarbeiten Ostern auf der Gatwick-Strecke prüfen (nationalrail.co.uk)",
+    "url": "https://www.nationalrail.co.uk/"
+  },
+  {
+    "id": "adapter",
+    "when": "Vor Abflug",
+    "text": "3× Steckdosenadapter Typ G und Powerbanks einpacken"
+  },
+  {
+    "id": "offline",
+    "when": "Vor Abflug",
+    "text": "Diese App auf allen Android-Handys öffnen und „Zum Startbildschirm hinzufügen“; Google-Maps-Offlinekarte laden; Citymapper installieren"
+  },
+  {
+    "id": "print",
+    "when": "Vor Abflug",
+    "text": "Tagesblätter für die Nokia-Handys ausdrucken"
+  }
+]

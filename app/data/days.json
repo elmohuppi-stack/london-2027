@@ -1,0 +1,813 @@
+[
+  {
+    "date": "2027-03-21",
+    "n": 1,
+    "short": "So",
+    "label": "Sonntag, 21. März",
+    "title": "Ankunft & klassisches London",
+    "area": "Westminster · Covent Garden · Chinatown",
+    "image": "westminster",
+    "summary": "Früh landen, Gepäck ins Hotel, dann zu Fuß die großen Postkartenmotive: Palast, Park, Big Ben, Trafalgar Square und Covent Garden. Abends früh essen in Chinatown.",
+    "kids": "Wachsoldaten mit Bärenfellmützen am Palast, berittene Garde in Whitehall, Big Ben aus nächster Nähe, Straßenkünstler in Covent Garden und rote Laternen in Chinatown.",
+    "planB": "Bei Regen oder großer Müdigkeit: ab Trafalgar Square direkt ins London Transport Museum (überdacht, Technik) oder in die National Gallery (kostenlos), dann früher essen und zurück.",
+    "meetingPoint": "Am Victoria Memorial vor dem Buckingham Palace bzw. an den Löwen am Trafalgar Square",
+    "walkKm": "ca. 7 km",
+    "zones": "Zone 1",
+    "items": [
+      {
+        "time": "07:00",
+        "end": "09:30",
+        "type": "transport",
+        "title": "Gatwick → Hotel",
+        "place": "gatwick",
+        "text": "Passkontrolle (E-Gates, Reisepass + ETA), Gepäck, dann mit dem Zug in die Stadt.",
+        "route": [
+          {
+            "mode": "rail",
+            "line": "Thameslink",
+            "dir": "Richtung Bedford / Cambridge / Peterborough",
+            "from": "Gatwick Airport (South Terminal)",
+            "to": "Farringdon",
+            "mins": 45,
+            "text": "Alle ca. 15 Min. Nicht in den Gatwick Express steigen (fährt nur nach Victoria)."
+          },
+          {
+            "mode": "tube",
+            "line": "Elizabeth",
+            "dir": "Richtung Reading / Heathrow",
+            "from": "Farringdon",
+            "to": "Paddington",
+            "mins": 10
+          },
+          {
+            "mode": "walk",
+            "from": "Paddington (Ausgang Praed Street)",
+            "to": "Hotel, 44 Norfolk Square",
+            "mins": 7
+          }
+        ],
+        "tips": "Tickets: Erwachsene + 18 J. kontaktlos (eigene Karte/Handy), Kinder Kinderticket. Details unter Infos → Verkehr.",
+        "link": "#/infos/verkehr"
+      },
+      {
+        "time": "09:30",
+        "end": "09:50",
+        "type": "rest",
+        "title": "Gepäck abgeben & Frühstück to go",
+        "place": "hotel",
+        "text": "Koffer an der Rezeption lassen (Check-in erst ab 14 Uhr). Frühstück im Hotel ist am Anreisetag meist nicht inklusive – Café/Pret am Bahnhof Paddington.",
+        "meal": "fruehstueck"
+      },
+      {
+        "time": "09:50",
+        "end": "10:20",
+        "type": "transport",
+        "title": "Fahrt zum Buckingham Palace",
+        "route": [
+          {
+            "mode": "tube",
+            "line": "Elizabeth",
+            "dir": "Richtung Abbey Wood / Shenfield",
+            "from": "Paddington",
+            "to": "Bond Street",
+            "mins": 4
+          },
+          {
+            "mode": "tube",
+            "line": "Jubilee",
+            "dir": "Richtung Stratford",
+            "from": "Bond Street",
+            "to": "Green Park",
+            "mins": 3
+          },
+          {
+            "mode": "walk",
+            "from": "Green Park",
+            "to": "Buckingham Palace (durch den Green Park)",
+            "mins": 8
+          }
+        ]
+      },
+      {
+        "time": "10:20",
+        "end": "11:45",
+        "type": "sight",
+        "title": "Buckingham Palace & Victoria Memorial",
+        "place": "buckingham",
+        "text": "Der Palast von außen mit den Wachen in roten Röcken. Die große Wachablösung (Changing the Guard) ist Mo, Mi und Fr um 11:00 – heute (Sonntag) gibt es höchstens eine „Sunday Parade“ um ca. 10:00, die wir nach der Landung kaum schaffen. Termine im Kalender der Household Division prüfen.",
+        "tips": "Weht die Royal Standard (bunte Flagge) statt des Union Jack, ist der König im Palast. Wer die Wachablösung sehen will: Mi 24.03. oder Fr 26.03. um 11:00 – passt aber nicht in unser Programm."
+      },
+      {
+        "time": "11:45",
+        "end": "12:30",
+        "type": "sight",
+        "title": "St James's Park",
+        "place": "stjamespark",
+        "text": "Londons ältester königlicher Park. Pelikane (Fütterung meist ca. 14:30), Blick von der Blue Bridge zurück zum Palast und nach vorne auf Whitehall."
+      },
+      {
+        "time": "12:30",
+        "end": "13:15",
+        "type": "food",
+        "title": "Mittagsimbiss",
+        "meal": "mittag",
+        "text": "Kiosk im Park oder ein Meal Deal (Sandwich + Snack + Getränk) bei Tesco/Sainsbury's/Pret Richtung Whitehall."
+      },
+      {
+        "time": "13:15",
+        "end": "13:45",
+        "type": "sight",
+        "title": "Horse Guards & Whitehall",
+        "place": "horseguards",
+        "text": "Zwei berittene Wachen der Household Cavalry stehen von 10 bis 16 Uhr am Eingang in Whitehall – beliebtes Fotomotiv (Abstand halten, Pferde nicht anfassen). Dahinter die Horse Guards Parade, dann Blick auf das Tor der Downing Street und den Cenotaph.",
+        "option": "Option: Churchill War Rooms (ca. 1,5 Std., vorab buchen) – dann entfällt Covent Garden.",
+        "optionLink": "#/museum/churchill"
+      },
+      {
+        "time": "13:45",
+        "end": "14:45",
+        "type": "sight",
+        "title": "Westminster & Big Ben",
+        "place": "bigben",
+        "text": "Big Ben (Elizabeth Tower), Houses of Parliament, Westminster Abbey von außen. Spaziergang über die Westminster Bridge bis zur Mitte – bestes Foto mit Big Ben und London Eye."
+      },
+      {
+        "time": "14:45",
+        "end": "15:15",
+        "type": "sight",
+        "title": "Trafalgar Square",
+        "place": "trafalgar",
+        "text": "Whitehall hinauf zur Nelson's Column (Admiral Nelson, Schlacht von Trafalgar 1805) und den vier Bronzelöwen.",
+        "option": "Option: kurz in die National Gallery (kostenlos)."
+      },
+      {
+        "time": "15:15",
+        "end": "17:00",
+        "type": "sight",
+        "title": "Covent Garden",
+        "place": "coventgarden",
+        "text": "Markthalle, Straßenkünstler auf der Piazza, kleine Läden.",
+        "option": "Option: London Transport Museum (historische Busse, U-Bahnen, kostenpflichtig, ca. 1,5 Std.).",
+        "optionLink": "#/option/transportmuseum"
+      },
+      {
+        "time": "17:00",
+        "end": "18:30",
+        "type": "food",
+        "title": "Abendessen in Chinatown",
+        "meal": "abend",
+        "place": "chinatown",
+        "text": "5 Min. zu Fuß von Covent Garden. Mehrere Gerichte für alle zum Teilen bestellen.",
+        "tips": "Nicht das erstbeste Lokal mit großen Fotos nehmen – Karte und Preise vorher ansehen."
+      },
+      {
+        "time": "18:30",
+        "end": "19:15",
+        "type": "transport",
+        "title": "Zurück zum Hotel & Check-in",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "Chinatown",
+            "to": "Piccadilly Circus",
+            "mins": 5
+          },
+          {
+            "mode": "tube",
+            "line": "Bakerloo",
+            "dir": "Richtung Harrow & Wealdstone",
+            "from": "Piccadilly Circus",
+            "to": "Paddington",
+            "mins": 12
+          },
+          {
+            "mode": "walk",
+            "from": "Paddington",
+            "to": "Hotel",
+            "mins": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-03-22",
+    "n": 2,
+    "short": "Mo",
+    "label": "Montag, 22. März",
+    "title": "Natur & Wissenschaft",
+    "area": "South Kensington",
+    "image": "nhm",
+    "summary": "Zwei Weltklasse-Museen direkt nebeneinander: vormittags Dinosaurier, Blauwal und Vulkane, nachmittags Raumfahrt, Dampfmaschinen und Technikgeschichte.",
+    "kids": "Ein beweglicher T. rex, ein 25 m langes Blauwal-Skelett, eine Rolltreppe mitten durch eine riesige Erdkugel, Apollo 10 und eine Sojus-Kapsel, Dampfmaschinen und 21 Flugzeuge.",
+    "planB": "Beide Museen sind überdacht und kostenlos – bei Müdigkeit einfach eins kürzen. Pause im Hyde Park/Kensington Gardens (10 Min. zu Fuß) bei gutem Wetter.",
+    "meetingPoint": "Unter dem Blauwal in der Hintze Hall (NHM) bzw. am Haupteingang des Science Museum",
+    "walkKm": "ca. 6 km (viel in den Museen)",
+    "zones": "Zone 1",
+    "items": [
+      {
+        "time": "07:30",
+        "end": "08:30",
+        "type": "food",
+        "title": "Frühstück im Hotel",
+        "meal": "fruehstueck-hotel"
+      },
+      {
+        "time": "09:15",
+        "end": "09:45",
+        "type": "transport",
+        "title": "Fahrt nach South Kensington",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "Hotel",
+            "to": "Paddington (Eingang Praed Street, Circle/District-Bahnsteige)",
+            "mins": 6
+          },
+          {
+            "mode": "tube",
+            "line": "Circle",
+            "altLine": "District",
+            "dir": "über Bayswater / Notting Hill Gate (Richtung Edgware Road via Victoria bzw. Wimbledon)",
+            "from": "Paddington",
+            "to": "South Kensington",
+            "mins": 15,
+            "text": "5 Stationen. Circle oder District – beide fahren hin."
+          },
+          {
+            "mode": "walk",
+            "from": "South Kensington",
+            "to": "Natural History Museum (Fußgängertunnel, Schild „Museums“)",
+            "mins": 6
+          }
+        ]
+      },
+      {
+        "time": "10:00",
+        "end": "13:00",
+        "type": "museum",
+        "title": "Natural History Museum",
+        "museum": "nhm",
+        "place": "nhm",
+        "booking": "Kostenloses Zeitfenster",
+        "text": "Blauwal „Hope“ in der Hintze Hall, Dinosaurier, Vulkane & Erdbeben, Mineralien und Meteoriten. Mäntel: Garderobe nur am East Entrance (Exhibition Road). Must-see-Route im Museumsführer."
+      },
+      {
+        "time": "13:00",
+        "end": "14:00",
+        "type": "food",
+        "title": "Mittagessen in South Kensington",
+        "meal": "mittag",
+        "text": "Museumscafé oder günstiger an der Exhibition Road / Thurloe Street."
+      },
+      {
+        "time": "14:00",
+        "end": "17:30",
+        "type": "museum",
+        "title": "Science Museum",
+        "museum": "science",
+        "place": "science",
+        "booking": "Kostenloses Ticket vorab buchen",
+        "text": "Neue Galerie „Space“ (Apollo 10 und Sojus-Kapsel), Energy Hall mit Dampfmaschinen, Flight-Galerie (Level 3) und Computergeschichte. 3 Min. zu Fuß vom NHM."
+      },
+      {
+        "time": "17:30",
+        "end": "18:00",
+        "type": "transport",
+        "title": "Zurück nach Paddington",
+        "route": [
+          {
+            "mode": "tube",
+            "line": "Circle",
+            "altLine": "District",
+            "dir": "Richtung Edgware Road",
+            "from": "South Kensington",
+            "to": "Paddington",
+            "mins": 15
+          },
+          {
+            "mode": "walk",
+            "from": "Paddington",
+            "to": "Hotel",
+            "mins": 6
+          }
+        ]
+      },
+      {
+        "time": "18:30",
+        "end": "20:00",
+        "type": "food",
+        "title": "Abendessen in Paddington",
+        "meal": "abend",
+        "text": "Wenige Minuten vom Hotel – nach dem Museumstag keine weite Fahrt mehr."
+      }
+    ]
+  },
+  {
+    "date": "2027-03-23",
+    "n": 3,
+    "short": "Di",
+    "label": "Dienstag, 23. März",
+    "title": "Mittelalter, Kronjuwelen & ein Kriegsschiff",
+    "area": "Tower · Tower Bridge · Southwark",
+    "image": "tower",
+    "summary": "Fast 1000 Jahre Festungsgeschichte im Tower mit den Kronjuwelen, dann über die Tower Bridge zum Kreuzer HMS Belfast aus dem Zweiten Weltkrieg.",
+    "kids": "Kronjuwelen, Rüstungen von Heinrich VIII., Raben, Beefeater-Geschichten von Gefangenen und Hinrichtungen – und ein echtes Kriegsschiff mit Geschütztürmen und Maschinenraum.",
+    "planB": "Bei Regen: HMS Belfast weglassen und in die Tower Bridge Exhibition (überdacht, Glasboden, Dampfmaschinen).",
+    "meetingPoint": "Am Eingang des White Tower bzw. an der Gangway der HMS Belfast",
+    "walkKm": "ca. 5 km",
+    "zones": "Zone 1",
+    "items": [
+      {
+        "time": "07:15",
+        "end": "08:00",
+        "type": "food",
+        "title": "Frühstück im Hotel",
+        "meal": "fruehstueck-hotel"
+      },
+      {
+        "time": "08:15",
+        "end": "08:50",
+        "type": "transport",
+        "title": "Fahrt zum Tower",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "Hotel",
+            "to": "Paddington (Hammersmith & City/Circle-Bahnsteige, Seite Praed Street)",
+            "mins": 7
+          },
+          {
+            "mode": "tube",
+            "line": "Circle",
+            "dir": "Richtung King's Cross / Liverpool Street",
+            "from": "Paddington",
+            "to": "Tower Hill",
+            "mins": 35,
+            "text": "Direkt, ohne Umsteigen."
+          },
+          {
+            "mode": "walk",
+            "from": "Tower Hill",
+            "to": "Tower of London (Haupteingang)",
+            "mins": 5
+          }
+        ]
+      },
+      {
+        "time": "09:00",
+        "end": "12:30",
+        "type": "museum",
+        "title": "Tower of London",
+        "museum": "tower",
+        "place": "tower",
+        "booking": "Ticket vorab buchen",
+        "text": "Zuerst zu den Kronjuwelen, bevor die Schlange wächst. Danach die nächste kostenlose Yeoman-Warder-Führung (ab ca. 10:00, etwa alle 45 Min.), White Tower, Raben, Mauergang."
+      },
+      {
+        "time": "12:30",
+        "end": "13:30",
+        "type": "food",
+        "title": "Mittag bei St Katharine Docks",
+        "meal": "mittag",
+        "place": "stkatharine",
+        "text": "Kleiner Jachthafen direkt neben dem Tower. Imbiss oder Picknick."
+      },
+      {
+        "time": "13:30",
+        "end": "14:15",
+        "type": "sight",
+        "title": "Tower Bridge",
+        "place": "towerbridge",
+        "museum": "towerbridge",
+        "text": "Zu Fuß über die Brücke ans Südufer.",
+        "option": "Option: Tower Bridge Exhibition – Glasboden in 42 m Höhe und die originalen viktorianischen Dampfmaschinen (60–75 Min. einplanen, Tickets ca. 6 Wochen vorher buchbar)."
+      },
+      {
+        "time": "14:15",
+        "end": "16:45",
+        "type": "museum",
+        "title": "HMS Belfast",
+        "museum": "belfast",
+        "place": "belfast",
+        "booking": "Ticket vorab buchen",
+        "text": "Kreuzer der Royal Navy aus dem Zweiten Weltkrieg. Tipp: zuerst ganz nach unten in die Maschinenräume, dann hoch zur Brücke. Steile Leitern!"
+      }
+    ],
+    "evening": [
+      {
+        "id": "A",
+        "title": "Themse-Boot in der Dämmerung",
+        "text": "Ca. 17:00–18:15 Spaziergang an der Themse und Abendessen bei London Bridge. Dann mit dem Uber Boat (Thames Clippers) ab Tower Pier oder London Bridge City Pier nach Westminster – Tower Bridge, City und Parlament im Abendlicht (Sonnenuntergang ca. 18:15). Zurück: Embankment → Bakerloo Line → Paddington.",
+        "option": "uber-boat"
+      },
+      {
+        "id": "B",
+        "title": "Ceremony of the Keys",
+        "text": "Die über 700 Jahre alte Schließzeremonie im Tower, jeden Abend um 21:30 (Ende ca. 22:05). Nur mit vorab gebuchtem Ticket (£10 p. P.) – Tickets für März werden meist Anfang Februar freigeschaltet und sind sofort weg. Vorher Abendessen und Pause in der Nähe, Rückkehr ins Hotel ca. 23:00.",
+        "option": "ceremony-keys"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-24",
+    "n": 4,
+    "short": "Mi",
+    "label": "Mittwoch, 24. März",
+    "title": "Luftfahrt",
+    "area": "Hendon · Camden",
+    "image": "raf",
+    "summary": "Vormittags das RAF Museum in Hendon mit über 100 Flugzeugen, nachmittags mit derselben U-Bahn-Linie direkt nach Camden: Märkte, Kanal und Streetfood aus aller Welt.",
+    "kids": "Spitfire, Lancaster-Bomber und Vulcan aus nächster Nähe, Hangars aus dem Ersten Weltkrieg (Cockpit-Erlebnis optional, kostenpflichtig) – danach das bunte, alternative Camden.",
+    "planB": "Beim RAF Museum alles überdacht. Bei Regen in Camden in die überdachten Markthallen (Stables Market, Hawley Wharf).",
+    "meetingPoint": "Am Museumseingang bzw. an der Camden-Lock-Brücke",
+    "walkKm": "ca. 5 km",
+    "zones": "Zone 1–4 (teurer)",
+    "items": [
+      {
+        "time": "07:30",
+        "end": "08:30",
+        "type": "food",
+        "title": "Frühstück im Hotel",
+        "meal": "fruehstueck-hotel"
+      },
+      {
+        "time": "08:45",
+        "end": "09:50",
+        "type": "transport",
+        "title": "Fahrt nach Hendon",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "Hotel",
+            "to": "Paddington (Elizabeth Line)",
+            "mins": 7
+          },
+          {
+            "mode": "tube",
+            "line": "Elizabeth",
+            "dir": "Richtung Abbey Wood / Shenfield",
+            "from": "Paddington",
+            "to": "Tottenham Court Road",
+            "mins": 5
+          },
+          {
+            "mode": "tube",
+            "line": "Northern",
+            "dir": "Richtung Edgware (NICHT High Barnet!)",
+            "from": "Tottenham Court Road",
+            "to": "Colindale",
+            "mins": 30,
+            "text": "Auf der Anzeige muss „Edgware“ stehen."
+          },
+          {
+            "mode": "walk",
+            "from": "Colindale",
+            "to": "RAF Museum",
+            "mins": 10
+          }
+        ]
+      },
+      {
+        "time": "10:00",
+        "end": "14:00",
+        "type": "museum",
+        "title": "RAF Museum London",
+        "museum": "raf",
+        "place": "raf",
+        "booking": "Eintritt frei",
+        "text": "Sechs Hangars: Erster Weltkrieg, Battle of Britain (Spitfire, Hurricane), Bomber Command mit Lancaster und Vulcan, moderne Jets. Hangars 2–6 schließen um 16:30. Mittag im Café ca. 12:30."
+      },
+      {
+        "time": "14:00",
+        "end": "14:40",
+        "type": "transport",
+        "title": "Fahrt nach Camden",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "RAF Museum",
+            "to": "Colindale",
+            "mins": 10
+          },
+          {
+            "mode": "tube",
+            "line": "Northern",
+            "dir": "Richtung Morden / Kennington (über Charing Cross)",
+            "from": "Colindale",
+            "to": "Camden Town",
+            "mins": 20,
+            "text": "Direkt, ohne Umsteigen."
+          }
+        ]
+      },
+      {
+        "time": "14:45",
+        "end": "17:30",
+        "type": "sight",
+        "title": "Camden Market & Camden Lock",
+        "place": "camden",
+        "text": "Stables Market, Camden Lock Market, Hawley Wharf, Schleuse am Regent's Canal. Ungewöhnliche Läden, Musik, Street Art."
+      },
+      {
+        "time": "17:30",
+        "end": "19:00",
+        "type": "food",
+        "title": "Streetfood-Abendessen in Camden",
+        "meal": "abend",
+        "text": "Jeder sucht sich etwas anderes aus – ca. £8–14 pro Person."
+      },
+      {
+        "time": "19:15",
+        "end": "19:50",
+        "type": "transport",
+        "title": "Zurück zum Hotel",
+        "route": [
+          {
+            "mode": "bus",
+            "line": "27",
+            "dir": "Richtung Chiswick / Turnham Green",
+            "from": "Camden Town",
+            "to": "Paddington (Praed Street)",
+            "mins": 30,
+            "text": "Direkt, oben im Doppeldecker sitzen. Alternative: Northern Line bis Euston, dann Circle/H&C ab King's Cross St Pancras."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-03-25",
+    "n": 5,
+    "short": "Do",
+    "label": "Donnerstag, 25. März",
+    "title": "Militärgeschichte & London am Wasser",
+    "area": "Lambeth · South Bank",
+    "image": "iwm",
+    "summary": "Das Imperial War Museum zeigt Krieg und seine Folgen vom Ersten Weltkrieg bis heute. Nachmittags entspannter Spaziergang an der Themse vom London Eye bis zur Millennium Bridge.",
+    "kids": "Spitfire und V-2-Rakete im Atrium, Panzer, Schützengraben-Erlebnis – dann Big Ben, London Eye, Straßenkünstler und die Millennium Bridge.",
+    "planB": "Bei Regen: Spaziergang kürzen, statt dessen Tate Modern (kostenlos, Turbinenhalle) oder früh zurück.",
+    "meetingPoint": "Im Atrium des IWM unter der Spitfire bzw. am Eingang des London Eye",
+    "walkKm": "ca. 6 km",
+    "zones": "Zone 1",
+    "items": [
+      {
+        "time": "07:30",
+        "end": "08:45",
+        "type": "food",
+        "title": "Frühstück im Hotel, ruhiger Start",
+        "meal": "fruehstueck-hotel"
+      },
+      {
+        "time": "09:20",
+        "end": "09:50",
+        "type": "transport",
+        "title": "Fahrt zum Imperial War Museum",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "Hotel",
+            "to": "Paddington (Bakerloo Line)",
+            "mins": 7
+          },
+          {
+            "mode": "tube",
+            "line": "Bakerloo",
+            "dir": "Richtung Elephant & Castle",
+            "from": "Paddington",
+            "to": "Lambeth North",
+            "mins": 15,
+            "text": "Direkt, ohne Umsteigen."
+          },
+          {
+            "mode": "walk",
+            "from": "Lambeth North",
+            "to": "Imperial War Museum",
+            "mins": 5
+          }
+        ]
+      },
+      {
+        "time": "10:00",
+        "end": "13:30",
+        "type": "museum",
+        "title": "Imperial War Museum London",
+        "museum": "iwm",
+        "place": "iwm",
+        "booking": "Eintritt frei, keine Buchung nötig",
+        "text": "Atrium mit Spitfire, V-2-Rakete und Panzern, Erster und Zweiter Weltkrieg. Die Holocaust-Galerien (Level 2) empfiehlt das IWM erst ab 14 Jahren – Alternative für den 10-Jährigen im Museumsführer."
+      },
+      {
+        "time": "13:30",
+        "end": "14:15",
+        "type": "food",
+        "title": "Mittag an der Lower Marsh",
+        "meal": "mittag",
+        "place": "lowermarsh",
+        "text": "Straße mit Streetfood-Ständen (werktags mittags) bei Waterloo, ca. 10 Min. zu Fuß."
+      },
+      {
+        "time": "14:15",
+        "end": "17:30",
+        "type": "sight",
+        "title": "South Bank Spaziergang",
+        "place": "londoneye",
+        "text": "Westminster Bridge mit Blick auf Big Ben → London Eye → Jubilee Gardens → Southbank Centre → Gabriel's Wharf → Tate Modern → Millennium Bridge mit Blick auf St Paul's. Jederzeit abkürzbar.",
+        "option": "Option: Fahrt mit dem London Eye (ca. 30 Min., vorab buchen) oder Tate Modern (kostenlos)."
+      },
+      {
+        "time": "17:30",
+        "end": "19:00",
+        "type": "food",
+        "title": "Abendessen South Bank / Waterloo",
+        "meal": "abend"
+      },
+      {
+        "time": "19:00",
+        "end": "19:30",
+        "type": "transport",
+        "title": "Zurück zum Hotel",
+        "route": [
+          {
+            "mode": "tube",
+            "line": "Bakerloo",
+            "dir": "Richtung Harrow & Wealdstone",
+            "from": "Waterloo (oder Embankment)",
+            "to": "Paddington",
+            "mins": 15
+          },
+          {
+            "mode": "walk",
+            "from": "Paddington",
+            "to": "Hotel",
+            "mins": 7
+          }
+        ]
+      }
+    ],
+    "evening": [
+      {
+        "id": "A",
+        "title": "Sky Garden (vor 18 Uhr)",
+        "text": "Kostenloser Indoor-Garten in 155 m Höhe. Kostenlose Zeitfenster gibt es nur werktags 10–18 Uhr, und Kinder unter 16 dürfen werktags nach 18 Uhr nicht hinein – also das letzte Zeitfenster vor 18 Uhr buchen (Sonnenuntergang ca. 18:20, die City glüht im Abendlicht). Liegt 15 Min. zu Fuß von der Millennium Bridge über die London Bridge. Zeitfenster werden ca. 3 Wochen vorher freigegeben.",
+        "option": "skygarden"
+      },
+      {
+        "id": "B",
+        "title": "Ruhiger Abend",
+        "text": "Früh zurück, Koffer vorpacken für die Abreise.",
+        "option": null
+      }
+    ]
+  },
+  {
+    "date": "2027-03-26",
+    "n": 6,
+    "short": "Fr",
+    "label": "Freitag, 26. März (Karfreitag)",
+    "title": "British Museum & Heimreise",
+    "area": "Bloomsbury · Gatwick",
+    "image": "britishmuseum",
+    "summary": "Letzter Vormittag im British Museum mit Stein von Rosette, Mumien und Assyrern, dann Gepäck holen und mit Puffer nach Gatwick. Karfreitag = Feiertag in England: Bauarbeiten auf der Bahn möglich!",
+    "kids": "Der Schlüssel zu den Hieroglyphen, echte ägyptische Mumien, riesige geflügelte Stiere aus Assyrien und der Schatz von Sutton Hoo.",
+    "planB": "Falls die Thameslink-Strecke wegen Bauarbeiten gesperrt ist: 1 Stunde früher los (Museum nur bis 11:30) und Ersatzroute über Victoria (Southern/Gatwick Express) oder Taxi.",
+    "meetingPoint": "Im Great Court am Info-Schalter",
+    "walkKm": "ca. 3 km",
+    "zones": "Zone 1 + Gatwick",
+    "items": [
+      {
+        "time": "07:30",
+        "end": "08:30",
+        "type": "food",
+        "title": "Frühstück, fertig packen",
+        "meal": "fruehstueck-hotel"
+      },
+      {
+        "time": "09:00",
+        "end": "09:15",
+        "type": "rest",
+        "title": "Check-out, Gepäck im Hotel lassen",
+        "place": "hotel",
+        "text": "Gepäckaufbewahrung bis ca. 14:00 vorher mit dem Hotel abgesprochen."
+      },
+      {
+        "time": "09:20",
+        "end": "09:45",
+        "type": "transport",
+        "title": "Fahrt zum British Museum",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "Hotel",
+            "to": "Paddington (Elizabeth Line)",
+            "mins": 7
+          },
+          {
+            "mode": "tube",
+            "line": "Elizabeth",
+            "dir": "Richtung Abbey Wood / Shenfield",
+            "from": "Paddington",
+            "to": "Tottenham Court Road",
+            "mins": 5
+          },
+          {
+            "mode": "walk",
+            "from": "Tottenham Court Road",
+            "to": "British Museum",
+            "mins": 8
+          }
+        ]
+      },
+      {
+        "time": "10:00",
+        "end": "12:30",
+        "type": "museum",
+        "title": "British Museum",
+        "museum": "britishmuseum",
+        "place": "britishmuseum",
+        "booking": "Kostenloses Zeitfenster",
+        "text": "Öffnet um 10:00. Zuerst Raum 4 (Stein von Rosette), die Assyrien-Räume (Lamassu, Löwenjagd) sind nur 11–15 Uhr offen. Dazu Mumien, Parthenon, Sutton Hoo. Bei Bauarbeiten-Variante nur bis 11:30."
+      },
+      {
+        "time": "12:30",
+        "end": "13:15",
+        "type": "food",
+        "title": "Mittag in Bloomsbury",
+        "meal": "mittag"
+      },
+      {
+        "time": "13:15",
+        "end": "13:45",
+        "type": "transport",
+        "title": "Zurück zum Hotel",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "British Museum",
+            "to": "Tottenham Court Road",
+            "mins": 8
+          },
+          {
+            "mode": "tube",
+            "line": "Elizabeth",
+            "dir": "Richtung Reading / Heathrow",
+            "from": "Tottenham Court Road",
+            "to": "Paddington",
+            "mins": 5
+          },
+          {
+            "mode": "walk",
+            "from": "Paddington",
+            "to": "Hotel",
+            "mins": 7
+          }
+        ]
+      },
+      {
+        "time": "13:45",
+        "end": "14:00",
+        "type": "rest",
+        "title": "Gepäck abholen",
+        "place": "hotel"
+      },
+      {
+        "time": "14:00",
+        "end": "15:15",
+        "type": "transport",
+        "title": "Hotel → Gatwick",
+        "place": "gatwick",
+        "route": [
+          {
+            "mode": "walk",
+            "from": "Hotel",
+            "to": "Paddington (Elizabeth Line)",
+            "mins": 7
+          },
+          {
+            "mode": "tube",
+            "line": "Elizabeth",
+            "dir": "Richtung Abbey Wood / Shenfield",
+            "from": "Paddington",
+            "to": "Farringdon",
+            "mins": 10
+          },
+          {
+            "mode": "rail",
+            "line": "Thameslink",
+            "dir": "Richtung Gatwick Airport / Brighton / Horsham",
+            "from": "Farringdon",
+            "to": "Gatwick Airport",
+            "mins": 45
+          }
+        ],
+        "tips": "Spätestens 15:30 am Terminal. Thameslink hält am South Terminal – zum North Terminal mit dem kostenlosen Shuttle-Zug (ca. 2 Min.)."
+      },
+      {
+        "time": "18:00",
+        "type": "transport",
+        "title": "Abflug ab Gatwick",
+        "place": "gatwick"
+      }
+    ]
+  }
+]

@@ -3,3 +3,13 @@ dist/
 .env
 *.local
 .DS_Store
+app/private/
+app/dist-offline/
+releases/
+scripts/deploy.env
+app/images-small/
+app/public/private.enc.json
+app/public/images/bm.jpg
+app/public/images/sm.jpg
+app/images-small/bm.jpg
+app/images-small/sm.jpg

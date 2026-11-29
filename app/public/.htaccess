@@ -1,0 +1,13 @@
+# London 2027 – Apache-Einstellungen (benötigt mod_headers)
+Options -Indexes
+AddType application/manifest+json .webmanifest
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+  <FilesMatch "\.(js|css|jpg|png|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # Diese Dateien immer frisch laden (danach, damit sie Vorrang haben)
+  <FilesMatch "^(sw\.js|index\.html|manifest\.webmanifest|private\.enc\.json|london-2027-offline\.html)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

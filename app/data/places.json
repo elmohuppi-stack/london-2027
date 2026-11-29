@@ -1,0 +1,852 @@
+[
+  {
+    "id": "hotel",
+    "name": "Hotel · 44 Norfolk Square",
+    "lat": 51.51647,
+    "lng": -0.17297,
+    "type": "hotel",
+    "days": [
+      "2027-03-21",
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-26"
+    ],
+    "address": "44 Norfolk Square, London W2 1RT",
+    "station": "Paddington (Elizabeth, Bakerloo, Circle, District, H&C) – ca. 6–8 Min. zu Fuß",
+    "note": "Unsere Unterkunft. Check-in ab 14:00, Gepäckaufbewahrung am 21. und 26.03. vorher bestätigen lassen."
+  },
+  {
+    "id": "gatwick",
+    "name": "Gatwick Airport · South Terminal (Bahnhof)",
+    "lat": 51.15692,
+    "lng": -0.16091,
+    "type": "transport",
+    "days": [
+      "2027-03-21",
+      "2027-03-26"
+    ],
+    "address": "Gatwick Airport, Horley RH6 0NP",
+    "station": "Gatwick Airport (Thameslink, Southern, Gatwick Express)",
+    "note": "Bahnhof liegt am South Terminal; vom North Terminal kostenloser Shuttle-Zug (ca. 2 Min.)."
+  },
+  {
+    "id": "paddington",
+    "name": "London Paddington",
+    "lat": 51.5171,
+    "lng": -0.17732,
+    "type": "transport",
+    "days": [
+      "2027-03-21",
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-26"
+    ],
+    "address": "Praed Street, London W2 1HB",
+    "station": "Elizabeth, Bakerloo, Circle, District, Hammersmith & City",
+    "note": "Hausbahnhof. Circle/District und H&C halten an verschiedenen Bahnsteigen (Praed-Street-Seite bzw. Bahnsteig 15/16)."
+  },
+  {
+    "id": "farringdon",
+    "name": "Farringdon (Umstieg Thameslink ↔ Elizabeth Line)",
+    "lat": 51.5205,
+    "lng": -0.10605,
+    "type": "transport",
+    "days": [
+      "2027-03-21",
+      "2027-03-26"
+    ],
+    "address": "Cowcross Street / Farringdon Road, London EC1M 6BY",
+    "station": "Thameslink, Elizabeth, Circle, H&C, Metropolitan",
+    "note": "Stufenloser Umstieg zwischen Thameslink und Elizabeth Line."
+  },
+  {
+    "id": "bond-street",
+    "name": "Bond Street (Umstieg Elizabeth → Jubilee)",
+    "lat": 51.51398,
+    "lng": -0.14942,
+    "type": "transport",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Oxford Street, London W1C 2HJ",
+    "station": "Elizabeth, Jubilee, Central",
+    "note": "Umstieg auf die Jubilee Line Richtung Stratford bis Green Park."
+  },
+  {
+    "id": "green-park",
+    "name": "Green Park (Station)",
+    "lat": 51.5067,
+    "lng": -0.1428,
+    "type": "transport",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Piccadilly, London W1J 9DZ",
+    "station": "Jubilee, Piccadilly, Victoria",
+    "note": "Ausgang Green Park, dann ca. 5 Min. durch den Park zum Palast."
+  },
+  {
+    "id": "piccadilly-circus",
+    "name": "Piccadilly Circus (Station)",
+    "lat": 51.50982,
+    "lng": -0.13455,
+    "type": "transport",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Piccadilly Circus, London W1J 9HS",
+    "station": "Bakerloo, Piccadilly",
+    "note": "Bakerloo Line Richtung Harrow & Wealdstone direkt bis Paddington (ca. 12 Min.)."
+  },
+  {
+    "id": "south-kensington",
+    "name": "South Kensington (Station)",
+    "lat": 51.49408,
+    "lng": -0.17291,
+    "type": "transport",
+    "days": [
+      "2027-03-22"
+    ],
+    "address": "Pelham Street, London SW7 2NB",
+    "station": "Circle, District, Piccadilly",
+    "note": "Fußgängertunnel direkt zu NHM, Science Museum und V&A."
+  },
+  {
+    "id": "tower-hill",
+    "name": "Tower Hill (Station)",
+    "lat": 51.5098,
+    "lng": -0.0766,
+    "type": "transport",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "Trinity Square, London EC3N 4DJ",
+    "station": "Circle, District",
+    "note": "Circle Line ab Paddington direkt (ca. 35 Min.)."
+  },
+  {
+    "id": "embankment",
+    "name": "Embankment (Station)",
+    "lat": 51.5074,
+    "lng": -0.1223,
+    "type": "transport",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "Villiers Street, London WC2N 6NS",
+    "station": "Bakerloo, Circle, District, Northern",
+    "note": "Rückweg nach dem Themse-Boot: Bakerloo Line direkt bis Paddington."
+  },
+  {
+    "id": "tottenham-court-road",
+    "name": "Tottenham Court Road (Station)",
+    "lat": 51.51553,
+    "lng": -0.12833,
+    "type": "transport",
+    "days": [
+      "2027-03-24",
+      "2027-03-26"
+    ],
+    "address": "St Giles High Street, London WC2H 8LS",
+    "station": "Elizabeth, Central, Northern",
+    "note": "Mi: Umstieg in die Northern Line (Edgware-Zweig). Fr: 8 Min. zu Fuß zum British Museum."
+  },
+  {
+    "id": "colindale",
+    "name": "Colindale (Station)",
+    "lat": 51.59544,
+    "lng": -0.2499,
+    "type": "transport",
+    "days": [
+      "2027-03-24"
+    ],
+    "address": "Colindale Avenue, London NW9 5HR",
+    "station": "Northern (Edgware-Zweig), Zone 4",
+    "note": "Ca. 10–15 Min. zu Fuß zum RAF Museum (ausgeschildert)."
+  },
+  {
+    "id": "camden-town",
+    "name": "Camden Town (Station)",
+    "lat": 51.53941,
+    "lng": -0.14268,
+    "type": "transport",
+    "days": [
+      "2027-03-24"
+    ],
+    "address": "Camden High Street, London NW1 8NH",
+    "station": "Northern",
+    "note": "Ca. 5 Min. zu Fuß zum Camden Lock. Bei großem Andrang kann die Station zeitweise nur Ausstieg sein (prüfen)."
+  },
+  {
+    "id": "lambeth-north",
+    "name": "Lambeth North (Station)",
+    "lat": 51.49854,
+    "lng": -0.11113,
+    "type": "transport",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Westminster Bridge Road, London SE1 7HG",
+    "station": "Bakerloo",
+    "note": "Ca. 5 Min. zu Fuß zum Imperial War Museum."
+  },
+  {
+    "id": "waterloo",
+    "name": "London Waterloo",
+    "lat": 51.50196,
+    "lng": -0.11319,
+    "type": "transport",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Waterloo Road, London SE1 8SW",
+    "station": "Bakerloo, Jubilee, Northern, Waterloo & City, National Rail",
+    "note": "Rückweg: Bakerloo Line direkt bis Paddington."
+  },
+  {
+    "id": "westminster-station",
+    "name": "Westminster (Station)",
+    "lat": 51.50136,
+    "lng": -0.12493,
+    "type": "transport",
+    "days": [
+      "2027-03-21",
+      "2027-03-25"
+    ],
+    "address": "Bridge Street, London SW1A 2JR",
+    "station": "Circle, District, Jubilee",
+    "note": "Direkt am Big Ben."
+  },
+  {
+    "id": "buckingham",
+    "name": "Buckingham Palace",
+    "lat": 51.50083,
+    "lng": -0.143,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "London SW1A 1AA",
+    "station": "Green Park (5 Min.), St James's Park, Victoria",
+    "note": "Von außen; Wachablösung siehe Option „Changing the Guard“ (sonntags 10:00 Sunday Parade, prüfen)."
+  },
+  {
+    "id": "victoria-memorial",
+    "name": "Victoria Memorial",
+    "lat": 51.50184,
+    "lng": -0.14059,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Queen's Gardens, London SW1A 1AA",
+    "station": "Green Park",
+    "note": "Guter Aussichtspunkt auf Palast und The Mall."
+  },
+  {
+    "id": "stjamespark",
+    "name": "St James's Park",
+    "lat": 51.50313,
+    "lng": -0.13317,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Horse Guards Road, London SW1A 2BJ",
+    "station": "St James's Park, Green Park",
+    "note": "Pelikane (Fütterung meist ca. 14:30, prüfen), Blue Bridge."
+  },
+  {
+    "id": "blue-bridge",
+    "name": "Blue Bridge (St James's Park)",
+    "lat": 51.50265,
+    "lng": -0.13519,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "St James's Park, London SW1A 2BJ",
+    "station": "St James's Park",
+    "note": "Fotostopp: Blick auf Buckingham Palace und Richtung Horse Guards/Whitehall."
+  },
+  {
+    "id": "horseguards",
+    "name": "Horse Guards Parade",
+    "lat": 51.50466,
+    "lng": -0.12826,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Horse Guards Road / Whitehall, London SW1A 2AX",
+    "station": "Westminster, Charing Cross",
+    "note": "Berittene Wachen am Whitehall-Tor 10–16 Uhr (stündlicher Wechsel); 16:00 Inspektion."
+  },
+  {
+    "id": "downing",
+    "name": "Downing Street (Tor)",
+    "lat": 51.50321,
+    "lng": -0.12713,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Whitehall, London SW1A 2AA",
+    "station": "Westminster",
+    "note": "Nur Blick durchs Sicherheitstor von Whitehall."
+  },
+  {
+    "id": "cenotaph",
+    "name": "Cenotaph",
+    "lat": 51.5027,
+    "lng": -0.126,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Whitehall, London SW1A 2BX",
+    "station": "Westminster",
+    "note": "Nationales Kriegsdenkmal mitten auf Whitehall."
+  },
+  {
+    "id": "bigben",
+    "name": "Big Ben / Houses of Parliament",
+    "lat": 51.50069,
+    "lng": -0.12457,
+    "type": "sight",
+    "days": [
+      "2027-03-21",
+      "2027-03-25"
+    ],
+    "address": "Westminster, London SW1A 0AA",
+    "station": "Westminster",
+    "note": "Elizabeth Tower mit der Glocke Big Ben; schönster Blick von der Westminster Bridge oder vom Südufer."
+  },
+  {
+    "id": "westminster-bridge",
+    "name": "Westminster Bridge",
+    "lat": 51.50085,
+    "lng": -0.12178,
+    "type": "sight",
+    "days": [
+      "2027-03-21",
+      "2027-03-25"
+    ],
+    "address": "Westminster Bridge, London SE1 7PB",
+    "station": "Westminster, Waterloo",
+    "note": "Fotostopp Big Ben und London Eye."
+  },
+  {
+    "id": "abbey",
+    "name": "Westminster Abbey (außen)",
+    "lat": 51.4994,
+    "lng": -0.12739,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "20 Dean's Yard, London SW1P 3PA",
+    "station": "Westminster, St James's Park",
+    "note": "Krönungskirche; sonntags nur Gottesdienste, daher von außen."
+  },
+  {
+    "id": "trafalgar",
+    "name": "Trafalgar Square",
+    "lat": 51.50845,
+    "lng": -0.12845,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Trafalgar Square, London WC2N 5DN",
+    "station": "Charing Cross, Embankment",
+    "note": "Nelson's Column und die vier Bronzelöwen."
+  },
+  {
+    "id": "nationalgallery",
+    "name": "National Gallery",
+    "lat": 51.50888,
+    "lng": -0.12838,
+    "type": "option",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Trafalgar Square, London WC2N 5DN",
+    "station": "Charing Cross",
+    "note": "Kostenlos; Option für einen kurzen Abstecher."
+  },
+  {
+    "id": "coventgarden",
+    "name": "Covent Garden (Markthalle & Piazza)",
+    "lat": 51.51198,
+    "lng": -0.12274,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Covent Garden Piazza, London WC2E 8RF",
+    "station": "Covent Garden, Leicester Square",
+    "note": "Straßenkünstler auf der Westseite (St Paul's Church)."
+  },
+  {
+    "id": "chinatown",
+    "name": "Chinatown (Gerrard Street)",
+    "lat": 51.51179,
+    "lng": -0.1311,
+    "type": "sight",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Gerrard Street, London W1D 5PT",
+    "station": "Leicester Square, Piccadilly Circus",
+    "note": "Abendessen; rote Laternen und Tore an Wardour/Gerrard Street."
+  },
+  {
+    "id": "nhm",
+    "name": "Natural History Museum",
+    "lat": 51.49651,
+    "lng": -0.176,
+    "type": "museum",
+    "days": [
+      "2027-03-22"
+    ],
+    "address": "Cromwell Road, London SW7 5BD",
+    "station": "South Kensington (Fußgängertunnel, ca. 5 Min.)",
+    "note": "Kostenlos, Zeitfenster vorab reservieren."
+  },
+  {
+    "id": "science",
+    "name": "Science Museum",
+    "lat": 51.4974,
+    "lng": -0.17467,
+    "type": "museum",
+    "days": [
+      "2027-03-22"
+    ],
+    "address": "Exhibition Road, London SW7 2DD",
+    "station": "South Kensington (Fußgängertunnel)",
+    "note": "Kostenlos (Wonderlab kostenpflichtig)."
+  },
+  {
+    "id": "tower",
+    "name": "Tower of London",
+    "lat": 51.50822,
+    "lng": -0.07619,
+    "type": "museum",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "Tower Hill, London EC3N 4AB",
+    "station": "Tower Hill (ca. 5 Min.)",
+    "note": "Ticket vorab; zuerst Kronjuwelen."
+  },
+  {
+    "id": "towerbridge",
+    "name": "Tower Bridge (+ Exhibition)",
+    "lat": 51.50552,
+    "lng": -0.07537,
+    "type": "museum",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "Tower Bridge Road, London SE1 2UP",
+    "station": "Tower Hill (ca. 8 Min.)",
+    "note": "Glasboden-Gehwege und viktorianische Maschinenräume."
+  },
+  {
+    "id": "belfast",
+    "name": "HMS Belfast",
+    "lat": 51.50654,
+    "lng": -0.08115,
+    "type": "museum",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "The Queen's Walk, London SE1 2JH",
+    "station": "London Bridge (ca. 7 Min.), Tower Hill über Tower Bridge (ca. 15 Min.)",
+    "note": "Kreuzer aus dem Zweiten Weltkrieg; Ticket vorab."
+  },
+  {
+    "id": "stkatharine",
+    "name": "St Katharine Docks",
+    "lat": 51.50654,
+    "lng": -0.07165,
+    "type": "sight",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "50 St Katharine's Way, London E1W 1LA",
+    "station": "Tower Hill (ca. 7 Min.)",
+    "note": "Jachthafen direkt neben dem Tower; Imbisse und Bänke für die Mittagspause."
+  },
+  {
+    "id": "tower-pier",
+    "name": "Tower Millennium Pier (Uber Boat)",
+    "lat": 51.50752,
+    "lng": -0.07969,
+    "type": "transport",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "Tower Wharf, Lower Thames Street, London EC3N 4DT",
+    "station": "Tower Hill",
+    "note": "Anleger der Uber Boats Richtung Westminster und Greenwich."
+  },
+  {
+    "id": "londonbridge-pier",
+    "name": "London Bridge City Pier (Uber Boat)",
+    "lat": 51.50673,
+    "lng": -0.08469,
+    "type": "transport",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "The Queen's Walk, London SE1 2DB",
+    "station": "London Bridge",
+    "note": "Anleger direkt neben HMS Belfast."
+  },
+  {
+    "id": "westminster-pier",
+    "name": "Westminster Pier (Uber Boat)",
+    "lat": 51.50225,
+    "lng": -0.12317,
+    "type": "transport",
+    "days": [
+      "2027-03-23"
+    ],
+    "address": "Victoria Embankment, London SW1A 2JH",
+    "station": "Westminster",
+    "note": "Ankunft des Themse-Boots; zu Fuß ca. 5 Min. bis Embankment (Bakerloo)."
+  },
+  {
+    "id": "raf",
+    "name": "RAF Museum London",
+    "lat": 51.59807,
+    "lng": -0.24067,
+    "type": "museum",
+    "days": [
+      "2027-03-24"
+    ],
+    "address": "Grahame Park Way, London NW9 5LL",
+    "station": "Colindale (Northern, Edgware-Zweig), ca. 10–15 Min. zu Fuß",
+    "note": "Kostenlos; täglich 10:00–17:00 (prüfen)."
+  },
+  {
+    "id": "camden",
+    "name": "Camden Market / Camden Lock",
+    "lat": 51.54126,
+    "lng": -0.14619,
+    "type": "sight",
+    "days": [
+      "2027-03-24"
+    ],
+    "address": "Camden Lock Place, London NW1 8AF",
+    "station": "Camden Town (ca. 5 Min.), Chalk Farm",
+    "note": "Märkte, Streetfood und Schleuse am Regent's Canal."
+  },
+  {
+    "id": "stables-market",
+    "name": "Stables Market",
+    "lat": 51.54265,
+    "lng": -0.14766,
+    "type": "sight",
+    "days": [
+      "2027-03-24"
+    ],
+    "address": "Chalk Farm Road, London NW1 8AH",
+    "station": "Camden Town, Chalk Farm",
+    "note": "Ehemalige Pferdeställe der Eisenbahn, heute Marktgassen."
+  },
+  {
+    "id": "iwm",
+    "name": "Imperial War Museum London",
+    "lat": 51.49593,
+    "lng": -0.1086,
+    "type": "museum",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Lambeth Road, London SE1 6HZ",
+    "station": "Lambeth North (ca. 5 Min.), Elephant & Castle",
+    "note": "Kostenlos; Holocaust-Galerien ab ca. 14 Jahren empfohlen."
+  },
+  {
+    "id": "lowermarsh",
+    "name": "Lower Marsh (Straßenmarkt)",
+    "lat": 51.50129,
+    "lng": -0.11171,
+    "type": "food",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Lower Marsh, London SE1 7AB",
+    "station": "Waterloo, Lambeth North",
+    "note": "Streetfood-Markt Mo–Fr ca. 11–15 Uhr (prüfen)."
+  },
+  {
+    "id": "londoneye",
+    "name": "London Eye",
+    "lat": 51.50464,
+    "lng": -0.11668,
+    "type": "sight",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Riverside Building, County Hall, London SE1 7PB",
+    "station": "Waterloo, Westminster",
+    "note": "Optional, ca. 30 Min. Fahrt; online vorab günstiger."
+  },
+  {
+    "id": "jubilee-gardens",
+    "name": "Jubilee Gardens",
+    "lat": 51.50394,
+    "lng": -0.11818,
+    "type": "sight",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Belvedere Road, London SE1 7XZ",
+    "station": "Waterloo",
+    "note": "Grünfläche am London Eye, Spielplatz."
+  },
+  {
+    "id": "southbank",
+    "name": "Southbank Centre",
+    "lat": 51.50578,
+    "lng": -0.11679,
+    "type": "sight",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Belvedere Road, London SE1 8XX",
+    "station": "Waterloo, Embankment",
+    "note": "Kulturzentrum am Südufer; Skater-Undercroft, Toiletten, Essen."
+  },
+  {
+    "id": "gabriels-wharf",
+    "name": "Gabriel's Wharf",
+    "lat": 51.50783,
+    "lng": -0.11016,
+    "type": "sight",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "56 Upper Ground, London SE1 9PP",
+    "station": "Waterloo, Southwark",
+    "note": "Kleine Läden und Imbisse am Fluss."
+  },
+  {
+    "id": "tate",
+    "name": "Tate Modern",
+    "lat": 51.50743,
+    "lng": -0.09934,
+    "type": "sight",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Bankside, London SE1 9TG",
+    "station": "Southwark, Blackfriars",
+    "note": "Kostenlos; Aussichtsebene im Blavatnik-Gebäude (Ebene 10)."
+  },
+  {
+    "id": "millenniumbridge",
+    "name": "Millennium Bridge",
+    "lat": 51.50989,
+    "lng": -0.09851,
+    "type": "sight",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "Thames Embankment, London SE1 9JE",
+    "station": "Blackfriars, St Paul's",
+    "note": "Fußgängerbrücke mit Blick auf St Paul's."
+  },
+  {
+    "id": "stpauls",
+    "name": "St Paul's Cathedral (außen)",
+    "lat": 51.51379,
+    "lng": -0.09845,
+    "type": "sight",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "St Paul's Churchyard, London EC4M 8AD",
+    "station": "St Paul's",
+    "note": "Kuppel von Christopher Wren; Innenbesuch kostenpflichtig."
+  },
+  {
+    "id": "britishmuseum",
+    "name": "British Museum",
+    "lat": 51.51931,
+    "lng": -0.12671,
+    "type": "museum",
+    "days": [
+      "2027-03-26"
+    ],
+    "address": "Great Russell Street, London WC1B 3DG",
+    "station": "Tottenham Court Road (ca. 8 Min.), Holborn, Russell Square",
+    "note": "Kostenlos; öffnet 10:00, Zeitfenster vorab reservieren."
+  },
+  {
+    "id": "churchill",
+    "name": "Churchill War Rooms",
+    "lat": 51.50221,
+    "lng": -0.12925,
+    "type": "option",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Clive Steps, King Charles Street, London SW1A 2AQ",
+    "station": "Westminster, St James's Park",
+    "note": "Option Tag 1: originaler Regierungsbunker, kostenpflichtig, vorab buchen."
+  },
+  {
+    "id": "transportmuseum",
+    "name": "London Transport Museum",
+    "lat": 51.51198,
+    "lng": -0.12123,
+    "type": "option",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Covent Garden Piazza, London WC2E 7BB",
+    "station": "Covent Garden",
+    "note": "Option Tag 1: Busse, U-Bahn-Wagen, Technik."
+  },
+  {
+    "id": "householdcavalry",
+    "name": "Household Cavalry Museum",
+    "lat": 51.50501,
+    "lng": -0.12725,
+    "type": "option",
+    "days": [
+      "2027-03-21"
+    ],
+    "address": "Horse Guards, Whitehall, London SW1A 2AX",
+    "station": "Westminster, Charing Cross",
+    "note": "Option Tag 1: Blick durch Glasscheibe in die Ställe der berittenen Wache."
+  },
+  {
+    "id": "skygarden",
+    "name": "Sky Garden",
+    "lat": 51.51127,
+    "lng": -0.08354,
+    "type": "option",
+    "days": [
+      "2027-03-25"
+    ],
+    "address": "20 Fenchurch Street, London EC3M 8AF",
+    "station": "Monument, Bank",
+    "note": "Kostenlos mit Zeitfenster, Buchung 3 Wochen vorher."
+  },
+  {
+    "id": "cuttysark",
+    "name": "Cutty Sark (Greenwich)",
+    "lat": 51.48293,
+    "lng": -0.00961,
+    "type": "option",
+    "days": [],
+    "address": "King William Walk, London SE10 9HT",
+    "station": "Cutty Sark (DLR), Greenwich Pier",
+    "note": "Tausch-Tag Greenwich."
+  },
+  {
+    "id": "maritime",
+    "name": "National Maritime Museum (Greenwich)",
+    "lat": 51.48078,
+    "lng": -0.00512,
+    "type": "option",
+    "days": [],
+    "address": "Romney Road, London SE10 9NF",
+    "station": "Cutty Sark (DLR), Greenwich (National Rail)",
+    "note": "Tausch-Tag Greenwich; kostenlos."
+  },
+  {
+    "id": "greenwich-pier",
+    "name": "Greenwich Pier (Uber Boat)",
+    "lat": 51.48406,
+    "lng": -0.00941,
+    "type": "transport",
+    "days": [],
+    "address": "Cutty Sark Gardens, London SE10 9HT",
+    "station": "Cutty Sark (DLR)",
+    "note": "Anleger für das Uber Boat nach/von Greenwich."
+  },
+  {
+    "id": "postalmuseum",
+    "name": "The Postal Museum & Mail Rail",
+    "lat": 51.52472,
+    "lng": -0.114,
+    "type": "option",
+    "days": [],
+    "address": "15–20 Phoenix Place, London WC1X 0DA",
+    "station": "Farringdon, King's Cross St Pancras, Russell Square",
+    "note": "Unterirdische Postbahn; montags meist geschlossen (prüfen)."
+  },
+  {
+    "id": "armymuseum",
+    "name": "National Army Museum",
+    "lat": 51.48626,
+    "lng": -0.16029,
+    "type": "option",
+    "days": [],
+    "address": "Royal Hospital Road, London SW3 4HT",
+    "station": "Sloane Square (ca. 15 Min.)",
+    "note": "Kostenlos; montags geschlossen."
+  },
+  {
+    "id": "battersea",
+    "name": "Battersea Power Station · Lift 109",
+    "lat": 51.48177,
+    "lng": -0.14458,
+    "type": "option",
+    "days": [],
+    "address": "Circus Road South, London SW11 8DD",
+    "station": "Battersea Power Station (Northern)",
+    "note": "Gläserner Aufzug in den Nordwest-Schornstein."
+  },
+  {
+    "id": "brunel",
+    "name": "Brunel Museum",
+    "lat": 51.50164,
+    "lng": -0.05286,
+    "type": "option",
+    "days": [],
+    "address": "Railway Avenue, London SE16 4LF",
+    "station": "Rotherhithe (Overground)",
+    "note": "Thames Tunnel; nur an wenigen Tagen geöffnet (prüfen)."
+  },
+  {
+    "id": "stmarys",
+    "name": "St Mary's Hospital (Notaufnahme / A&E)",
+    "lat": 51.51743,
+    "lng": -0.17432,
+    "type": "info",
+    "days": [
+      "2027-03-21",
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-26"
+    ],
+    "address": "Praed Street, London W2 1NY",
+    "station": "Paddington",
+    "note": "Nächstes Krankenhaus mit 24-h-Notaufnahme (A&E), ca. 5 Min. vom Hotel. Notruf 999 oder 112; nicht dringend: NHS 111."
+  },
+  {
+    "id": "botschaft",
+    "name": "Deutsche Botschaft London",
+    "lat": 51.49801,
+    "lng": -0.15448,
+    "type": "info",
+    "days": [],
+    "address": "23 Belgrave Square, London SW1X 8PZ",
+    "station": "Hyde Park Corner, Knightsbridge, Victoria",
+    "note": "Tel. +44 20 7824 1300; Notfall außerhalb der Öffnungszeiten: +44 7956 626107."
+  }
+]

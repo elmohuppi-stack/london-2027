@@ -1,0 +1,208 @@
+{
+  "id": "raf",
+  "name": "RAF Museum London",
+  "tagline": "Sechs Hangars, über 100 Jahre Luftkrieg – von der Sopwith Camel bis zum Eurofighter",
+  "day": "2027-03-24",
+  "plannedTime": "10:00–14:00",
+  "address": "Grahame Park Way, London NW9 5LL",
+  "lat": 51.5981,
+  "lng": -0.2383,
+  "station": "Colindale (Northern Line, Edgware-Zweig, Zone 4) – Ausgang links, ca. 10 Min. zu Fuß; alternativ Bus 303 bis vor den Haupteingang",
+  "hours": "täglich 10:00–17:00, letzter Einlass 16:30; Hangar 1 bis 17:00, Hangars 2–6 bis 16:30",
+  "price": "Eintritt frei (Spenden willkommen). Extras: Spitfire-Cockpit-Erlebnis £30 p. P. (ab 8 J., Hangar 3), Typhoon-Flugsimulator £5,50 p. P. bzw. Familie (bis 4 Pers.) £18, Führungen ab £12",
+  "priceFamily": "£0 (optional: Simulator-Familienticket £18 + 1 × £5,50 = £23,50 für alle fünf)",
+  "booking": {
+    "text": "Kostenloses Ticket online vorab buchen (empfohlen).",
+    "url": "https://tickets.rafmuseum.org.uk/event-tickets/28387?branches.branchID=2042"
+  },
+  "website": "https://www.rafmuseum.org.uk/london/",
+  "floorplanUrl": "https://www.rafmuseum.org.uk/london/things-to-see-and-do/explore/ (interaktive Karte)",
+  "duration": "4 Std. eingeplant (inkl. Mittag); Museum wirbt mit einem ganzen Tag",
+  "intro": "Auf dem Gelände des alten London Aerodrome in Hendon, wo schon vor dem Ersten Weltkrieg geflogen wurde, stehen heute sechs Hangars voller echter Flugzeuge – vom Doppeldecker aus Holz und Stoff bis zum Überschall-Jäger. Highlights für uns: die Fighter Four der Luftschlacht um England (inklusive deutscher Messerschmitt), der Lancaster-Bomber mit 137 Einsätzen und ein Vulcan-Atombomber aus dem Kalten Krieg. Und das alles kostenlos.",
+  "mustSee": [
+    {
+      "title": "Hangar 1: RAF Stories – The First 100 Years",
+      "where": "Hangar 1 (Eingang, Sunderland Hall)",
+      "minutes": 20,
+      "interest": "technik",
+      "text": "Start mit dem riesigen Flugboot Short Sunderland, dem letzten Flugboot der RAF, einer Gnat der Red Arrows und einem Sea-King-Rettungshubschrauber. Nicht verpassen: Frank Whittles experimentelles Strahltriebwerk, der Anfang des britischen Jet-Zeitalters, und Spielkarten mit versteckten Fluchtkarten für Kriegsgefangene. Am Plotting-Tisch könnt ihr selbst wie die Frauen der WAAF Flugzeuge auf der Lagekarte schieben."
+    },
+    {
+      "title": "Hangar 2: First World War in the Air",
+      "where": "Hangar 2 (historische Grahame-White-Fabrik)",
+      "minutes": 15,
+      "interest": "militaer",
+      "text": "Nur 11 Jahre nach dem ersten Motorflug wurde das Flugzeug zur Waffe. Hier stehen die Sopwith Camel – das britische Flugzeug mit den meisten Abschüssen des Ersten Weltkriegs – und ihr Gegner Fokker D.VII, so gefürchtet, dass der Waffenstillstand 1918 ausdrücklich ihre Auslieferung verlangte. Dazu der Bericht von General Smuts, der zur Gründung der RAF 1918 als erster unabhängiger Luftwaffe der Welt führte."
+    },
+    {
+      "title": "Hangar 3 & 4: The Battle of Britain – Fighter Four",
+      "where": "Hangar 3 und 4 (Historic Hangars)",
+      "minutes": 20,
+      "interest": "militaer",
+      "text": "Vier echte Teilnehmer der Luftschlacht um England 1940 nebeneinander: Supermarine Spitfire Mk IA, Hawker Hurricane Mk I (mehr Abschüsse in der Schlacht als jeder andere Typ), Messerschmitt Bf 109E und die italienische Fiat CR42 – laut Museum eine weltweit einzigartige Sammlung. Daneben die Geschichte von Radar und Jägerleitsystem, das den Sieg erst möglich machte. In Hangar 3 außerdem War in the Air 1918–1980 mit der Lightning, dem ersten echten Überschalljäger der RAF."
+    },
+    {
+      "title": "Hangar 5: Bomber Command",
+      "where": "Hangar 5",
+      "minutes": 20,
+      "interest": "militaer",
+      "text": "Die Avro Lancaster R5868 „S for Sugar“: Im Schnitt überlebte eine Lancaster 21 Einsätze, diese flog 137. Auf dem Rumpf steht Görings Prahlerei, kein feindliches Flugzeug werde je über das Reich fliegen. Dazu Halifax, Stirling, Wellington, Mosquito, eine Rollbombe der Dambusters (Operation gegen die Ruhrtalsperren 1943) und der Vulcan-Bomber XL318 aus dem Kalten Krieg, der für die Falkland-Langstreckenangriffe Black Buck 1982 Ersatzteile spenden musste."
+    },
+    {
+      "title": "Hangar 6: The Age of Uncertainty",
+      "where": "Hangar 6",
+      "minutes": 15,
+      "interest": "technik",
+      "text": "Die RAF von den Falklands bis heute: Eurofighter Typhoon (schützt heute den britischen Luftraum), Tornado GR1B aus dem Golfkrieg 1991 mit Schwenkflügeln, Harrier GR9A (Senkrechtstarter) und Chinook. Spannend: eine lasergelenkte Paveway-II-Bombe und eine Kapelle aus einem Schiffscontainer von den Falklandinseln."
+    }
+  ],
+  "moreTime": [
+    {
+      "title": "Spitfire Experience",
+      "where": "Hangar 3",
+      "interest": "militaer",
+      "text": "10 Minuten in einem echten Spitfire-Cockpit aus dem Zweiten Weltkrieg sitzen, mit Foto – £30 pro Person, ab 8 Jahren (online 10 % günstiger). Vorher buchen."
+    },
+    {
+      "title": "Typhoon-Flugsimulator",
+      "where": "Hangar 3 (laut Website; Ort prüfen)",
+      "interest": "technik",
+      "text": "Bewegungssimulator mit 3-Achsen-Hydraulik, Flug über den Lake District. 5 Min., £5,50 p. P., Familie bis 4 Pers. £18; Mindestgröße 1,07 m."
+    },
+    {
+      "title": "Battle of Britain Fighter Four Tour",
+      "where": "Hangar 3/4",
+      "interest": "militaer",
+      "text": "Geführte Tour hinter die Absperrungen zu den vier Jägern (ab £12, Termine prüfen). Weitere Touren: Bomber Command und Cold War (je £12)."
+    },
+    {
+      "title": "War in the Air 1918–1980",
+      "where": "Hangar 3",
+      "interest": "technik",
+      "text": "Vom Stoffdoppeldecker zum Überschalljet: Lightning F6, Hawker Hunter, Chipmunk und der Westland Belvedere, der erste zweimotorige Tandemrotor-Hubschrauber der RAF."
+    },
+    {
+      "title": "Marine Craft Collection",
+      "where": "Lage auf der Karte prüfen",
+      "interest": "technik",
+      "text": "Boote der RAF: Rettungsboote für abgeschossene Piloten, Versorgungsboote für Flugboote."
+    },
+    {
+      "title": "Spielplatz mit Mini-Flugzeugen",
+      "where": "draußen",
+      "interest": "technik",
+      "text": "Für den 10-Jährigen zum Austoben, mit Spitfire-Modell."
+    }
+  ],
+  "ages": {
+    "10": "Plotting-Tisch in Hangar 1, Typhoon-Simulator (ab 1,07 m), Familien-Trails am Hangareingang, Spielplatz. Die Bf 109 gegen die Spitfire vergleichen.",
+    "15": "Spitfire-Cockpit-Erlebnis (£30), Whittles Jet-Triebwerk und die Frage, warum Radar die Luftschlacht entschied.",
+    "18": "Bomber Command kritisch: Technik, Opfer der Crews und die Folgen der Bombenangriffe; Kalter Krieg mit Vulcan und nuklearer Abschreckung; Tornado-Pilot John Peters und der Golfkrieg."
+  },
+  "practical": [
+    {
+      "label": "Anreise",
+      "text": "Elizabeth Line bis Tottenham Court Road, dann Northern Line nordwärts Richtung Edgware bis Colindale (nicht Hendon Central). Bei Zügen nach High Barnet oder Mill Hill East in Camden Town umsteigen. Ab Colindale links, ca. 10 Min. zu Fuß (hinter der Colindale Police Station)."
+    },
+    {
+      "label": "Eingänge",
+      "text": "Haupteingang über Hangar 1; kostenloses Ticket vorzeigen."
+    },
+    {
+      "label": "Essen",
+      "text": "Hendon Kitchen (Kantine, Theke; Frühstück 10:00–11:00, Mittag 11:30–15:00, Lage nahe Hangar 1 – prüfen) und AeroPlay! Café in Hangar 4 (Kaffee, Snacks, Picknickbereich drinnen)."
+    },
+    {
+      "label": "Toiletten",
+      "text": "In den Hangars vorhanden; Changing-Places-Toilette in Hangar 2."
+    },
+    {
+      "label": "Schlangen/Tipp",
+      "text": "Wochentags morgens ruhig. Hangars 2–6 schließen um 16:30 – mit unserem Plan bis 14:00 kein Problem. Mittag gegen 12:30 in Hendon Kitchen, danach Hangar 5/6. Rückweg: Northern Line ab Colindale direkt bis Camden Town."
+    },
+    {
+      "label": "Fotos",
+      "text": "Erlaubt."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Wie viele Einsätze flog die Lancaster „S for Sugar“?",
+      "options": [
+        "21",
+        "68",
+        "137"
+      ],
+      "answer": 2,
+      "explain": "137 – der Durchschnitt lag bei nur 21 Einsätzen."
+    },
+    {
+      "q": "Welches Flugzeug erzielte in der Luftschlacht um England die meisten Abschüsse?",
+      "options": [
+        "Spitfire",
+        "Hurricane",
+        "Messerschmitt Bf 109"
+      ],
+      "answer": 1,
+      "explain": "Die Hurricane – die Spitfire war berühmter, aber die Hurricane war zahlreicher."
+    },
+    {
+      "q": "Wann wurde die RAF als erste unabhängige Luftwaffe gegründet?",
+      "options": [
+        "1914",
+        "1918",
+        "1939"
+      ],
+      "answer": 1,
+      "explain": "Am 1. April 1918 – aus Royal Flying Corps und Royal Naval Air Service."
+    },
+    {
+      "q": "Welcher deutsche Jäger musste laut Waffenstillstand 1918 ausgeliefert werden?",
+      "options": [
+        "Fokker D.VII",
+        "Messerschmitt Bf 109",
+        "Albatros D.III"
+      ],
+      "answer": 0,
+      "explain": "Die Fokker D.VII wurde im Waffenstillstandsvertrag ausdrücklich genannt."
+    }
+  ],
+  "funFacts": [
+    "Im Museum gibt es ein Strafbuch der No. 4 Squadron, das der spätere König George VI. als junger Offizier geführt hat.",
+    "Kriegsgefangene bekamen Spielkarten, in denen Fluchtkarten versteckt waren – ein Exemplar liegt in Hangar 1.",
+    "In der Red-Baron-Vitrine steht ein kleiner Glashund – inspiriert von Manfred von Richthofens Dogge.",
+    "Der Vulcan XL318 wurde 1982 teilweise ausgeschlachtet, damit andere Vulcans die Falkland-Angriffe Black Buck fliegen konnten."
+  ],
+  "sensitive": "Bomber Command thematisiert auch Opfer der Bombenangriffe; für alle Altersgruppen sachlich aufbereitet.",
+  "sources": [
+    {
+      "title": "RAF Museum London – Startseite",
+      "url": "https://www.rafmuseum.org.uk/london/"
+    },
+    {
+      "title": "RAF Museum – Exhibitions (Hangar-Zuordnung)",
+      "url": "https://www.rafmuseum.org.uk/london/things-to-see-and-do/exhibitions/"
+    },
+    {
+      "title": "RAF Museum – Opening times",
+      "url": "https://www.rafmuseum.org.uk/london/plan-your-day/opening-times/"
+    },
+    {
+      "title": "RAF Museum – Getting here",
+      "url": "https://www.rafmuseum.org.uk/london/plan-your-day/getting-here/"
+    },
+    {
+      "title": "RAF Museum – Food and drink",
+      "url": "https://www.rafmuseum.org.uk/london/plan-your-day/food-and-drink/"
+    },
+    {
+      "title": "RAF Museum – Experiences",
+      "url": "https://www.rafmuseum.org.uk/london/things-to-see-and-do/experiences/"
+    },
+    {
+      "title": "RAF Museum – Avro Lancaster S for Sugar",
+      "url": "https://www.rafmuseum.org.uk/london/exhibition-items/avro-lancaster-s-for-sugar/"
+    }
+  ],
+  "checked": "2026-11-29"
+}
