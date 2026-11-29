@@ -350,3 +350,8 @@ tr:last-child td { border-bottom: 0; }
 /* ---------- Fußzeile (Impressum/Datenschutz auf jeder Seite) ---------- */
 .site-footer { padding: 18px 16px 24px; text-align: center; font-size: 13px; }
 .site-footer a { color: var(--muted); margin: 0 10px; }
+.theme-btn { display: inline-flex; align-items: center; font: inherit; font-size: 13px; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; margin: 0 10px 10px; cursor: pointer; vertical-align: middle; }
+.theme-btn .ico { margin-right: 6px; vertical-align: 0; }
+/* OSM-Kacheln im Dunkelmodus abdunkeln */
+:root[data-theme='dark'] .leaflet-tile-pane { filter: brightness(.75) invert(1) contrast(.9) hue-rotate(200deg) saturate(.5) brightness(.9); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .leaflet-tile-pane { filter: brightness(.75) invert(1) contrast(.9) hue-rotate(200deg) saturate(.5) brightness(.9); } }

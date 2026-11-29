@@ -46,6 +46,35 @@ function parseHash(): { name: string; params: string[]; query: Record<string, st
 
 let lastSim = '';
 
+// ---------- Hell/Dunkel: Auto (System) → Hell → Dunkel ----------
+type Theme = 'auto' | 'light' | 'dark';
+const THEME_LABEL: Record<Theme, [string, string]> = { auto: ['contrast', 'Auto'], light: ['sun', 'Hell'], dark: ['moon', 'Dunkel'] };
+
+function getTheme(): Theme {
+  try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') return t; } catch (e) { /* kein Speicher */ }
+  return 'auto';
+}
+
+function applyTheme(t: Theme) {
+  if (t === 'auto') document.documentElement.removeAttribute('data-theme');
+  else document.documentElement.setAttribute('data-theme', t);
+  try { if (t === 'auto') localStorage.removeItem('theme'); else localStorage.setItem('theme', t); } catch (e) { /* kein Speicher */ }
+}
+
+function themeButton(): string {
+  const [ic, label] = THEME_LABEL[getTheme()];
+  return `<button type="button" class="theme-btn" data-theme-toggle aria-label="Farbschema: ${label} (tippen zum Wechseln)">${icon(ic, 16)}<span>${label}</span></button>`;
+}
+
+document.addEventListener('click', (e) => {
+  const btn = (e.target as HTMLElement).closest('[data-theme-toggle]');
+  if (!btn) return;
+  const order: Theme[] = ['auto', 'light', 'dark'];
+  const next = order[(order.indexOf(getTheme()) + 1) % order.length];
+  applyTheme(next);
+  btn.outerHTML = themeButton();
+});
+
 function render() {
   const app = document.getElementById('app') as HTMLElement;
   const { name, params, query } = parseHash();
@@ -61,7 +90,7 @@ function render() {
   }
   const nav = result.bare ? '' : `<nav class="bottom-nav" aria-label="Hauptnavigation">${NAV.map(([id, href, ic, label]) =>
     `<a href="${href}" class="${route.nav === id ? 'active' : ''}"${route.nav === id ? ' aria-current="page"' : ''}>${icon(ic, 24)}<span>${label}</span></a>`).join('')}</nav>`;
-  const footer = `<footer class="site-footer no-print"><a href="https://elmarhepp.de/impressum" target="_blank" rel="noopener">Impressum</a><a href="#/infos/datenschutz">Datenschutz</a></footer>`;
+  const footer = `<footer class="site-footer no-print">${themeButton()}<a href="https://elmarhepp.de/impressum" target="_blank" rel="noopener">Impressum</a><a href="#/infos/datenschutz">Datenschutz</a></footer>`;
   app.className = result.bare ? 'bare' : 'with-nav';
   app.innerHTML = `<div class="view">${result.html}${footer}</div>${nav}`;
   document.title = (result.title ? result.title + ' · ' : '') + 'London 2027';
